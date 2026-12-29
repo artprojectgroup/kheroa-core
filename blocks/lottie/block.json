@@ -1,0 +1,64 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/lottie",
+	"title": "Lottie animation",
+	"category": "media",
+	"description": "Plays a Lottie JSON animation.",
+	"keywords": [
+		"animation",
+		"json",
+		"svg"
+	],
+	"textdomain": "kheroa-core",
+	"attributes": {
+		"src": {
+			"type": "string",
+			"default": ""
+		},
+		"loop": {
+			"type": "boolean",
+			"default": true
+		},
+		"trigger": {
+			"type": "string",
+			"default": "autoplay"
+		},
+		"speed": {
+			"type": "number",
+			"default": 1
+		},
+		"reverse": {
+			"type": "boolean",
+			"default": false
+		},
+		"maxWidth": {
+			"type": "string",
+			"default": ""
+		},
+		"url": {
+			"type": "string",
+			"default": ""
+		},
+		"linkTarget": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": {
+			"margin": true
+		},
+		"align": [
+			"left",
+			"center",
+			"right"
+		]
+	},
+	"editorScript": "kheroa-core-blocks-editor",
+	"style": "file:./style.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

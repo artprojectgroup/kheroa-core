@@ -1,0 +1,72 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/counter",
+	"title": "Counter",
+	"category": "widgets",
+	"description": "A number that counts up when it scrolls into view.",
+	"keywords": [
+		"number",
+		"statistic",
+		"circle"
+	],
+	"textdomain": "kheroa-core",
+	"attributes": {
+		"value": {
+			"type": "string",
+			"default": "0"
+		},
+		"unit": {
+			"type": "string",
+			"default": ""
+		},
+		"unitPosition": {
+			"type": "string",
+			"default": "suffix"
+		},
+		"delimiter": {
+			"type": "string",
+			"default": ""
+		},
+		"direction": {
+			"type": "string",
+			"default": "up"
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"shape": {
+			"type": "string",
+			"default": "box"
+		},
+		"filledColor": {
+			"type": "string",
+			"default": ""
+		},
+		"unfilledColor": {
+			"type": "string",
+			"default": ""
+		},
+		"size": {
+			"type": "number",
+			"default": 220
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"color": {
+			"text": true,
+			"background": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "kheroa-core-blocks-editor",
+	"style": "file:./style.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

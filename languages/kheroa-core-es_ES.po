@@ -1,0 +1,1686 @@
+# Spanish (Spain) translation of kheroa-core.
+msgid ""
+msgstr ""
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Project-Id-Version: kheroa-core 0.1.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: kheroa-core\n"
+
+#: assets/blocks-editor.js:17
+msgid "End date and time (YYYY-MM-DD HH:MM)"
+msgstr "Fecha y hora de fin (AAAA-MM-DD HH:MM)"
+
+#: assets/blocks-editor.js:18
+msgid "Time zone"
+msgstr "Zona horaria"
+
+#: assets/blocks-editor.js:19
+msgid "Show weeks"
+msgstr "Mostrar semanas"
+
+#: assets/blocks-editor.js:20
+msgid "Heading"
+msgstr "Encabezado"
+
+#: assets/blocks-editor.js:21
+msgid "Subheading"
+msgstr "Subtítulo"
+
+#: assets/blocks-editor.js:22
+msgid "Link text"
+msgstr "Texto del enlace"
+
+#: assets/blocks-editor.js:23 assets/blocks-editor.js:55 blocks/icon/editor.js:31
+msgid "Link"
+msgstr "Enlace"
+
+#: assets/blocks-editor.js:24 blocks/icon/editor.js:32
+msgid "Open link in a new tab"
+msgstr "Abrir el enlace en una pestaña nueva"
+
+#: assets/blocks-editor.js:25
+msgid "Hide when the time is up"
+msgstr "Ocultar cuando termine el tiempo"
+
+#: assets/blocks-editor.js:26
+msgid "Alignment"
+msgstr "Alineación"
+
+#: assets/blocks-editor.js:27
+msgid "Direction"
+msgstr "Dirección"
+
+#: assets/blocks-editor.js:28
+msgid "Minimum height"
+msgstr "Altura mínima"
+
+#: assets/blocks-editor.js:29
+msgid "Before label"
+msgstr "Etiqueta de antes"
+
+#: assets/blocks-editor.js:30
+msgid "After label"
+msgstr "Etiqueta de después"
+
+#: assets/blocks-editor.js:31
+msgid "Before image alternative text"
+msgstr "Texto alternativo de la imagen de antes"
+
+#: assets/blocks-editor.js:32
+msgid "After image alternative text"
+msgstr "Texto alternativo de la imagen de después"
+
+#: assets/blocks-editor.js:33
+msgid "Alternative text"
+msgstr "Texto alternativo"
+
+#: assets/blocks-editor.js:34
+msgid "Starting position (%)"
+msgstr "Posición inicial (%)"
+
+#: assets/blocks-editor.js:35
+msgid "Orientation"
+msgstr "Orientación"
+
+#: assets/blocks-editor.js:36
+msgid "Mode"
+msgstr "Modo"
+
+#: assets/blocks-editor.js:37
+msgid "Points (JSON: x, y, title, text, link)"
+msgstr "Puntos (JSON: x, y, title, text, link)"
+
+#: assets/blocks-editor.js:38
+msgid "Name (links to #name open it)"
+msgstr "Nombre (los enlaces a #nombre lo abren)"
+
+#: assets/blocks-editor.js:39
+msgid "Title"
+msgstr "Título"
+
+#: assets/blocks-editor.js:40
+msgid "Size"
+msgstr "Tamaño"
+
+#: assets/blocks-editor.js:41 blocks/form-field/editor.js:93
+msgid "Value"
+msgstr "Valor"
+
+#: assets/blocks-editor.js:42
+msgid "Unit"
+msgstr "Unidad"
+
+#: assets/blocks-editor.js:43
+msgid "Unit position"
+msgstr "Posición de la unidad"
+
+#: assets/blocks-editor.js:44
+msgid "Thousands separator"
+msgstr "Separador de miles"
+
+#: assets/blocks-editor.js:45
+msgid "Label"
+msgstr "Etiqueta"
+
+#: assets/blocks-editor.js:46
+msgid "Shape"
+msgstr "Forma"
+
+#: assets/blocks-editor.js:47
+msgid "Filled colour (CSS)"
+msgstr "Color del relleno (CSS)"
+
+#: assets/blocks-editor.js:48
+msgid "Unfilled colour (CSS)"
+msgstr "Color de fondo (CSS)"
+
+#: assets/blocks-editor.js:49 blocks/form-field/editor.js:95
+msgid "Maximum"
+msgstr "Máximo"
+
+#: assets/blocks-editor.js:50
+msgid "Show value"
+msgstr "Mostrar el valor"
+
+#: assets/blocks-editor.js:51
+msgid "Striped"
+msgstr "A rayas"
+
+#: assets/blocks-editor.js:52
+msgid "Vertical tabs"
+msgstr "Pestañas verticales"
+
+#: assets/blocks-editor.js:53 blocks/form-field/editor.js:13
+msgid "Text"
+msgstr "Texto"
+
+#: assets/blocks-editor.js:54
+msgid "Path"
+msgstr "Trazado"
+
+#: assets/blocks-editor.js:56
+msgid "Start offset (%)"
+msgstr "Desplazamiento inicial (%)"
+
+#: assets/blocks-editor.js:57
+msgid "Position"
+msgstr "Posición"
+
+#: assets/blocks-editor.js:58
+msgid "Height"
+msgstr "Altura"
+
+#: assets/blocks-editor.js:59
+msgid "Colour (CSS)"
+msgstr "Color (CSS)"
+
+#: assets/blocks-editor.js:60
+msgid "Flip horizontally"
+msgstr "Voltear en horizontal"
+
+#: assets/blocks-editor.js:61
+msgid "Repeat"
+msgstr "Repeticiones"
+
+#: assets/blocks-editor.js:62
+msgid "Networks (JSON list)"
+msgstr "Redes (lista JSON)"
+
+#: assets/blocks-editor.js:63
+msgid "Tagline"
+msgstr "Lema"
+
+#: assets/blocks-editor.js:64
+msgid "Description"
+msgstr "Descripción"
+
+#: assets/blocks-editor.js:65
+msgid "Heading levels (JSON list)"
+msgstr "Niveles de encabezado (lista JSON)"
+
+#: assets/blocks-editor.js:66
+msgid "Numbered list"
+msgstr "Lista numerada"
+
+#: assets/blocks-editor.js:67
+msgid "Bar colour (CSS)"
+msgstr "Color de la barra (CSS)"
+
+#: assets/blocks-editor.js:68
+msgid "Track colour (CSS)"
+msgstr "Color del fondo de la barra (CSS)"
+
+#: assets/blocks-editor.js:69
+msgid "Counters (JSON list: total, today)"
+msgstr "Contadores (lista JSON: total, today)"
+
+#: assets/blocks-editor.js:70
+msgid "Separator"
+msgstr "Separador"
+
+#: assets/blocks-editor.js:71
+msgid "Show labels"
+msgstr "Mostrar etiquetas"
+
+#: assets/blocks-editor.js:72
+msgid "Rating"
+msgstr "Valoración"
+
+#: assets/blocks-editor.js:73
+msgid "Show text"
+msgstr "Mostrar texto"
+
+#: assets/blocks-editor.js:74 blocks/form-field/editor.js:79
+msgid "Type"
+msgstr "Tipo"
+
+#: assets/blocks-editor.js:75
+msgid "Data sets (JSON: label, values, colors)"
+msgstr "Series de datos (JSON: label, values, colors)"
+
+#: assets/blocks-editor.js:76
+msgid "Legend"
+msgstr "Leyenda"
+
+#: assets/blocks-editor.js:77
+msgid "Category axis label"
+msgstr "Etiqueta del eje de categorías"
+
+#: assets/blocks-editor.js:78
+msgid "Value axis label"
+msgstr "Etiqueta del eje de valores"
+
+#: assets/blocks-editor.js:79
+msgid "Lottie JSON file URL"
+msgstr "URL del archivo JSON de Lottie"
+
+#: assets/blocks-editor.js:80
+msgid "Loop"
+msgstr "Repetir en bucle"
+
+#: assets/blocks-editor.js:81
+msgid "Play"
+msgstr "Reproducir"
+
+#: assets/blocks-editor.js:82
+msgid "Speed"
+msgstr "Velocidad"
+
+#: assets/blocks-editor.js:83
+msgid "Play backwards"
+msgstr "Reproducir al revés"
+
+#: assets/blocks-editor.js:84
+msgid "Maximum width"
+msgstr "Ancho máximo"
+
+#: assets/blocks-editor.js:85
+msgid "Post type"
+msgstr "Tipo de contenido"
+
+#: assets/blocks-editor.js:86
+msgid "Number of items"
+msgstr "Número de elementos"
+
+#: assets/blocks-editor.js:87
+msgid "Show date"
+msgstr "Mostrar la fecha"
+
+#: assets/blocks-editor.js:88
+msgid "Form"
+msgstr "Formulario"
+
+#: assets/blocks-editor.js:89
+msgid "Redirect to (URL)"
+msgstr "Redirigir a (URL)"
+
+#: assets/blocks-editor.js:90
+msgid "Widget area ID"
+msgstr "ID del área de widgets"
+
+#: assets/blocks-editor.js:91
+msgid "Home label"
+msgstr "Texto de inicio"
+
+#: assets/blocks-editor.js:95
+msgid "Site time zone"
+msgstr "Zona horaria del sitio"
+
+#: assets/blocks-editor.js:95
+msgid "Visitor time zone"
+msgstr "Zona horaria del visitante"
+
+#: assets/blocks-editor.js:96
+msgid "Center"
+msgstr "Centro"
+
+#: assets/blocks-editor.js:96 assets/blocks-editor.js:97
+msgid "Left"
+msgstr "Izquierda"
+
+#: assets/blocks-editor.js:96 assets/blocks-editor.js:97
+msgid "Right"
+msgstr "Derecha"
+
+#: assets/blocks-editor.js:96
+msgid "Space between"
+msgstr "Espacio entre elementos"
+
+#: assets/blocks-editor.js:97
+msgid "Up"
+msgstr "Arriba"
+
+#: assets/blocks-editor.js:97
+msgid "Down"
+msgstr "Abajo"
+
+#: assets/blocks-editor.js:98
+msgid "Horizontal"
+msgstr "Horizontal"
+
+#: assets/blocks-editor.js:98
+msgid "Vertical"
+msgstr "Vertical"
+
+#: assets/blocks-editor.js:99
+msgid "Slider"
+msgstr "Deslizador"
+
+#: assets/blocks-editor.js:99
+msgid "Switch"
+msgstr "Botón de cambio"
+
+#: assets/blocks-editor.js:100
+msgid "Small"
+msgstr "Pequeño"
+
+#: assets/blocks-editor.js:100
+msgid "Large"
+msgstr "Grande"
+
+#: assets/blocks-editor.js:101
+msgid "After"
+msgstr "Después"
+
+#: assets/blocks-editor.js:101
+msgid "Before"
+msgstr "Antes"
+
+#: assets/blocks-editor.js:103 blocks/form-field/editor.js:17
+msgid "Number"
+msgstr "Número"
+
+#: assets/blocks-editor.js:103
+msgid "Circle"
+msgstr "Círculo"
+
+#: assets/blocks-editor.js:108
+msgid "Bottom edge"
+msgstr "Borde inferior"
+
+#: assets/blocks-editor.js:108
+msgid "Top edge"
+msgstr "Borde superior"
+
+#: assets/blocks-editor.js:109
+msgid "In the content"
+msgstr "En el contenido"
+
+#: assets/blocks-editor.js:109
+msgid "Fixed at the top"
+msgstr "Fija arriba"
+
+#: assets/blocks-editor.js:109
+msgid "Fixed at the bottom"
+msgstr "Fija abajo"
+
+#: assets/blocks-editor.js:111
+msgid "Bars"
+msgstr "Barras"
+
+#: assets/blocks-editor.js:111
+msgid "Horizontal bars"
+msgstr "Barras horizontales"
+
+#: assets/blocks-editor.js:111
+msgid "Lines"
+msgstr "Líneas"
+
+#: assets/blocks-editor.js:111
+msgid "Area"
+msgstr "Área"
+
+#: assets/blocks-editor.js:111
+msgid "Pie"
+msgstr "Tarta"
+
+#: assets/blocks-editor.js:111
+msgid "Doughnut"
+msgstr "Anillo"
+
+#: assets/blocks-editor.js:111
+msgid "Polar area"
+msgstr "Área polar"
+
+#: assets/blocks-editor.js:112
+msgid "Top"
+msgstr "Arriba"
+
+#: assets/blocks-editor.js:112
+msgid "Bottom"
+msgstr "Abajo"
+
+#: assets/blocks-editor.js:112
+msgid "Hidden"
+msgstr "Oculta"
+
+#: assets/blocks-editor.js:113
+msgid "Automatically"
+msgstr "Automáticamente"
+
+#: assets/blocks-editor.js:113
+msgid "When visible"
+msgstr "Al hacerse visible"
+
+#: assets/blocks-editor.js:113
+msgid "On hover"
+msgstr "Al pasar el ratón"
+
+#: assets/blocks-editor.js:113
+msgid "On click"
+msgstr "Al hacer clic"
+
+#: assets/blocks-editor.js:113
+msgid "With scrolling"
+msgstr "Con el desplazamiento"
+
+#: assets/blocks-editor.js:114
+msgid "Log in"
+msgstr "Acceder"
+
+#: assets/blocks-editor.js:114 blocks/login/render.php:28
+msgid "Register"
+msgstr "Registrarse"
+
+#: assets/blocks-editor.js:114
+msgid "Lost password"
+msgstr "Contraseña olvidada"
+
+#: assets/blocks-editor.js:118
+msgid "Front"
+msgstr "Frente"
+
+#: assets/blocks-editor.js:118
+msgid "Back"
+msgstr "Dorso"
+
+#: assets/blocks-editor.js:131
+msgid "Before image"
+msgstr "Imagen de antes"
+
+#: assets/blocks-editor.js:131
+msgid "After image"
+msgstr "Imagen de después"
+
+#: assets/blocks-editor.js:131
+msgid "Image"
+msgstr "Imagen"
+
+#: assets/blocks-editor.js:145
+msgid "Replace"
+msgstr "Sustituir"
+
+#: assets/blocks-editor.js:145
+msgid "Choose image"
+msgstr "Elegir imagen"
+
+#: assets/blocks-editor.js:159
+msgid "Not valid JSON yet."
+msgstr "Todavía no es un JSON válido."
+
+#: assets/blocks-editor.js:223
+msgid "Settings"
+msgstr "Ajustes"
+
+#: assets/blocks-editor.js:251
+msgid "Nothing to show yet: fill in the settings in the sidebar."
+msgstr "Aún no hay nada que mostrar: rellena los ajustes de la barra lateral."
+
+#: assets/blocks-editor.js:269 assets/blocks-editor.js:282
+msgid "Tooltip"
+msgstr "Información emergente"
+
+#: assets/blocks-editor.js:296
+msgid "Tooltip text"
+msgstr "Texto de la información emergente"
+
+#: assets/blocks-editor.js:303
+msgid "Apply"
+msgstr "Aplicar"
+
+#: assets/blocks-editor.js:307
+msgid "Remove"
+msgstr "Quitar"
+
+#: blocks/before-after/block.json
+msgctxt "block title"
+msgid "Before and after"
+msgstr "Antes y después"
+
+#: blocks/before-after/block.json
+msgctxt "block description"
+msgid "Compares two images with a slider."
+msgstr "Compara dos imágenes con un deslizador."
+
+#: blocks/before-after/block.json
+msgctxt "block keyword"
+msgid "compare"
+msgstr "comparar"
+
+#: blocks/before-after/block.json blocks/hotspots/block.json
+msgctxt "block keyword"
+msgid "image"
+msgstr "imagen"
+
+#: blocks/before-after/block.json
+msgctxt "block keyword"
+msgid "slider"
+msgstr "deslizador"
+
+#: blocks/before-after/render.php:45
+msgid "Show after"
+msgstr "Mostrar después"
+
+#: blocks/before-after/render.php:46
+msgid "Before and after position"
+msgstr "Posición entre antes y después"
+
+#: blocks/breadcrumbs/block.json
+msgctxt "block title"
+msgid "Breadcrumbs"
+msgstr "Migas de pan"
+
+#: blocks/breadcrumbs/block.json
+msgctxt "block description"
+msgid "The path from the home page to the current page."
+msgstr "El camino desde la portada hasta la página actual."
+
+#: blocks/breadcrumbs/block.json
+msgctxt "block keyword"
+msgid "navigation"
+msgstr "navegación"
+
+#: blocks/breadcrumbs/block.json
+msgctxt "block keyword"
+msgid "path"
+msgstr "ruta"
+
+#: blocks/breadcrumbs/render.php:16
+msgid "Home"
+msgstr "Inicio"
+
+#: blocks/breadcrumbs/render.php:42
+msgid "Search results for “%s”"
+msgstr "Resultados de búsqueda de «%s»"
+
+#: blocks/breadcrumbs/render.php:44 includes/convert/class-kheroa-core-convert-templates.php:138
+msgid "Page not found"
+msgstr "Página no encontrada"
+
+#: blocks/breadcrumbs/render.php:57
+msgid "Breadcrumbs"
+msgstr "Migas de pan"
+
+#: blocks/chart/block.json
+msgctxt "block title"
+msgid "Chart"
+msgstr "Gráfico"
+
+#: blocks/chart/block.json
+msgctxt "block description"
+msgid "A bar, line or pie chart drawn as SVG, with its data table."
+msgstr "Un gráfico de barras, líneas o tarta dibujado en SVG, con su tabla de datos."
+
+#: blocks/chart/block.json
+msgctxt "block keyword"
+msgid "graph"
+msgstr "gráfica"
+
+#: blocks/chart/block.json
+msgctxt "block keyword"
+msgid "data"
+msgstr "datos"
+
+#: blocks/chart/block.json blocks/views/block.json
+msgctxt "block keyword"
+msgid "statistics"
+msgstr "estadísticas"
+
+#: blocks/countdown/block.json
+msgctxt "block title"
+msgid "Countdown"
+msgstr "Cuenta atrás"
+
+#: blocks/countdown/block.json
+msgctxt "block description"
+msgid "Counts down to a date and time."
+msgstr "Cuenta el tiempo que falta hasta una fecha y hora."
+
+#: blocks/countdown/block.json
+msgctxt "block keyword"
+msgid "timer"
+msgstr "temporizador"
+
+#: blocks/countdown/block.json
+msgctxt "block keyword"
+msgid "date"
+msgstr "fecha"
+
+#: blocks/countdown/block.json
+msgctxt "block keyword"
+msgid "clock"
+msgstr "reloj"
+
+#: blocks/countdown/render.php:25
+msgid "Weeks"
+msgstr "Semanas"
+
+#: blocks/countdown/render.php:26
+msgid "Days"
+msgstr "Días"
+
+#: blocks/countdown/render.php:27
+msgid "Hours"
+msgstr "Horas"
+
+#: blocks/countdown/render.php:28
+msgid "Minutes"
+msgstr "Minutos"
+
+#: blocks/countdown/render.php:29
+msgid "Seconds"
+msgstr "Segundos"
+
+#: blocks/counter/block.json
+msgctxt "block title"
+msgid "Counter"
+msgstr "Contador"
+
+#: blocks/counter/block.json
+msgctxt "block description"
+msgid "A number that counts up when it scrolls into view."
+msgstr "Un número que cuenta hasta su valor al aparecer en pantalla."
+
+#: blocks/counter/block.json
+msgctxt "block keyword"
+msgid "number"
+msgstr "número"
+
+#: blocks/counter/block.json
+msgctxt "block keyword"
+msgid "statistic"
+msgstr "estadística"
+
+#: blocks/counter/block.json blocks/text-path/block.json
+msgctxt "block keyword"
+msgid "circle"
+msgstr "círculo"
+
+#: blocks/flip-box/block.json
+msgctxt "block title"
+msgid "Flip box"
+msgstr "Caja giratoria"
+
+#: blocks/flip-box/block.json
+msgctxt "block description"
+msgid "A box that turns over on hover or focus to show its back side."
+msgstr "Una caja que se da la vuelta al pasar el ratón o al recibir el foco y muestra su dorso."
+
+#: blocks/flip-box/block.json
+msgctxt "block keyword"
+msgid "card"
+msgstr "tarjeta"
+
+#: blocks/flip-box/block.json
+msgctxt "block keyword"
+msgid "flip"
+msgstr "girar"
+
+#: blocks/flip-box/block.json
+msgctxt "block keyword"
+msgid "hover"
+msgstr "pasar el ratón"
+
+#: blocks/form/block.json
+msgctxt "block title"
+msgid "Form"
+msgstr "Formulario"
+
+#: blocks/form/block.json
+msgctxt "block description"
+msgid "A contact form that sends its entries by email."
+msgstr "Formulario de contacto que envía cada mensaje por correo electrónico."
+
+#: blocks/form/block.json blocks/form-field/block.json
+msgctxt "block keyword"
+msgid "form"
+msgstr "formulario"
+
+#: blocks/form/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr "contacto"
+
+#: blocks/form/block.json
+msgctxt "block keyword"
+msgid "email"
+msgstr "correo"
+
+#: blocks/form/editor.js:16 blocks/form-field/editor.js:81 includes/class-kheroa-core-forms.php:129
+msgid "Name"
+msgstr "Nombre"
+
+#: blocks/form/editor.js:17 blocks/form/editor.js:52 blocks/form-field/editor.js:14 blocks/login/render.php:26
+msgid "Email"
+msgstr "Correo electrónico"
+
+#: blocks/form/editor.js:18
+msgid "Message"
+msgstr "Mensaje"
+
+#: blocks/form/editor.js:53
+msgid "Send to"
+msgstr "Enviar a"
+
+#: blocks/form/editor.js:53
+msgid "Separate several addresses with commas. Empty: the recipient in Settings → Kheroa Core."
+msgstr "Separa varias direcciones con comas. Si lo dejas vacío, se usa el destinatario de Ajustes → Kheroa Core."
+
+#: blocks/form/editor.js:54
+msgid "Subject"
+msgstr "Asunto"
+
+#: blocks/form/editor.js:54
+msgid "Use [field name] to insert a value, for example [subject]."
+msgstr "Usa [nombre del campo] para insertar un valor, por ejemplo [asunto]."
+
+#: blocks/form/editor.js:55
+msgid "Reply-to field"
+msgstr "Campo de respuesta"
+
+#: blocks/form/editor.js:55
+msgid "Name of the email field the reply goes to."
+msgstr "Nombre del campo de correo al que se responde."
+
+#: blocks/form/editor.js:59
+msgid "Button and messages"
+msgstr "Botón y mensajes"
+
+#: blocks/form/editor.js:60
+msgid "Button text"
+msgstr "Texto del botón"
+
+#: blocks/form/editor.js:61
+msgid "Message when sent"
+msgstr "Mensaje al enviar"
+
+#: blocks/form/editor.js:62
+msgid "Message on error"
+msgstr "Mensaje de error"
+
+#: blocks/form/editor.js:72 blocks/form/render.php:57
+msgid "Send"
+msgstr "Enviar"
+
+#: blocks/form/render.php:21
+msgid "Thank you. Your message has been sent."
+msgstr "Gracias. Tu mensaje se ha enviado."
+
+#: blocks/form/render.php:22
+msgid "Your message could not be sent. Please try again later."
+msgstr "No se ha podido enviar tu mensaje. Inténtalo de nuevo más tarde."
+
+#: blocks/form/render.php:23
+msgid "Please check the required fields and try again."
+msgstr "Revisa los campos obligatorios y vuelve a intentarlo."
+
+#: blocks/form/render.php:45
+msgid "Leave this field empty"
+msgstr "Deja este campo vacío"
+
+#: blocks/form-field/block.json
+msgctxt "block title"
+msgid "Form field"
+msgstr "Campo de formulario"
+
+#: blocks/form-field/block.json
+msgctxt "block description"
+msgid "A field of the Form block: text, choices, rating, range, time, file and more."
+msgstr "Un campo del bloque Formulario: texto, opciones, valoración, rango, hora, archivo y más."
+
+#: blocks/form-field/block.json
+msgctxt "block keyword"
+msgid "field"
+msgstr "campo"
+
+#: blocks/form-field/block.json
+msgctxt "block keyword"
+msgid "input"
+msgstr "entrada"
+
+#: blocks/form-field/editor.js:15
+msgid "Phone"
+msgstr "Teléfono"
+
+#: blocks/form-field/editor.js:16
+msgid "Website"
+msgstr "Sitio web"
+
+#: blocks/form-field/editor.js:18
+msgid "Date"
+msgstr "Fecha"
+
+#: blocks/form-field/editor.js:19
+msgid "Time"
+msgstr "Hora"
+
+#: blocks/form-field/editor.js:20
+msgid "Long text"
+msgstr "Texto largo"
+
+#: blocks/form-field/editor.js:21
+msgid "Drop-down"
+msgstr "Desplegable"
+
+#: blocks/form-field/editor.js:22
+msgid "Single choice"
+msgstr "Opción única"
+
+#: blocks/form-field/editor.js:23
+msgid "Multiple choice"
+msgstr "Opción múltiple"
+
+#: blocks/form-field/editor.js:24
+msgid "Star rating"
+msgstr "Valoración con estrellas"
+
+#: blocks/form-field/editor.js:25
+msgid "Range slider"
+msgstr "Deslizador de rango"
+
+#: blocks/form-field/editor.js:26
+msgid "Password"
+msgstr "Contraseña"
+
+#: blocks/form-field/editor.js:27
+msgid "File upload"
+msgstr "Subida de archivo"
+
+#: blocks/form-field/editor.js:28
+msgid "Hidden value"
+msgstr "Valor oculto"
+
+#: blocks/form-field/editor.js:29
+msgid "Consent checkbox"
+msgstr "Casilla de consentimiento"
+
+#: blocks/form-field/editor.js:45
+msgid "Empty: “I have read the privacy policy.” with a link"
+msgstr "Vacío: «He leído la política de privacidad.» con enlace"
+
+#: blocks/form-field/editor.js:53 blocks/form-field/render.php:98
+msgid "Choose an option"
+msgstr "Elige una opción"
+
+#: blocks/form-field/editor.js:55
+msgid "Add options in the sidebar"
+msgstr "Añade opciones en la barra lateral"
+
+#: blocks/form-field/editor.js:66
+msgid "Label…"
+msgstr "Etiqueta…"
+
+#: blocks/form-field/editor.js:78
+msgid "Field"
+msgstr "Campo"
+
+#: blocks/form-field/editor.js:82
+msgid "Lowercase letters, numbers, hyphens and underscores. Used in the email and in [name] placeholders."
+msgstr "Minúsculas, números, guiones y guiones bajos. Se usa en el correo y en los marcadores [nombre]."
+
+#: blocks/form-field/editor.js:88
+msgid "Placeholder"
+msgstr "Texto de ejemplo"
+
+#: blocks/form-field/editor.js:89
+msgid "Required"
+msgstr "Obligatorio"
+
+#: blocks/form-field/editor.js:90
+msgid "Rows"
+msgstr "Filas"
+
+#: blocks/form-field/editor.js:91
+msgid "Options (one per line)"
+msgstr "Opciones (una por línea)"
+
+#: blocks/form-field/editor.js:92
+msgid "Images (one URL per line, same order as the options)"
+msgstr "Imágenes (una URL por línea, en el mismo orden que las opciones)"
+
+#: blocks/form-field/editor.js:93
+msgid "Starting value"
+msgstr "Valor inicial"
+
+#: blocks/form-field/editor.js:94
+msgid "Minimum"
+msgstr "Mínimo"
+
+#: blocks/form-field/editor.js:95
+msgid "Number of stars"
+msgstr "Número de estrellas"
+
+#: blocks/form-field/editor.js:96
+msgid "Step"
+msgstr "Incremento"
+
+#: blocks/form-field/editor.js:97
+msgid "Allowed extensions (comma separated)"
+msgstr "Extensiones permitidas (separadas por comas)"
+
+#: blocks/form-field/editor.js:97
+msgid "Empty: images, PDF and documents."
+msgstr "Si lo dejas vacío: imágenes, PDF y documentos."
+
+#: blocks/form-field/editor.js:98
+msgid "Maximum size (MB)"
+msgstr "Tamaño máximo (MB)"
+
+#: blocks/form-field/render.php:65
+msgid "%1$d of %2$d"
+msgstr "%1$d de %2$d"
+
+#: blocks/form-field/render.php:110
+msgid "Allowed: %1$s. Maximum %2$s MB."
+msgstr "Permitido: %1$s. Máximo %2$s MB."
+
+#: blocks/hotspots/block.json
+msgctxt "block title"
+msgid "Image hotspots"
+msgstr "Puntos sobre imagen"
+
+#: blocks/hotspots/block.json
+msgctxt "block description"
+msgid "An image with points that open a note."
+msgstr "Una imagen con puntos que abren una nota."
+
+#: blocks/hotspots/block.json
+msgctxt "block keyword"
+msgid "map"
+msgstr "mapa"
+
+#: blocks/hotspots/block.json
+msgctxt "block keyword"
+msgid "popover"
+msgstr "aviso emergente"
+
+#: blocks/hotspots/render.php:31
+msgid "Point %d"
+msgstr "Punto %d"
+
+#: blocks/hotspots/render.php:43
+msgid "More"
+msgstr "Más"
+
+#: blocks/icon/block.json
+msgctxt "block title"
+msgid "Icon"
+msgstr "Icono"
+
+#: blocks/icon/block.json
+msgctxt "block description"
+msgid "An SVG icon stored in the block, without icon fonts."
+msgstr "Icono SVG guardado en el propio bloque, sin fuentes de iconos."
+
+#: blocks/icon/block.json
+msgctxt "block keyword"
+msgid "icon"
+msgstr "icono"
+
+#: blocks/icon/block.json blocks/lottie/block.json blocks/text-path/block.json
+msgctxt "block keyword"
+msgid "svg"
+msgstr "svg"
+
+#: blocks/icon/block.json
+msgctxt "block keyword"
+msgid "font awesome"
+msgstr "font awesome"
+
+#: blocks/icon/editor.js:28
+msgid "Icon"
+msgstr "Icono"
+
+#: blocks/icon/editor.js:29
+msgid "Size (px, em or rem)"
+msgstr "Tamaño (px, em o rem)"
+
+#: blocks/icon/editor.js:30
+msgid "Accessible label (empty if decorative)"
+msgstr "Etiqueta accesible (vacía si es decorativo)"
+
+#: blocks/icon/editor.js:33
+msgid "Circle background"
+msgstr "Fondo circular"
+
+#: blocks/languages/block.json
+msgctxt "block title"
+msgid "Languages · WPML"
+msgstr "Idiomas · WPML"
+
+#: blocks/languages/block.json
+msgctxt "block description"
+msgid "Links to translations of the current content in all available WPML languages."
+msgstr "Enlaces a las traducciones del contenido actual en todos los idiomas disponibles de WPML."
+
+#: blocks/languages/editor.js:10
+msgid "Languages · WPML"
+msgstr "Idiomas · WPML"
+
+#: blocks/login/block.json
+msgctxt "block title"
+msgid "Account form"
+msgstr "Formulario de cuenta"
+
+#: blocks/login/block.json
+msgctxt "block description"
+msgid "Log in, register or lost password form."
+msgstr "Formulario para acceder, registrarse o recuperar la contraseña."
+
+#: blocks/login/block.json
+msgctxt "block keyword"
+msgid "login"
+msgstr "acceso"
+
+#: blocks/login/block.json
+msgctxt "block keyword"
+msgid "register"
+msgstr "registro"
+
+#: blocks/login/block.json
+msgctxt "block keyword"
+msgid "password"
+msgstr "contraseña"
+
+#: blocks/login/render.php:18
+msgid "Logged in as %s."
+msgstr "Has accedido como %s."
+
+#: blocks/login/render.php:18
+msgid "Log out"
+msgstr "Salir"
+
+#: blocks/login/render.php:21
+msgid "User registration is currently not allowed."
+msgstr "El registro de usuarios no está permitido ahora mismo."
+
+#: blocks/login/render.php:25
+msgid "Username"
+msgstr "Nombre de usuario"
+
+#: blocks/login/render.php:33
+msgid "Username or email address"
+msgstr "Nombre de usuario o correo electrónico"
+
+#: blocks/login/render.php:35
+msgid "Get new password"
+msgstr "Obtener una contraseña nueva"
+
+#: blocks/lottie/block.json
+msgctxt "block title"
+msgid "Lottie animation"
+msgstr "Animación Lottie"
+
+#: blocks/lottie/block.json
+msgctxt "block description"
+msgid "Plays a Lottie JSON animation."
+msgstr "Reproduce una animación Lottie en JSON."
+
+#: blocks/lottie/block.json
+msgctxt "block keyword"
+msgid "animation"
+msgstr "animación"
+
+#: blocks/lottie/block.json
+msgctxt "block keyword"
+msgid "json"
+msgstr "json"
+
+#: blocks/lottie/render.php:18
+msgid "Animation"
+msgstr "Animación"
+
+#: blocks/modal/block.json
+msgctxt "block title"
+msgid "Modal"
+msgstr "Ventana modal"
+
+#: blocks/modal/block.json
+msgctxt "block description"
+msgid "Content shown in a dialog when a link to its name is clicked."
+msgstr "Contenido que se abre en una ventana al pulsar un enlace a su nombre."
+
+#: blocks/modal/block.json
+msgctxt "block keyword"
+msgid "dialog"
+msgstr "diálogo"
+
+#: blocks/modal/block.json
+msgctxt "block keyword"
+msgid "popup"
+msgstr "ventana emergente"
+
+#: blocks/modal/block.json
+msgctxt "block keyword"
+msgid "lightbox"
+msgstr "caja de luz"
+
+#: blocks/modal/render.php:19
+msgid "Close"
+msgstr "Cerrar"
+
+#: blocks/progress/block.json
+msgctxt "block title"
+msgid "Progress bar"
+msgstr "Barra de progreso"
+
+#: blocks/progress/block.json
+msgctxt "block description"
+msgid "Shows a value as a filled bar."
+msgstr "Muestra un valor como una barra rellena."
+
+#: blocks/progress/block.json
+msgctxt "block keyword"
+msgid "bar"
+msgstr "barra"
+
+#: blocks/progress/block.json
+msgctxt "block keyword"
+msgid "skill"
+msgstr "habilidad"
+
+#: blocks/progress/block.json
+msgctxt "block keyword"
+msgid "percentage"
+msgstr "porcentaje"
+
+#: blocks/rating/block.json
+msgctxt "block title"
+msgid "Star rating"
+msgstr "Valoración con estrellas"
+
+#: blocks/rating/block.json
+msgctxt "block description"
+msgid "A rating shown as stars."
+msgstr "Una valoración mostrada con estrellas."
+
+#: blocks/rating/block.json
+msgctxt "block keyword"
+msgid "stars"
+msgstr "estrellas"
+
+#: blocks/rating/block.json
+msgctxt "block keyword"
+msgid "review"
+msgstr "reseña"
+
+#: blocks/rating/render.php:22
+msgid "%1$s out of %2$s"
+msgstr "%1$s de %2$s"
+
+#: blocks/scroll-progress/block.json
+msgctxt "block title"
+msgid "Scroll progress"
+msgstr "Progreso de lectura"
+
+#: blocks/scroll-progress/block.json
+msgctxt "block description"
+msgid "A bar that fills as the page is scrolled."
+msgstr "Una barra que se rellena al desplazarse por la página."
+
+#: blocks/scroll-progress/block.json
+msgctxt "block keyword"
+msgid "reading"
+msgstr "lectura"
+
+#: blocks/scroll-progress/block.json
+msgctxt "block keyword"
+msgid "progress"
+msgstr "progreso"
+
+#: blocks/shape-divider/block.json
+msgctxt "block title"
+msgid "Shape divider"
+msgstr "Separador con forma"
+
+#: blocks/shape-divider/block.json
+msgctxt "block description"
+msgid "A decorative edge between sections."
+msgstr "Un borde decorativo entre secciones."
+
+#: blocks/shape-divider/block.json
+msgctxt "block keyword"
+msgid "separator"
+msgstr "separador"
+
+#: blocks/shape-divider/block.json
+msgctxt "block keyword"
+msgid "wave"
+msgstr "onda"
+
+#: blocks/shape-divider/block.json
+msgctxt "block keyword"
+msgid "triangle"
+msgstr "triángulo"
+
+#: blocks/share/block.json
+msgctxt "block title"
+msgid "Share buttons"
+msgstr "Botones para compartir"
+
+#: blocks/share/block.json
+msgctxt "block description"
+msgid "Links to share the current page."
+msgstr "Enlaces para compartir la página actual."
+
+#: blocks/share/block.json
+msgctxt "block keyword"
+msgid "social"
+msgstr "redes sociales"
+
+#: blocks/share/block.json
+msgctxt "block keyword"
+msgid "share"
+msgstr "compartir"
+
+#: blocks/share/render.php:38
+msgid "Share by email"
+msgstr "Compartir por correo electrónico"
+
+#: blocks/share/render.php:38
+msgid "Share on %s"
+msgstr "Compartir en %s"
+
+#: blocks/tab/block.json
+msgctxt "block title"
+msgid "Tab"
+msgstr "Pestaña"
+
+#: blocks/tab/block.json
+msgctxt "block description"
+msgid "One tab of a Tabs block."
+msgstr "Una pestaña de un bloque Pestañas."
+
+#: blocks/tab/block.json blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "tab"
+msgstr "pestaña"
+
+#: blocks/tabs/block.json
+msgctxt "block title"
+msgid "Tabs"
+msgstr "Pestañas"
+
+#: blocks/tabs/block.json
+msgctxt "block description"
+msgid "Content split into tabs."
+msgstr "Contenido repartido en pestañas."
+
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "panel"
+msgstr "panel"
+
+#: blocks/text-path/block.json
+msgctxt "block title"
+msgid "Text path"
+msgstr "Texto en trazado"
+
+#: blocks/text-path/block.json
+msgctxt "block description"
+msgid "Text that follows a curve."
+msgstr "Texto que sigue una curva."
+
+#: blocks/text-path/block.json
+msgctxt "block keyword"
+msgid "curve"
+msgstr "curva"
+
+#: blocks/ticker/block.json
+msgctxt "block title"
+msgid "News ticker"
+msgstr "Teletipo de noticias"
+
+#: blocks/ticker/block.json
+msgctxt "block description"
+msgid "Latest posts scrolling in one line."
+msgstr "Las últimas entradas desplazándose en una línea."
+
+#: blocks/ticker/block.json
+msgctxt "block keyword"
+msgid "news"
+msgstr "noticias"
+
+#: blocks/ticker/block.json
+msgctxt "block keyword"
+msgid "marquee"
+msgstr "marquesina"
+
+#: blocks/ticker/block.json
+msgctxt "block keyword"
+msgid "posts"
+msgstr "entradas"
+
+#: blocks/toc/block.json
+msgctxt "block title"
+msgid "Table of contents"
+msgstr "Índice de contenidos"
+
+#: blocks/toc/block.json
+msgctxt "block description"
+msgid "Links to the headings of the current page."
+msgstr "Enlaces a los encabezados de la página actual."
+
+#: blocks/toc/block.json
+msgctxt "block keyword"
+msgid "contents"
+msgstr "contenidos"
+
+#: blocks/toc/block.json
+msgctxt "block keyword"
+msgid "headings"
+msgstr "encabezados"
+
+#: blocks/toc/block.json
+msgctxt "block keyword"
+msgid "index"
+msgstr "índice"
+
+#: blocks/toc/render.php:33
+msgid "Table of contents"
+msgstr "Índice de contenidos"
+
+#: blocks/views/block.json
+msgctxt "block title"
+msgid "Views counter"
+msgstr "Contador de visitas"
+
+#: blocks/views/block.json
+msgctxt "block description"
+msgid "How many times this post has been viewed."
+msgstr "Cuántas veces se ha visto esta entrada."
+
+#: blocks/views/block.json
+msgctxt "block keyword"
+msgid "views"
+msgstr "vistas"
+
+#: blocks/views/block.json
+msgctxt "block keyword"
+msgid "visits"
+msgstr "visitas"
+
+#: blocks/views/render.php:25
+msgid "Views today:"
+msgstr "Visitas hoy:"
+
+#: blocks/views/render.php:25
+msgid "Total views:"
+msgstr "Visitas totales:"
+
+#: blocks/widget-area/block.json
+msgctxt "block title"
+msgid "Widget area"
+msgstr "Área de widgets"
+
+#: blocks/widget-area/block.json
+msgctxt "block description"
+msgid "Shows the widgets of a classic sidebar."
+msgstr "Muestra los widgets de una barra lateral clásica."
+
+#: blocks/widget-area/block.json
+msgctxt "block keyword"
+msgid "sidebar"
+msgstr "barra lateral"
+
+#: blocks/widget-area/block.json
+msgctxt "block keyword"
+msgid "widgets"
+msgstr "widgets"
+
+#: includes/class-kheroa-core-blocks.php:92
+msgid "Previous"
+msgstr "Anterior"
+
+#: includes/class-kheroa-core-blocks.php:93
+msgid "Next"
+msgstr "Siguiente"
+
+#: includes/class-kheroa-core-blocks.php:222
+msgid "Invalid post."
+msgstr "Entrada no válida."
+
+#: includes/class-kheroa-core-blocks.php:250
+msgid "Carousel"
+msgstr "Carrusel"
+
+#: includes/class-kheroa-core-design.php:106
+msgid "Site design"
+msgstr "Diseño del sitio"
+
+#: includes/class-kheroa-core-design.php:107
+msgid "What the active block theme offers natively, and pages built with it."
+msgstr "Lo que ofrece de forma nativa el tema de bloques activo y las páginas creadas con él."
+
+#: includes/class-kheroa-core-design.php:168
+msgid "Serialized block markup, as saved in post_content."
+msgstr "Marcado de bloques serializado, tal como se guarda en post_content."
+
+#: includes/class-kheroa-core-design.php:174
+msgid "Design system of the theme"
+msgstr "Sistema de diseño del tema"
+
+#: includes/class-kheroa-core-design.php:175
+msgid "Everything the active block theme offers natively: layout widths, colour, gradient, typography, spacing and shadow presets, style variations, section styles, block styles, patterns, templates and template parts, with rules for building pages from a template or sketch. Call it first."
+msgstr "Todo lo que ofrece de forma nativa el tema de bloques activo: anchos de diseño, ajustes predefinidos de color, degradado, tipografía, espaciado y sombra, variaciones de estilo, estilos de sección, estilos de bloque, patrones, plantillas y partes de plantilla, con reglas para crear páginas a partir de una plantilla o un boceto. Llámala primero."
+
+#: includes/class-kheroa-core-design.php:183
+msgid "Also list the patterns that WordPress itself registers."
+msgstr "Incluir también los patrones que registra WordPress."
+
+#: includes/class-kheroa-core-design.php:188
+msgid "Also list the names of every registered block type."
+msgstr "Incluir también los nombres de todos los tipos de bloque registrados."
+
+#: includes/class-kheroa-core-design.php:203
+msgid "Markup of a pattern"
+msgstr "Marcado de un patrón"
+
+#: includes/class-kheroa-core-design.php:204
+msgid "Returns the block markup of a registered pattern, translated to the site language, so it can be adapted and inserted in a page."
+msgstr "Devuelve el marcado de bloques de un patrón registrado, traducido al idioma del sitio, para adaptarlo e insertarlo en una página."
+
+#: includes/class-kheroa-core-design.php:212
+msgid "Pattern name, as listed by kheroa-design/manifest."
+msgstr "Nombre del patrón, tal como lo lista kheroa-design/manifest."
+
+#: includes/class-kheroa-core-design.php:236
+msgid "Details of block types"
+msgstr "Detalles de tipos de bloque"
+
+#: includes/class-kheroa-core-design.php:237
+msgid "Attributes, supported design tools, styles and nesting rules of the given block types, to write valid markup for them."
+msgstr "Atributos, herramientas de diseño admitidas, estilos y reglas de anidación de los tipos de bloque indicados, para escribir marcado válido."
+
+#: includes/class-kheroa-core-design.php:265
+msgid "Check block markup"
+msgstr "Comprobar marcado de bloques"
+
+#: includes/class-kheroa-core-design.php:266
+msgid "Checks block markup against this site: unknown blocks, patterns or template parts, presets that do not exist, hard-coded colours, unregistered styles and content outside blocks. Errors block kheroa-design/create-page; warnings do not."
+msgstr "Comprueba el marcado de bloques contra este sitio: bloques, patrones o partes de plantilla desconocidos, ajustes predefinidos que no existen, colores fijos, estilos no registrados y contenido fuera de bloques. Los errores impiden kheroa-design/create-page; los avisos no."
+
+#: includes/class-kheroa-core-design.php:286
+msgid "Create a page from blocks"
+msgstr "Crear una página con bloques"
+
+#: includes/class-kheroa-core-design.php:287
+msgid "Creates a page from block markup after checking it, as a draft or pending review: publishing stays with a person. Can set the page template, the parent page and, with WPML, the language and the page it translates."
+msgstr "Crea una página a partir de marcado de bloques después de comprobarlo, como borrador o pendiente de revisión: publicarla queda en manos de una persona. Puede indicar la plantilla, la página superior y, con WPML, el idioma y la página que traduce."
+
+#: includes/class-kheroa-core-design.php:305
+msgid "Template slug from kheroa-design/manifest, for example full-width. Empty uses the default page template."
+msgstr "Slug de la plantilla según kheroa-design/manifest, por ejemplo full-width. Vacío usa la plantilla de página predeterminada."
+
+#: includes/class-kheroa-core-design.php:318
+msgid "WPML language code. Ignored when WPML is not active."
+msgstr "Código de idioma de WPML. Se ignora si WPML no está activo."
+
+#: includes/class-kheroa-core-design.php:323
+msgid "ID of the page this one translates (WPML)."
+msgstr "ID de la página que traduce esta (WPML)."
+
+#: includes/class-kheroa-core-design.php:350
+msgid "Apply a style variation"
+msgstr "Aplicar una variación de estilo"
+
+#: includes/class-kheroa-core-design.php:351
+msgid "Applies one of the theme style variations (colours, typography or a full style) to the site styles, as the Site Editor does. By default it only simulates and lists what would change; with dry_run false it saves the change as a Global Styles revision, which can be undone from the Site Editor."
+msgstr "Aplica una de las variaciones de estilo del tema (colores, tipografía o un estilo completo) a los estilos del sitio, como hace el editor del sitio. Por defecto solo simula y lista lo que cambiaría; con dry_run a false guarda el cambio como una revisión de los estilos globales, que se puede deshacer desde el editor del sitio."
+
+#: includes/class-kheroa-core-design.php:359
+msgid "Variation slug from kheroa-design/manifest."
+msgstr "Slug de la variación según kheroa-design/manifest."
+
+#: includes/class-kheroa-core-design.php:473
+msgid "There is no pattern with that name. List them with kheroa-design/manifest."
+msgstr "No hay ningún patrón con ese nombre. Lístalos con kheroa-design/manifest."
+
+#: includes/class-kheroa-core-design.php:548
+msgid "The markup is too large for one call."
+msgstr "El marcado es demasiado grande para una sola llamada."
+
+#: includes/class-kheroa-core-design.php:576
+msgid "The markup has errors. Fix them and try again; kheroa-design/validate-markup lists them."
+msgstr "El marcado tiene errores. Corrígelos y vuelve a intentarlo; kheroa-design/validate-markup los lista."
+
+#: includes/class-kheroa-core-design.php:586
+msgid "There is no template with that slug. List them with kheroa-design/manifest."
+msgstr "No hay ninguna plantilla con ese slug. Lístalas con kheroa-design/manifest."
+
+#: includes/class-kheroa-core-design.php:591
+msgid "The parent must be an existing page."
+msgstr "La página superior tiene que existir."
+
+#: includes/class-kheroa-core-design.php:599
+msgid "That language is not active in WPML."
+msgstr "Ese idioma no está activo en WPML."
+
+#: includes/class-kheroa-core-design.php:604
+msgid "translation_of must be an existing page, and WPML must be active."
+msgstr "translation_of tiene que ser una página existente y WPML tiene que estar activo."
+
+#: includes/class-kheroa-core-design.php:690
+msgid "There is no style variation with that slug. List them with kheroa-design/manifest."
+msgstr "No hay ninguna variación de estilo con ese slug. Lístalas con kheroa-design/manifest."
+
+#: includes/class-kheroa-core-design.php:701
+msgid "replaces all site styles"
+msgstr "sustituye todos los estilos del sitio"
+
+#: includes/class-kheroa-core-design.php:716
+msgid "The site styles could not be loaded."
+msgstr "No se han podido cargar los estilos del sitio."
+
+#: includes/class-kheroa-core-design.php:813
+msgid "Content outside any block becomes a Classic block. Wrap it in native blocks."
+msgstr "El contenido fuera de bloques se convierte en un bloque Clásico. Envuélvelo en bloques nativos."
+
+#: includes/class-kheroa-core-design.php:823
+msgid "This block type is not registered on the site."
+msgstr "Este tipo de bloque no está registrado en el sitio."
+
+#: includes/class-kheroa-core-design.php:825
+msgid "Raw HTML cannot be edited with the design tools. Use native blocks if they can do it."
+msgstr "El HTML personalizado no se puede editar con las herramientas de diseño. Usa bloques nativos si pueden hacerlo."
+
+#: includes/class-kheroa-core-design.php:829
+msgid "The referenced pattern does not exist."
+msgstr "El patrón al que hace referencia no existe."
+
+#: includes/class-kheroa-core-design.php:832
+msgid "The referenced template part does not exist."
+msgstr "La parte de plantilla a la que hace referencia no existe."
+
+#: includes/class-kheroa-core-design.php:838
+msgid "%1$s uses \"%2$s\", which is not a preset of this theme."
+msgstr "%1$s usa «%2$s», que no es un ajuste predefinido de este tema."
+
+#: includes/class-kheroa-core-design.php:847
+msgid "%s is not a preset of this theme."
+msgstr "%s no es un ajuste predefinido de este tema."
+
+#: includes/class-kheroa-core-design.php:852
+msgid "Hard-coded colour: it will not follow the style variations. Use a palette colour or a section style."
+msgstr "Color fijo: no seguirá las variaciones de estilo. Usa un color de la paleta o un estilo de sección."
+
+#: includes/class-kheroa-core-design.php:861
+msgid "is-style-%s is not a registered style for this block."
+msgstr "is-style-%s no es un estilo registrado para este bloque."
+
+#: includes/class-kheroa-core-forms.php:106
+msgid "privacy policy"
+msgstr "política de privacidad"
+
+#: includes/class-kheroa-core-forms.php:108
+msgid "I have read the %s."
+msgstr "He leído la %s."
+
+#: includes/class-kheroa-core-forms.php:136
+msgid "Email address"
+msgstr "Correo electrónico"
+
+#: includes/class-kheroa-core-forms.php:143
+msgid "How can I help?"
+msgstr "¿En qué puedo ayudarte?"
+
+#: includes/class-kheroa-core-forms.php:159
+msgid "Send message"
+msgstr "Enviar mensaje"
+
+#: includes/class-kheroa-core-forms.php:602
+msgid "Yes"
+msgstr "Sí"
+
+#: includes/class-kheroa-core-forms.php:602
+msgid "No"
+msgstr "No"
+
+#: includes/class-kheroa-core-forms.php:615
+msgid "New message from %s"
+msgstr "Nuevo mensaje desde %s"
+
+#: includes/convert/class-kheroa-core-convert-templates.php:142 includes/convert/class-kheroa-core-convert-templates.php:143
+msgid "Search"
+msgstr "Buscar"
+
+#: kheroa-core.php:219
+msgid "Recipient email address"
+msgstr "Correo de destino"
+
+#: kheroa-core.php:220
+msgid "Default job title"
+msgstr "Profesión predeterminada"
+
+#: kheroa-core.php:221
+msgid "Expertise, separated by commas"
+msgstr "Especialidades, separadas por comas"
+
+#: kheroa-core.php:222
+msgid "Organization"
+msgstr "Organización"
+
+#: kheroa-core.php:223
+msgid "Organization URL"
+msgstr "URL de la organización"
+
+#: kheroa-core.php:224
+msgid "Turnstile site key"
+msgstr "Clave pública de Turnstile"
+
+#: kheroa-core.php:225
+msgid "Turnstile secret key (leave blank to keep)"
+msgstr "Clave privada de Turnstile (en blanco para conservar)"
+
+#: kheroa-core.php:229
+msgid "Edit site content in Pages and Appearance > Editor. These settings remain when the theme changes."
+msgstr "Edita los contenidos en Páginas y Apariencia > Editor. Estos ajustes permanecen al cambiar de tema."
+
+#: kheroa-core.php:241
+msgid "Job title (%s)"
+msgstr "Profesión (%s)"
+
+#: kheroa-core.php:298
+msgid "Languages"
+msgstr "Idiomas"
+
+#: kheroa-core.php
+msgid "Kheroa Core"
+msgstr "Kheroa Core"
+
+#: kheroa-core.php
+msgid "Theme-independent content blocks, contact form, identity, WPML language links and design abilities for AI agents."
+msgstr "Bloques de contenido, formulario de contacto, identidad, enlaces de idioma de WPML y habilidades de diseño para agentes de IA, sin depender del tema."

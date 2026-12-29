@@ -1,0 +1,49 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/hotspots",
+	"title": "Image hotspots",
+	"category": "media",
+	"description": "An image with points that open a note.",
+	"keywords": [
+		"image",
+		"map",
+		"popover"
+	],
+	"textdomain": "kheroa-core",
+	"attributes": {
+		"imageId": {
+			"type": "number",
+			"default": 0
+		},
+		"imageUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"imageAlt": {
+			"type": "string",
+			"default": ""
+		},
+		"points": {
+			"type": "array",
+			"default": []
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": {
+			"margin": true
+		},
+		"align": [
+			"wide",
+			"full",
+			"left",
+			"right",
+			"center"
+		]
+	},
+	"editorScript": "kheroa-core-blocks-editor",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

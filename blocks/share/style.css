@@ -1,0 +1,6 @@
+/* Kheroa Core share links. */
+.wp-block-kheroa-core-share { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+.kheroa-share__tagline { margin: 0; font-weight: 600; }
+.kheroa-share__list { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.kheroa-share__list a { display: grid; place-items: center; inline-size: 2.5em; block-size: 2.5em; border: 1px solid currentColor; border-radius: 50%; color: inherit; }
+.kheroa-share__list svg { inline-size: 1.1em; block-size: 1.1em; fill: currentColor; }

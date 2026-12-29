@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/scroll-progress",
+	"title": "Scroll progress",
+	"category": "widgets",
+	"description": "A bar that fills as the page is scrolled.",
+	"keywords": [
+		"reading",
+		"progress"
+	],
+	"textdomain": "kheroa-core",
+	"attributes": {
+		"position": {
+			"type": "string",
+			"default": "flow"
+		},
+		"height": {
+			"type": "string",
+			"default": "10px"
+		},
+		"progressColor": {
+			"type": "string",
+			"default": ""
+		},
+		"trackColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "kheroa-core-blocks-editor",
+	"style": "file:./style.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

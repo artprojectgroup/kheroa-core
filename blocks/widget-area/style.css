@@ -1,0 +1,2 @@
+/* Kheroa Core widget area. */
+.wp-block-kheroa-core-widget-area > * + * { margin-block-start: 1.5rem; }

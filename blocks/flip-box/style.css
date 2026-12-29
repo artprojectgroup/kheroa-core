@@ -1,0 +1,21 @@
+/* Kheroa Core flip box: CSS only; turns on hover and keyboard focus, fades when motion is reduced. */
+.wp-block-kheroa-core-flip-box { display: grid; perspective: 1200px; }
+.wp-block-kheroa-core-flip-box > * { grid-area: 1 / 1; margin: 0 !important; backface-visibility: hidden; transition: transform .6s ease, opacity .6s ease; }
+.wp-block-kheroa-core-flip-box > :nth-child(2) { transform: rotateY(180deg); }
+.wp-block-kheroa-core-flip-box.is-flip-left > :nth-child(2) { transform: rotateY(-180deg); }
+.wp-block-kheroa-core-flip-box.is-flip-up > :nth-child(2) { transform: rotateX(-180deg); }
+.wp-block-kheroa-core-flip-box.is-flip-down > :nth-child(2) { transform: rotateX(180deg); }
+.wp-block-kheroa-core-flip-box:is(:hover, :focus-within) > :first-child { transform: rotateY(-180deg); }
+.wp-block-kheroa-core-flip-box.is-flip-left:is(:hover, :focus-within) > :first-child { transform: rotateY(180deg); }
+.wp-block-kheroa-core-flip-box.is-flip-up:is(:hover, :focus-within) > :first-child { transform: rotateX(180deg); }
+.wp-block-kheroa-core-flip-box.is-flip-down:is(:hover, :focus-within) > :first-child { transform: rotateX(-180deg); }
+.wp-block-kheroa-core-flip-box:is(:hover, :focus-within) > :nth-child(2) { transform: none; }
+@media (prefers-reduced-motion: reduce) {
+	.wp-block-kheroa-core-flip-box > * { transform: none !important; transition: opacity .2s; }
+	.wp-block-kheroa-core-flip-box > :nth-child(2) { opacity: 0; }
+	.wp-block-kheroa-core-flip-box:is(:hover, :focus-within) > :first-child { opacity: 0; }
+	.wp-block-kheroa-core-flip-box:is(:hover, :focus-within) > :nth-child(2) { opacity: 1; }
+}
+/* In the editor both faces are shown one under the other so they can be edited. */
+.editor-styles-wrapper .wp-block-kheroa-core-flip-box { display: block; }
+.editor-styles-wrapper .wp-block-kheroa-core-flip-box > * { transform: none !important; backface-visibility: visible; margin-block: 0 1rem !important; }

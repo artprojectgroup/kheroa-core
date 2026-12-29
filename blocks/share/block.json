@@ -1,0 +1,59 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/share",
+	"title": "Share buttons",
+	"category": "widgets",
+	"description": "Links to share the current page.",
+	"keywords": [
+		"social",
+		"share"
+	],
+	"textdomain": "kheroa-core",
+	"usesContext": [
+		"postId"
+	],
+	"attributes": {
+		"networks": {
+			"type": "array",
+			"default": [
+				"facebook",
+				"x",
+				"linkedin",
+				"whatsapp",
+				"email"
+			]
+		},
+		"tagline": {
+			"type": "string",
+			"default": ""
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"url": {
+			"type": "string",
+			"default": ""
+		},
+		"description": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"color": {
+			"text": true,
+			"background": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "kheroa-core-blocks-editor",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,5 @@
+/* Kheroa Core tooltip format and block names in the editor. */
+.kheroa-tip { position: relative; text-decoration: underline dotted; text-underline-offset: .2em; cursor: help; }
+.kheroa-tip::after { content: attr(data-tip); position: absolute; inset-block-end: calc(100% + .4em); inset-inline-start: 50%; translate: -50% 0; z-index: 10; inline-size: max-content; max-inline-size: min(18rem, 80vw); padding: .4em .6em; border-radius: 4px; background: var(--wp--preset--color--contrast, #111); color: var(--wp--preset--color--base, #fff); font-size: .85rem; line-height: 1.4; white-space: normal; text-align: start; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .15s; }
+.kheroa-tip:is(:hover, :focus)::after { opacity: 1; visibility: visible; }
+.kheroa-editor-caption { margin: 0 0 .5em; font-size: 12px; opacity: .7; }

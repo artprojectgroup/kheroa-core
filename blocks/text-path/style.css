@@ -1,0 +1,4 @@
+/* Kheroa Core text path. Closed shapes (circle, star, heart) are kept to a badge size. */
+.wp-block-kheroa-core-text-path svg { display: block; inline-size: 100%; block-size: auto; margin-inline: auto; overflow: visible; fill: currentColor; font-size: 28px; }
+.wp-block-kheroa-core-text-path.is-closed svg { max-inline-size: min(100%, 20rem); }
+.wp-block-kheroa-core-text-path a { fill: currentColor; }

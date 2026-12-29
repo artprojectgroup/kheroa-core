@@ -1,0 +1,1685 @@
+# Copyright (C) 2026 Art Project Group
+# This file is distributed under the GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: kheroa-core 0.1.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: kheroa-core\n"
+
+#: assets/blocks-editor.js:17
+msgid "End date and time (YYYY-MM-DD HH:MM)"
+msgstr ""
+
+#: assets/blocks-editor.js:18
+msgid "Time zone"
+msgstr ""
+
+#: assets/blocks-editor.js:19
+msgid "Show weeks"
+msgstr ""
+
+#: assets/blocks-editor.js:20
+msgid "Heading"
+msgstr ""
+
+#: assets/blocks-editor.js:21
+msgid "Subheading"
+msgstr ""
+
+#: assets/blocks-editor.js:22
+msgid "Link text"
+msgstr ""
+
+#: assets/blocks-editor.js:23 assets/blocks-editor.js:55 blocks/icon/editor.js:31
+msgid "Link"
+msgstr ""
+
+#: assets/blocks-editor.js:24 blocks/icon/editor.js:32
+msgid "Open link in a new tab"
+msgstr ""
+
+#: assets/blocks-editor.js:25
+msgid "Hide when the time is up"
+msgstr ""
+
+#: assets/blocks-editor.js:26
+msgid "Alignment"
+msgstr ""
+
+#: assets/blocks-editor.js:27
+msgid "Direction"
+msgstr ""
+
+#: assets/blocks-editor.js:28
+msgid "Minimum height"
+msgstr ""
+
+#: assets/blocks-editor.js:29
+msgid "Before label"
+msgstr ""
+
+#: assets/blocks-editor.js:30
+msgid "After label"
+msgstr ""
+
+#: assets/blocks-editor.js:31
+msgid "Before image alternative text"
+msgstr ""
+
+#: assets/blocks-editor.js:32
+msgid "After image alternative text"
+msgstr ""
+
+#: assets/blocks-editor.js:33
+msgid "Alternative text"
+msgstr ""
+
+#: assets/blocks-editor.js:34
+msgid "Starting position (%)"
+msgstr ""
+
+#: assets/blocks-editor.js:35
+msgid "Orientation"
+msgstr ""
+
+#: assets/blocks-editor.js:36
+msgid "Mode"
+msgstr ""
+
+#: assets/blocks-editor.js:37
+msgid "Points (JSON: x, y, title, text, link)"
+msgstr ""
+
+#: assets/blocks-editor.js:38
+msgid "Name (links to #name open it)"
+msgstr ""
+
+#: assets/blocks-editor.js:39
+msgid "Title"
+msgstr ""
+
+#: assets/blocks-editor.js:40
+msgid "Size"
+msgstr ""
+
+#: assets/blocks-editor.js:41 blocks/form-field/editor.js:93
+msgid "Value"
+msgstr ""
+
+#: assets/blocks-editor.js:42
+msgid "Unit"
+msgstr ""
+
+#: assets/blocks-editor.js:43
+msgid "Unit position"
+msgstr ""
+
+#: assets/blocks-editor.js:44
+msgid "Thousands separator"
+msgstr ""
+
+#: assets/blocks-editor.js:45
+msgid "Label"
+msgstr ""
+
+#: assets/blocks-editor.js:46
+msgid "Shape"
+msgstr ""
+
+#: assets/blocks-editor.js:47
+msgid "Filled colour (CSS)"
+msgstr ""
+
+#: assets/blocks-editor.js:48
+msgid "Unfilled colour (CSS)"
+msgstr ""
+
+#: assets/blocks-editor.js:49 blocks/form-field/editor.js:95
+msgid "Maximum"
+msgstr ""
+
+#: assets/blocks-editor.js:50
+msgid "Show value"
+msgstr ""
+
+#: assets/blocks-editor.js:51
+msgid "Striped"
+msgstr ""
+
+#: assets/blocks-editor.js:52
+msgid "Vertical tabs"
+msgstr ""
+
+#: assets/blocks-editor.js:53 blocks/form-field/editor.js:13
+msgid "Text"
+msgstr ""
+
+#: assets/blocks-editor.js:54
+msgid "Path"
+msgstr ""
+
+#: assets/blocks-editor.js:56
+msgid "Start offset (%)"
+msgstr ""
+
+#: assets/blocks-editor.js:57
+msgid "Position"
+msgstr ""
+
+#: assets/blocks-editor.js:58
+msgid "Height"
+msgstr ""
+
+#: assets/blocks-editor.js:59
+msgid "Colour (CSS)"
+msgstr ""
+
+#: assets/blocks-editor.js:60
+msgid "Flip horizontally"
+msgstr ""
+
+#: assets/blocks-editor.js:61
+msgid "Repeat"
+msgstr ""
+
+#: assets/blocks-editor.js:62
+msgid "Networks (JSON list)"
+msgstr ""
+
+#: assets/blocks-editor.js:63
+msgid "Tagline"
+msgstr ""
+
+#: assets/blocks-editor.js:64
+msgid "Description"
+msgstr ""
+
+#: assets/blocks-editor.js:65
+msgid "Heading levels (JSON list)"
+msgstr ""
+
+#: assets/blocks-editor.js:66
+msgid "Numbered list"
+msgstr ""
+
+#: assets/blocks-editor.js:67
+msgid "Bar colour (CSS)"
+msgstr ""
+
+#: assets/blocks-editor.js:68
+msgid "Track colour (CSS)"
+msgstr ""
+
+#: assets/blocks-editor.js:69
+msgid "Counters (JSON list: total, today)"
+msgstr ""
+
+#: assets/blocks-editor.js:70
+msgid "Separator"
+msgstr ""
+
+#: assets/blocks-editor.js:71
+msgid "Show labels"
+msgstr ""
+
+#: assets/blocks-editor.js:72
+msgid "Rating"
+msgstr ""
+
+#: assets/blocks-editor.js:73
+msgid "Show text"
+msgstr ""
+
+#: assets/blocks-editor.js:74 blocks/form-field/editor.js:79
+msgid "Type"
+msgstr ""
+
+#: assets/blocks-editor.js:75
+msgid "Data sets (JSON: label, values, colors)"
+msgstr ""
+
+#: assets/blocks-editor.js:76
+msgid "Legend"
+msgstr ""
+
+#: assets/blocks-editor.js:77
+msgid "Category axis label"
+msgstr ""
+
+#: assets/blocks-editor.js:78
+msgid "Value axis label"
+msgstr ""
+
+#: assets/blocks-editor.js:79
+msgid "Lottie JSON file URL"
+msgstr ""
+
+#: assets/blocks-editor.js:80
+msgid "Loop"
+msgstr ""
+
+#: assets/blocks-editor.js:81
+msgid "Play"
+msgstr ""
+
+#: assets/blocks-editor.js:82
+msgid "Speed"
+msgstr ""
+
+#: assets/blocks-editor.js:83
+msgid "Play backwards"
+msgstr ""
+
+#: assets/blocks-editor.js:84
+msgid "Maximum width"
+msgstr ""
+
+#: assets/blocks-editor.js:85
+msgid "Post type"
+msgstr ""
+
+#: assets/blocks-editor.js:86
+msgid "Number of items"
+msgstr ""
+
+#: assets/blocks-editor.js:87
+msgid "Show date"
+msgstr ""
+
+#: assets/blocks-editor.js:88
+msgid "Form"
+msgstr ""
+
+#: assets/blocks-editor.js:89
+msgid "Redirect to (URL)"
+msgstr ""
+
+#: assets/blocks-editor.js:90
+msgid "Widget area ID"
+msgstr ""
+
+#: assets/blocks-editor.js:91
+msgid "Home label"
+msgstr ""
+
+#: assets/blocks-editor.js:95
+msgid "Site time zone"
+msgstr ""
+
+#: assets/blocks-editor.js:95
+msgid "Visitor time zone"
+msgstr ""
+
+#: assets/blocks-editor.js:96
+msgid "Center"
+msgstr ""
+
+#: assets/blocks-editor.js:96 assets/blocks-editor.js:97
+msgid "Left"
+msgstr ""
+
+#: assets/blocks-editor.js:96 assets/blocks-editor.js:97
+msgid "Right"
+msgstr ""
+
+#: assets/blocks-editor.js:96
+msgid "Space between"
+msgstr ""
+
+#: assets/blocks-editor.js:97
+msgid "Up"
+msgstr ""
+
+#: assets/blocks-editor.js:97
+msgid "Down"
+msgstr ""
+
+#: assets/blocks-editor.js:98
+msgid "Horizontal"
+msgstr ""
+
+#: assets/blocks-editor.js:98
+msgid "Vertical"
+msgstr ""
+
+#: assets/blocks-editor.js:99
+msgid "Slider"
+msgstr ""
+
+#: assets/blocks-editor.js:99
+msgid "Switch"
+msgstr ""
+
+#: assets/blocks-editor.js:100
+msgid "Small"
+msgstr ""
+
+#: assets/blocks-editor.js:100
+msgid "Large"
+msgstr ""
+
+#: assets/blocks-editor.js:101
+msgid "After"
+msgstr ""
+
+#: assets/blocks-editor.js:101
+msgid "Before"
+msgstr ""
+
+#: assets/blocks-editor.js:103 blocks/form-field/editor.js:17
+msgid "Number"
+msgstr ""
+
+#: assets/blocks-editor.js:103
+msgid "Circle"
+msgstr ""
+
+#: assets/blocks-editor.js:108
+msgid "Bottom edge"
+msgstr ""
+
+#: assets/blocks-editor.js:108
+msgid "Top edge"
+msgstr ""
+
+#: assets/blocks-editor.js:109
+msgid "In the content"
+msgstr ""
+
+#: assets/blocks-editor.js:109
+msgid "Fixed at the top"
+msgstr ""
+
+#: assets/blocks-editor.js:109
+msgid "Fixed at the bottom"
+msgstr ""
+
+#: assets/blocks-editor.js:111
+msgid "Bars"
+msgstr ""
+
+#: assets/blocks-editor.js:111
+msgid "Horizontal bars"
+msgstr ""
+
+#: assets/blocks-editor.js:111
+msgid "Lines"
+msgstr ""
+
+#: assets/blocks-editor.js:111
+msgid "Area"
+msgstr ""
+
+#: assets/blocks-editor.js:111
+msgid "Pie"
+msgstr ""
+
+#: assets/blocks-editor.js:111
+msgid "Doughnut"
+msgstr ""
+
+#: assets/blocks-editor.js:111
+msgid "Polar area"
+msgstr ""
+
+#: assets/blocks-editor.js:112
+msgid "Top"
+msgstr ""
+
+#: assets/blocks-editor.js:112
+msgid "Bottom"
+msgstr ""
+
+#: assets/blocks-editor.js:112
+msgid "Hidden"
+msgstr ""
+
+#: assets/blocks-editor.js:113
+msgid "Automatically"
+msgstr ""
+
+#: assets/blocks-editor.js:113
+msgid "When visible"
+msgstr ""
+
+#: assets/blocks-editor.js:113
+msgid "On hover"
+msgstr ""
+
+#: assets/blocks-editor.js:113
+msgid "On click"
+msgstr ""
+
+#: assets/blocks-editor.js:113
+msgid "With scrolling"
+msgstr ""
+
+#: assets/blocks-editor.js:114
+msgid "Log in"
+msgstr ""
+
+#: assets/blocks-editor.js:114 blocks/login/render.php:28
+msgid "Register"
+msgstr ""
+
+#: assets/blocks-editor.js:114
+msgid "Lost password"
+msgstr ""
+
+#: assets/blocks-editor.js:118
+msgid "Front"
+msgstr ""
+
+#: assets/blocks-editor.js:118
+msgid "Back"
+msgstr ""
+
+#: assets/blocks-editor.js:131
+msgid "Before image"
+msgstr ""
+
+#: assets/blocks-editor.js:131
+msgid "After image"
+msgstr ""
+
+#: assets/blocks-editor.js:131
+msgid "Image"
+msgstr ""
+
+#: assets/blocks-editor.js:145
+msgid "Replace"
+msgstr ""
+
+#: assets/blocks-editor.js:145
+msgid "Choose image"
+msgstr ""
+
+#: assets/blocks-editor.js:159
+msgid "Not valid JSON yet."
+msgstr ""
+
+#: assets/blocks-editor.js:223
+msgid "Settings"
+msgstr ""
+
+#: assets/blocks-editor.js:251
+msgid "Nothing to show yet: fill in the settings in the sidebar."
+msgstr ""
+
+#: assets/blocks-editor.js:269 assets/blocks-editor.js:282
+msgid "Tooltip"
+msgstr ""
+
+#: assets/blocks-editor.js:296
+msgid "Tooltip text"
+msgstr ""
+
+#: assets/blocks-editor.js:303
+msgid "Apply"
+msgstr ""
+
+#: assets/blocks-editor.js:307
+msgid "Remove"
+msgstr ""
+
+#: blocks/before-after/block.json
+msgctxt "block title"
+msgid "Before and after"
+msgstr ""
+
+#: blocks/before-after/block.json
+msgctxt "block description"
+msgid "Compares two images with a slider."
+msgstr ""
+
+#: blocks/before-after/block.json
+msgctxt "block keyword"
+msgid "compare"
+msgstr ""
+
+#: blocks/before-after/block.json blocks/hotspots/block.json
+msgctxt "block keyword"
+msgid "image"
+msgstr ""
+
+#: blocks/before-after/block.json
+msgctxt "block keyword"
+msgid "slider"
+msgstr ""
+
+#: blocks/before-after/render.php:45
+msgid "Show after"
+msgstr ""
+
+#: blocks/before-after/render.php:46
+msgid "Before and after position"
+msgstr ""
+
+#: blocks/breadcrumbs/block.json
+msgctxt "block title"
+msgid "Breadcrumbs"
+msgstr ""
+
+#: blocks/breadcrumbs/block.json
+msgctxt "block description"
+msgid "The path from the home page to the current page."
+msgstr ""
+
+#: blocks/breadcrumbs/block.json
+msgctxt "block keyword"
+msgid "navigation"
+msgstr ""
+
+#: blocks/breadcrumbs/block.json
+msgctxt "block keyword"
+msgid "path"
+msgstr ""
+
+#: blocks/breadcrumbs/render.php:16
+msgid "Home"
+msgstr ""
+
+#: blocks/breadcrumbs/render.php:42
+msgid "Search results for “%s”"
+msgstr ""
+
+#: blocks/breadcrumbs/render.php:44 includes/convert/class-kheroa-core-convert-templates.php:138
+msgid "Page not found"
+msgstr ""
+
+#: blocks/breadcrumbs/render.php:57
+msgid "Breadcrumbs"
+msgstr ""
+
+#: blocks/chart/block.json
+msgctxt "block title"
+msgid "Chart"
+msgstr ""
+
+#: blocks/chart/block.json
+msgctxt "block description"
+msgid "A bar, line or pie chart drawn as SVG, with its data table."
+msgstr ""
+
+#: blocks/chart/block.json
+msgctxt "block keyword"
+msgid "graph"
+msgstr ""
+
+#: blocks/chart/block.json
+msgctxt "block keyword"
+msgid "data"
+msgstr ""
+
+#: blocks/chart/block.json blocks/views/block.json
+msgctxt "block keyword"
+msgid "statistics"
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block title"
+msgid "Countdown"
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block description"
+msgid "Counts down to a date and time."
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block keyword"
+msgid "timer"
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block keyword"
+msgid "date"
+msgstr ""
+
+#: blocks/countdown/block.json
+msgctxt "block keyword"
+msgid "clock"
+msgstr ""
+
+#: blocks/countdown/render.php:25
+msgid "Weeks"
+msgstr ""
+
+#: blocks/countdown/render.php:26
+msgid "Days"
+msgstr ""
+
+#: blocks/countdown/render.php:27
+msgid "Hours"
+msgstr ""
+
+#: blocks/countdown/render.php:28
+msgid "Minutes"
+msgstr ""
+
+#: blocks/countdown/render.php:29
+msgid "Seconds"
+msgstr ""
+
+#: blocks/counter/block.json
+msgctxt "block title"
+msgid "Counter"
+msgstr ""
+
+#: blocks/counter/block.json
+msgctxt "block description"
+msgid "A number that counts up when it scrolls into view."
+msgstr ""
+
+#: blocks/counter/block.json
+msgctxt "block keyword"
+msgid "number"
+msgstr ""
+
+#: blocks/counter/block.json
+msgctxt "block keyword"
+msgid "statistic"
+msgstr ""
+
+#: blocks/counter/block.json blocks/text-path/block.json
+msgctxt "block keyword"
+msgid "circle"
+msgstr ""
+
+#: blocks/flip-box/block.json
+msgctxt "block title"
+msgid "Flip box"
+msgstr ""
+
+#: blocks/flip-box/block.json
+msgctxt "block description"
+msgid "A box that turns over on hover or focus to show its back side."
+msgstr ""
+
+#: blocks/flip-box/block.json
+msgctxt "block keyword"
+msgid "card"
+msgstr ""
+
+#: blocks/flip-box/block.json
+msgctxt "block keyword"
+msgid "flip"
+msgstr ""
+
+#: blocks/flip-box/block.json
+msgctxt "block keyword"
+msgid "hover"
+msgstr ""
+
+#: blocks/form/block.json
+msgctxt "block title"
+msgid "Form"
+msgstr ""
+
+#: blocks/form/block.json
+msgctxt "block description"
+msgid "A contact form that sends its entries by email."
+msgstr ""
+
+#: blocks/form/block.json blocks/form-field/block.json
+msgctxt "block keyword"
+msgid "form"
+msgstr ""
+
+#: blocks/form/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr ""
+
+#: blocks/form/block.json
+msgctxt "block keyword"
+msgid "email"
+msgstr ""
+
+#: blocks/form/editor.js:16 blocks/form-field/editor.js:81 includes/class-kheroa-core-forms.php:129
+msgid "Name"
+msgstr ""
+
+#: blocks/form/editor.js:17 blocks/form/editor.js:52 blocks/form-field/editor.js:14 blocks/login/render.php:26
+msgid "Email"
+msgstr ""
+
+#: blocks/form/editor.js:18
+msgid "Message"
+msgstr ""
+
+#: blocks/form/editor.js:53
+msgid "Send to"
+msgstr ""
+
+#: blocks/form/editor.js:53
+msgid "Separate several addresses with commas. Empty: the recipient in Settings → Kheroa Core."
+msgstr ""
+
+#: blocks/form/editor.js:54
+msgid "Subject"
+msgstr ""
+
+#: blocks/form/editor.js:54
+msgid "Use [field name] to insert a value, for example [subject]."
+msgstr ""
+
+#: blocks/form/editor.js:55
+msgid "Reply-to field"
+msgstr ""
+
+#: blocks/form/editor.js:55
+msgid "Name of the email field the reply goes to."
+msgstr ""
+
+#: blocks/form/editor.js:59
+msgid "Button and messages"
+msgstr ""
+
+#: blocks/form/editor.js:60
+msgid "Button text"
+msgstr ""
+
+#: blocks/form/editor.js:61
+msgid "Message when sent"
+msgstr ""
+
+#: blocks/form/editor.js:62
+msgid "Message on error"
+msgstr ""
+
+#: blocks/form/editor.js:72 blocks/form/render.php:57
+msgid "Send"
+msgstr ""
+
+#: blocks/form/render.php:21
+msgid "Thank you. Your message has been sent."
+msgstr ""
+
+#: blocks/form/render.php:22
+msgid "Your message could not be sent. Please try again later."
+msgstr ""
+
+#: blocks/form/render.php:23
+msgid "Please check the required fields and try again."
+msgstr ""
+
+#: blocks/form/render.php:45
+msgid "Leave this field empty"
+msgstr ""
+
+#: blocks/form-field/block.json
+msgctxt "block title"
+msgid "Form field"
+msgstr ""
+
+#: blocks/form-field/block.json
+msgctxt "block description"
+msgid "A field of the Form block: text, choices, rating, range, time, file and more."
+msgstr ""
+
+#: blocks/form-field/block.json
+msgctxt "block keyword"
+msgid "field"
+msgstr ""
+
+#: blocks/form-field/block.json
+msgctxt "block keyword"
+msgid "input"
+msgstr ""
+
+#: blocks/form-field/editor.js:15
+msgid "Phone"
+msgstr ""
+
+#: blocks/form-field/editor.js:16
+msgid "Website"
+msgstr ""
+
+#: blocks/form-field/editor.js:18
+msgid "Date"
+msgstr ""
+
+#: blocks/form-field/editor.js:19
+msgid "Time"
+msgstr ""
+
+#: blocks/form-field/editor.js:20
+msgid "Long text"
+msgstr ""
+
+#: blocks/form-field/editor.js:21
+msgid "Drop-down"
+msgstr ""
+
+#: blocks/form-field/editor.js:22
+msgid "Single choice"
+msgstr ""
+
+#: blocks/form-field/editor.js:23
+msgid "Multiple choice"
+msgstr ""
+
+#: blocks/form-field/editor.js:24
+msgid "Star rating"
+msgstr ""
+
+#: blocks/form-field/editor.js:25
+msgid "Range slider"
+msgstr ""
+
+#: blocks/form-field/editor.js:26
+msgid "Password"
+msgstr ""
+
+#: blocks/form-field/editor.js:27
+msgid "File upload"
+msgstr ""
+
+#: blocks/form-field/editor.js:28
+msgid "Hidden value"
+msgstr ""
+
+#: blocks/form-field/editor.js:29
+msgid "Consent checkbox"
+msgstr ""
+
+#: blocks/form-field/editor.js:45
+msgid "Empty: “I have read the privacy policy.” with a link"
+msgstr ""
+
+#: blocks/form-field/editor.js:53 blocks/form-field/render.php:98
+msgid "Choose an option"
+msgstr ""
+
+#: blocks/form-field/editor.js:55
+msgid "Add options in the sidebar"
+msgstr ""
+
+#: blocks/form-field/editor.js:66
+msgid "Label…"
+msgstr ""
+
+#: blocks/form-field/editor.js:78
+msgid "Field"
+msgstr ""
+
+#: blocks/form-field/editor.js:82
+msgid "Lowercase letters, numbers, hyphens and underscores. Used in the email and in [name] placeholders."
+msgstr ""
+
+#: blocks/form-field/editor.js:88
+msgid "Placeholder"
+msgstr ""
+
+#: blocks/form-field/editor.js:89
+msgid "Required"
+msgstr ""
+
+#: blocks/form-field/editor.js:90
+msgid "Rows"
+msgstr ""
+
+#: blocks/form-field/editor.js:91
+msgid "Options (one per line)"
+msgstr ""
+
+#: blocks/form-field/editor.js:92
+msgid "Images (one URL per line, same order as the options)"
+msgstr ""
+
+#: blocks/form-field/editor.js:93
+msgid "Starting value"
+msgstr ""
+
+#: blocks/form-field/editor.js:94
+msgid "Minimum"
+msgstr ""
+
+#: blocks/form-field/editor.js:95
+msgid "Number of stars"
+msgstr ""
+
+#: blocks/form-field/editor.js:96
+msgid "Step"
+msgstr ""
+
+#: blocks/form-field/editor.js:97
+msgid "Allowed extensions (comma separated)"
+msgstr ""
+
+#: blocks/form-field/editor.js:97
+msgid "Empty: images, PDF and documents."
+msgstr ""
+
+#: blocks/form-field/editor.js:98
+msgid "Maximum size (MB)"
+msgstr ""
+
+#: blocks/form-field/render.php:65
+msgid "%1$d of %2$d"
+msgstr ""
+
+#: blocks/form-field/render.php:110
+msgid "Allowed: %1$s. Maximum %2$s MB."
+msgstr ""
+
+#: blocks/hotspots/block.json
+msgctxt "block title"
+msgid "Image hotspots"
+msgstr ""
+
+#: blocks/hotspots/block.json
+msgctxt "block description"
+msgid "An image with points that open a note."
+msgstr ""
+
+#: blocks/hotspots/block.json
+msgctxt "block keyword"
+msgid "map"
+msgstr ""
+
+#: blocks/hotspots/block.json
+msgctxt "block keyword"
+msgid "popover"
+msgstr ""
+
+#: blocks/hotspots/render.php:31
+msgid "Point %d"
+msgstr ""
+
+#: blocks/hotspots/render.php:43
+msgid "More"
+msgstr ""
+
+#: blocks/icon/block.json
+msgctxt "block title"
+msgid "Icon"
+msgstr ""
+
+#: blocks/icon/block.json
+msgctxt "block description"
+msgid "An SVG icon stored in the block, without icon fonts."
+msgstr ""
+
+#: blocks/icon/block.json
+msgctxt "block keyword"
+msgid "icon"
+msgstr ""
+
+#: blocks/icon/block.json blocks/lottie/block.json blocks/text-path/block.json
+msgctxt "block keyword"
+msgid "svg"
+msgstr ""
+
+#: blocks/icon/block.json
+msgctxt "block keyword"
+msgid "font awesome"
+msgstr ""
+
+#: blocks/icon/editor.js:28
+msgid "Icon"
+msgstr ""
+
+#: blocks/icon/editor.js:29
+msgid "Size (px, em or rem)"
+msgstr ""
+
+#: blocks/icon/editor.js:30
+msgid "Accessible label (empty if decorative)"
+msgstr ""
+
+#: blocks/icon/editor.js:33
+msgid "Circle background"
+msgstr ""
+
+#: blocks/languages/block.json
+msgctxt "block title"
+msgid "Languages · WPML"
+msgstr ""
+
+#: blocks/languages/block.json
+msgctxt "block description"
+msgid "Links to translations of the current content in all available WPML languages."
+msgstr ""
+
+#: blocks/languages/editor.js:10
+msgid "Languages · WPML"
+msgstr ""
+
+#: blocks/login/block.json
+msgctxt "block title"
+msgid "Account form"
+msgstr ""
+
+#: blocks/login/block.json
+msgctxt "block description"
+msgid "Log in, register or lost password form."
+msgstr ""
+
+#: blocks/login/block.json
+msgctxt "block keyword"
+msgid "login"
+msgstr ""
+
+#: blocks/login/block.json
+msgctxt "block keyword"
+msgid "register"
+msgstr ""
+
+#: blocks/login/block.json
+msgctxt "block keyword"
+msgid "password"
+msgstr ""
+
+#: blocks/login/render.php:18
+msgid "Logged in as %s."
+msgstr ""
+
+#: blocks/login/render.php:18
+msgid "Log out"
+msgstr ""
+
+#: blocks/login/render.php:21
+msgid "User registration is currently not allowed."
+msgstr ""
+
+#: blocks/login/render.php:25
+msgid "Username"
+msgstr ""
+
+#: blocks/login/render.php:33
+msgid "Username or email address"
+msgstr ""
+
+#: blocks/login/render.php:35
+msgid "Get new password"
+msgstr ""
+
+#: blocks/lottie/block.json
+msgctxt "block title"
+msgid "Lottie animation"
+msgstr ""
+
+#: blocks/lottie/block.json
+msgctxt "block description"
+msgid "Plays a Lottie JSON animation."
+msgstr ""
+
+#: blocks/lottie/block.json
+msgctxt "block keyword"
+msgid "animation"
+msgstr ""
+
+#: blocks/lottie/block.json
+msgctxt "block keyword"
+msgid "json"
+msgstr ""
+
+#: blocks/lottie/render.php:18
+msgid "Animation"
+msgstr ""
+
+#: blocks/modal/block.json
+msgctxt "block title"
+msgid "Modal"
+msgstr ""
+
+#: blocks/modal/block.json
+msgctxt "block description"
+msgid "Content shown in a dialog when a link to its name is clicked."
+msgstr ""
+
+#: blocks/modal/block.json
+msgctxt "block keyword"
+msgid "dialog"
+msgstr ""
+
+#: blocks/modal/block.json
+msgctxt "block keyword"
+msgid "popup"
+msgstr ""
+
+#: blocks/modal/block.json
+msgctxt "block keyword"
+msgid "lightbox"
+msgstr ""
+
+#: blocks/modal/render.php:19
+msgid "Close"
+msgstr ""
+
+#: blocks/progress/block.json
+msgctxt "block title"
+msgid "Progress bar"
+msgstr ""
+
+#: blocks/progress/block.json
+msgctxt "block description"
+msgid "Shows a value as a filled bar."
+msgstr ""
+
+#: blocks/progress/block.json
+msgctxt "block keyword"
+msgid "bar"
+msgstr ""
+
+#: blocks/progress/block.json
+msgctxt "block keyword"
+msgid "skill"
+msgstr ""
+
+#: blocks/progress/block.json
+msgctxt "block keyword"
+msgid "percentage"
+msgstr ""
+
+#: blocks/rating/block.json
+msgctxt "block title"
+msgid "Star rating"
+msgstr ""
+
+#: blocks/rating/block.json
+msgctxt "block description"
+msgid "A rating shown as stars."
+msgstr ""
+
+#: blocks/rating/block.json
+msgctxt "block keyword"
+msgid "stars"
+msgstr ""
+
+#: blocks/rating/block.json
+msgctxt "block keyword"
+msgid "review"
+msgstr ""
+
+#: blocks/rating/render.php:22
+msgid "%1$s out of %2$s"
+msgstr ""
+
+#: blocks/scroll-progress/block.json
+msgctxt "block title"
+msgid "Scroll progress"
+msgstr ""
+
+#: blocks/scroll-progress/block.json
+msgctxt "block description"
+msgid "A bar that fills as the page is scrolled."
+msgstr ""
+
+#: blocks/scroll-progress/block.json
+msgctxt "block keyword"
+msgid "reading"
+msgstr ""
+
+#: blocks/scroll-progress/block.json
+msgctxt "block keyword"
+msgid "progress"
+msgstr ""
+
+#: blocks/shape-divider/block.json
+msgctxt "block title"
+msgid "Shape divider"
+msgstr ""
+
+#: blocks/shape-divider/block.json
+msgctxt "block description"
+msgid "A decorative edge between sections."
+msgstr ""
+
+#: blocks/shape-divider/block.json
+msgctxt "block keyword"
+msgid "separator"
+msgstr ""
+
+#: blocks/shape-divider/block.json
+msgctxt "block keyword"
+msgid "wave"
+msgstr ""
+
+#: blocks/shape-divider/block.json
+msgctxt "block keyword"
+msgid "triangle"
+msgstr ""
+
+#: blocks/share/block.json
+msgctxt "block title"
+msgid "Share buttons"
+msgstr ""
+
+#: blocks/share/block.json
+msgctxt "block description"
+msgid "Links to share the current page."
+msgstr ""
+
+#: blocks/share/block.json
+msgctxt "block keyword"
+msgid "social"
+msgstr ""
+
+#: blocks/share/block.json
+msgctxt "block keyword"
+msgid "share"
+msgstr ""
+
+#: blocks/share/render.php:38
+msgid "Share by email"
+msgstr ""
+
+#: blocks/share/render.php:38
+msgid "Share on %s"
+msgstr ""
+
+#: blocks/tab/block.json
+msgctxt "block title"
+msgid "Tab"
+msgstr ""
+
+#: blocks/tab/block.json
+msgctxt "block description"
+msgid "One tab of a Tabs block."
+msgstr ""
+
+#: blocks/tab/block.json blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "tab"
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block title"
+msgid "Tabs"
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block description"
+msgid "Content split into tabs."
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "panel"
+msgstr ""
+
+#: blocks/text-path/block.json
+msgctxt "block title"
+msgid "Text path"
+msgstr ""
+
+#: blocks/text-path/block.json
+msgctxt "block description"
+msgid "Text that follows a curve."
+msgstr ""
+
+#: blocks/text-path/block.json
+msgctxt "block keyword"
+msgid "curve"
+msgstr ""
+
+#: blocks/ticker/block.json
+msgctxt "block title"
+msgid "News ticker"
+msgstr ""
+
+#: blocks/ticker/block.json
+msgctxt "block description"
+msgid "Latest posts scrolling in one line."
+msgstr ""
+
+#: blocks/ticker/block.json
+msgctxt "block keyword"
+msgid "news"
+msgstr ""
+
+#: blocks/ticker/block.json
+msgctxt "block keyword"
+msgid "marquee"
+msgstr ""
+
+#: blocks/ticker/block.json
+msgctxt "block keyword"
+msgid "posts"
+msgstr ""
+
+#: blocks/toc/block.json
+msgctxt "block title"
+msgid "Table of contents"
+msgstr ""
+
+#: blocks/toc/block.json
+msgctxt "block description"
+msgid "Links to the headings of the current page."
+msgstr ""
+
+#: blocks/toc/block.json
+msgctxt "block keyword"
+msgid "contents"
+msgstr ""
+
+#: blocks/toc/block.json
+msgctxt "block keyword"
+msgid "headings"
+msgstr ""
+
+#: blocks/toc/block.json
+msgctxt "block keyword"
+msgid "index"
+msgstr ""
+
+#: blocks/toc/render.php:33
+msgid "Table of contents"
+msgstr ""
+
+#: blocks/views/block.json
+msgctxt "block title"
+msgid "Views counter"
+msgstr ""
+
+#: blocks/views/block.json
+msgctxt "block description"
+msgid "How many times this post has been viewed."
+msgstr ""
+
+#: blocks/views/block.json
+msgctxt "block keyword"
+msgid "views"
+msgstr ""
+
+#: blocks/views/block.json
+msgctxt "block keyword"
+msgid "visits"
+msgstr ""
+
+#: blocks/views/render.php:25
+msgid "Views today:"
+msgstr ""
+
+#: blocks/views/render.php:25
+msgid "Total views:"
+msgstr ""
+
+#: blocks/widget-area/block.json
+msgctxt "block title"
+msgid "Widget area"
+msgstr ""
+
+#: blocks/widget-area/block.json
+msgctxt "block description"
+msgid "Shows the widgets of a classic sidebar."
+msgstr ""
+
+#: blocks/widget-area/block.json
+msgctxt "block keyword"
+msgid "sidebar"
+msgstr ""
+
+#: blocks/widget-area/block.json
+msgctxt "block keyword"
+msgid "widgets"
+msgstr ""
+
+#: includes/class-kheroa-core-blocks.php:92
+msgid "Previous"
+msgstr ""
+
+#: includes/class-kheroa-core-blocks.php:93
+msgid "Next"
+msgstr ""
+
+#: includes/class-kheroa-core-blocks.php:222
+msgid "Invalid post."
+msgstr ""
+
+#: includes/class-kheroa-core-blocks.php:250
+msgid "Carousel"
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:106
+msgid "Site design"
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:107
+msgid "What the active block theme offers natively, and pages built with it."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:168
+msgid "Serialized block markup, as saved in post_content."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:174
+msgid "Design system of the theme"
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:175
+msgid "Everything the active block theme offers natively: layout widths, colour, gradient, typography, spacing and shadow presets, style variations, section styles, block styles, patterns, templates and template parts, with rules for building pages from a template or sketch. Call it first."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:183
+msgid "Also list the patterns that WordPress itself registers."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:188
+msgid "Also list the names of every registered block type."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:203
+msgid "Markup of a pattern"
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:204
+msgid "Returns the block markup of a registered pattern, translated to the site language, so it can be adapted and inserted in a page."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:212
+msgid "Pattern name, as listed by kheroa-design/manifest."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:236
+msgid "Details of block types"
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:237
+msgid "Attributes, supported design tools, styles and nesting rules of the given block types, to write valid markup for them."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:265
+msgid "Check block markup"
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:266
+msgid "Checks block markup against this site: unknown blocks, patterns or template parts, presets that do not exist, hard-coded colours, unregistered styles and content outside blocks. Errors block kheroa-design/create-page; warnings do not."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:286
+msgid "Create a page from blocks"
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:287
+msgid "Creates a page from block markup after checking it, as a draft or pending review: publishing stays with a person. Can set the page template, the parent page and, with WPML, the language and the page it translates."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:305
+msgid "Template slug from kheroa-design/manifest, for example full-width. Empty uses the default page template."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:318
+msgid "WPML language code. Ignored when WPML is not active."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:323
+msgid "ID of the page this one translates (WPML)."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:350
+msgid "Apply a style variation"
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:351
+msgid "Applies one of the theme style variations (colours, typography or a full style) to the site styles, as the Site Editor does. By default it only simulates and lists what would change; with dry_run false it saves the change as a Global Styles revision, which can be undone from the Site Editor."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:359
+msgid "Variation slug from kheroa-design/manifest."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:473
+msgid "There is no pattern with that name. List them with kheroa-design/manifest."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:548
+msgid "The markup is too large for one call."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:576
+msgid "The markup has errors. Fix them and try again; kheroa-design/validate-markup lists them."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:586
+msgid "There is no template with that slug. List them with kheroa-design/manifest."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:591
+msgid "The parent must be an existing page."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:599
+msgid "That language is not active in WPML."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:604
+msgid "translation_of must be an existing page, and WPML must be active."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:690
+msgid "There is no style variation with that slug. List them with kheroa-design/manifest."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:701
+msgid "replaces all site styles"
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:716
+msgid "The site styles could not be loaded."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:813
+msgid "Content outside any block becomes a Classic block. Wrap it in native blocks."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:823
+msgid "This block type is not registered on the site."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:825
+msgid "Raw HTML cannot be edited with the design tools. Use native blocks if they can do it."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:829
+msgid "The referenced pattern does not exist."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:832
+msgid "The referenced template part does not exist."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:838
+msgid "%1$s uses \"%2$s\", which is not a preset of this theme."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:847
+msgid "%s is not a preset of this theme."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:852
+msgid "Hard-coded colour: it will not follow the style variations. Use a palette colour or a section style."
+msgstr ""
+
+#: includes/class-kheroa-core-design.php:861
+msgid "is-style-%s is not a registered style for this block."
+msgstr ""
+
+#: includes/class-kheroa-core-forms.php:106
+msgid "privacy policy"
+msgstr ""
+
+#: includes/class-kheroa-core-forms.php:108
+msgid "I have read the %s."
+msgstr ""
+
+#: includes/class-kheroa-core-forms.php:136
+msgid "Email address"
+msgstr ""
+
+#: includes/class-kheroa-core-forms.php:143
+msgid "How can I help?"
+msgstr ""
+
+#: includes/class-kheroa-core-forms.php:159
+msgid "Send message"
+msgstr ""
+
+#: includes/class-kheroa-core-forms.php:602
+msgid "Yes"
+msgstr ""
+
+#: includes/class-kheroa-core-forms.php:602
+msgid "No"
+msgstr ""
+
+#: includes/class-kheroa-core-forms.php:615
+msgid "New message from %s"
+msgstr ""
+
+#: includes/convert/class-kheroa-core-convert-templates.php:142 includes/convert/class-kheroa-core-convert-templates.php:143
+msgid "Search"
+msgstr ""
+
+#: kheroa-core.php:219
+msgid "Recipient email address"
+msgstr ""
+
+#: kheroa-core.php:220
+msgid "Default job title"
+msgstr ""
+
+#: kheroa-core.php:221
+msgid "Expertise, separated by commas"
+msgstr ""
+
+#: kheroa-core.php:222
+msgid "Organization"
+msgstr ""
+
+#: kheroa-core.php:223
+msgid "Organization URL"
+msgstr ""
+
+#: kheroa-core.php:224
+msgid "Turnstile site key"
+msgstr ""
+
+#: kheroa-core.php:225
+msgid "Turnstile secret key (leave blank to keep)"
+msgstr ""
+
+#: kheroa-core.php:229
+msgid "Edit site content in Pages and Appearance > Editor. These settings remain when the theme changes."
+msgstr ""
+
+#: kheroa-core.php:241
+msgid "Job title (%s)"
+msgstr ""
+
+#: kheroa-core.php:298
+msgid "Languages"
+msgstr ""
+
+#: kheroa-core.php
+msgid "Kheroa Core"
+msgstr ""
+
+#: kheroa-core.php
+msgid "Theme-independent content blocks, contact form, identity, WPML language links and design abilities for AI agents."
+msgstr ""

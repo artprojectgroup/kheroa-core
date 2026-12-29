@@ -1,0 +1,43 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/rating",
+	"title": "Star rating",
+	"category": "widgets",
+	"description": "A rating shown as stars.",
+	"keywords": [
+		"stars",
+		"review"
+	],
+	"textdomain": "kheroa-core",
+	"attributes": {
+		"rating": {
+			"type": "number",
+			"default": 5
+		},
+		"max": {
+			"type": "number",
+			"default": 5
+		},
+		"showText": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"color": {
+			"text": true
+		},
+		"spacing": {
+			"margin": true
+		},
+		"typography": {
+			"fontSize": true
+		}
+	},
+	"editorScript": "kheroa-core-blocks-editor",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

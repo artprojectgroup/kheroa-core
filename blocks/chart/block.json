@@ -1,0 +1,58 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/chart",
+	"title": "Chart",
+	"category": "widgets",
+	"description": "A bar, line or pie chart drawn as SVG, with its data table.",
+	"keywords": [
+		"graph",
+		"data",
+		"statistics"
+	],
+	"textdomain": "kheroa-core",
+	"attributes": {
+		"type": {
+			"type": "string",
+			"default": "bar"
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"labels": {
+			"type": "array",
+			"default": []
+		},
+		"datasets": {
+			"type": "array",
+			"default": []
+		},
+		"legend": {
+			"type": "string",
+			"default": "top"
+		},
+		"xLabel": {
+			"type": "string",
+			"default": ""
+		},
+		"yLabel": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": {
+			"margin": true
+		},
+		"align": [
+			"wide",
+			"full"
+		]
+	},
+	"editorScript": "kheroa-core-blocks-editor",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

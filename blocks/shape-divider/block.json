@@ -1,0 +1,54 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/shape-divider",
+	"title": "Shape divider",
+	"category": "design",
+	"description": "A decorative edge between sections.",
+	"keywords": [
+		"separator",
+		"wave",
+		"triangle"
+	],
+	"textdomain": "kheroa-core",
+	"attributes": {
+		"shape": {
+			"type": "string",
+			"default": "triangle"
+		},
+		"position": {
+			"type": "string",
+			"default": "bottom"
+		},
+		"height": {
+			"type": "string",
+			"default": ""
+		},
+		"color": {
+			"type": "string",
+			"default": ""
+		},
+		"flip": {
+			"type": "boolean",
+			"default": false
+		},
+		"repeat": {
+			"type": "number",
+			"default": 1
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"full",
+			"wide"
+		],
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "kheroa-core-blocks-editor",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

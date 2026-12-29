@@ -1,0 +1,4 @@
+/* Links take the surrounding text colour (like core Navigation), so the switcher stays readable on dark
+   headers; a link colour chosen in the block's Color panel still wins (it prints a more specific rule). */
+.wp-block-kheroa-core-languages { display: flex; flex-wrap: wrap; gap: .25em .75em; }
+.wp-block-kheroa-core-languages a:where(:not(.wp-element-button)) { color: inherit; }

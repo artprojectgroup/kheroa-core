@@ -1,0 +1,51 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/ticker",
+	"title": "News ticker",
+	"category": "widgets",
+	"description": "Latest posts scrolling in one line.",
+	"keywords": [
+		"news",
+		"marquee",
+		"posts"
+	],
+	"textdomain": "kheroa-core",
+	"attributes": {
+		"postType": {
+			"type": "string",
+			"default": "post"
+		},
+		"number": {
+			"type": "number",
+			"default": 5
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"showDate": {
+			"type": "boolean",
+			"default": false
+		},
+		"speed": {
+			"type": "number",
+			"default": 30
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"color": {
+			"text": true,
+			"background": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "kheroa-core-blocks-editor",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

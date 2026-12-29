@@ -1,0 +1,5 @@
+/* Kheroa Core table of contents. */
+.kheroa-toc__list { margin: 0; padding-inline-start: 1.25em; }
+.kheroa-toc__level-1 { margin-inline-start: 1em; }
+.kheroa-toc__level-2 { margin-inline-start: 2em; }
+.kheroa-toc__level-3 { margin-inline-start: 3em; }

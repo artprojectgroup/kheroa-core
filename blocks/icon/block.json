@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/icon",
+	"title": "Icon",
+	"category": "media",
+	"description": "An SVG icon stored in the block, without icon fonts.",
+	"keywords": [ "icon", "svg", "font awesome" ],
+	"textdomain": "kheroa-core",
+	"attributes": {
+		"set": { "type": "string", "default": "" },
+		"name": { "type": "string", "default": "" },
+		"viewBox": { "type": "string", "default": "0 0 24 24" },
+		"paths": { "type": "array", "default": [] },
+		"flip": { "type": "boolean", "default": false },
+		"size": { "type": "string", "default": "1.5em" },
+		"label": { "type": "string", "default": "" },
+		"url": { "type": "string", "default": "" },
+		"linkTarget": { "type": "string", "default": "" },
+		"justification": { "type": "string", "default": "" },
+		"circle": { "type": "boolean", "default": false }
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"color": { "text": true, "background": true, "link": false },
+		"spacing": { "margin": true, "padding": true },
+		"__experimentalBorder": { "radius": true, "width": true, "color": true }
+	},
+	"editorScript": "file:./editor.js",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

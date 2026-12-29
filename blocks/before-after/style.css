@@ -1,0 +1,14 @@
+/* Kheroa Core before/after. */
+.wp-block-kheroa-core-before-after { margin-inline: 0; }
+.kheroa-ba__stage { position: relative; display: grid; overflow: hidden; }
+.kheroa-ba__stage > img { grid-area: 1 / 1; display: block; inline-size: 100%; block-size: 100%; object-fit: cover; }
+.is-horizontal .kheroa-ba__after { clip-path: inset(0 0 0 var(--kheroa-ba, 50%)); }
+.is-vertical .kheroa-ba__after { clip-path: inset(var(--kheroa-ba, 50%) 0 0 0); }
+.is-switch .kheroa-ba__after { clip-path: none; opacity: calc(var(--kheroa-ba, 0%) / 100%); transition: opacity .3s; }
+.is-horizontal:not(.is-switch) .kheroa-ba__stage::after { content: ""; position: absolute; inset-block: 0; inset-inline-start: var(--kheroa-ba, 50%); inline-size: 2px; translate: -1px 0; background: #fff; box-shadow: 0 0 4px rgb(0 0 0 / .5); pointer-events: none; }
+.is-vertical:not(.is-switch) .kheroa-ba__stage::after { content: ""; position: absolute; inset-inline: 0; inset-block-start: var(--kheroa-ba, 50%); block-size: 2px; translate: 0 -1px; background: #fff; box-shadow: 0 0 4px rgb(0 0 0 / .5); pointer-events: none; }
+.kheroa-ba__label { position: absolute; inset-block-start: .75em; padding: .2em .6em; border-radius: 4px; background: rgb(0 0 0 / .6); color: #fff; font-size: .85em; }
+.kheroa-ba__label--before { inset-inline-start: .75em; }
+.kheroa-ba__label--after { inset-inline-end: .75em; }
+.kheroa-ba__range { display: block; box-sizing: border-box; inline-size: 100%; margin: .5em 0 0; accent-color: currentColor; }
+.kheroa-ba__switch { margin-block-start: .5em; }

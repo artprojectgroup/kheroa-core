@@ -1,0 +1,39 @@
+/* Design details of content converted from another builder. Loaded only on sites with converted content. */
+/* Builders size columns with their padding inside the width. */
+:where(.wp-block-column) { box-sizing: border-box; }
+/* Background blend modes (column and container backgrounds). */
+.kheroa-blend-multiply { background-blend-mode: multiply; }
+.kheroa-blend-screen { background-blend-mode: screen; }
+.kheroa-blend-overlay { background-blend-mode: overlay; }
+.kheroa-blend-darken { background-blend-mode: darken; }
+.kheroa-blend-lighten { background-blend-mode: lighten; }
+.kheroa-blend-color-dodge { background-blend-mode: color-dodge; }
+.kheroa-blend-color-burn { background-blend-mode: color-burn; }
+.kheroa-blend-hard-light { background-blend-mode: hard-light; }
+.kheroa-blend-soft-light { background-blend-mode: soft-light; }
+.kheroa-blend-difference { background-blend-mode: difference; }
+.kheroa-blend-exclusion { background-blend-mode: exclusion; }
+.kheroa-blend-hue { background-blend-mode: hue; }
+.kheroa-blend-saturation { background-blend-mode: saturation; }
+.kheroa-blend-color { background-blend-mode: color; }
+.kheroa-blend-luminosity { background-blend-mode: luminosity; }
+/* Separator widths and alignment. */
+.wp-block-separator[class*="kheroa-w-"] { max-width: none; }
+.kheroa-w-5 { width: 5%; } .kheroa-w-10 { width: 10%; } .kheroa-w-15 { width: 15%; } .kheroa-w-20 { width: 20%; } .kheroa-w-25 { width: 25%; } .kheroa-w-30 { width: 30%; } .kheroa-w-35 { width: 35%; } .kheroa-w-40 { width: 40%; } .kheroa-w-45 { width: 45%; } .kheroa-w-50 { width: 50%; } .kheroa-w-55 { width: 55%; } .kheroa-w-60 { width: 60%; } .kheroa-w-65 { width: 65%; } .kheroa-w-70 { width: 70%; } .kheroa-w-75 { width: 75%; } .kheroa-w-80 { width: 80%; } .kheroa-w-85 { width: 85%; } .kheroa-w-90 { width: 90%; } .kheroa-w-95 { width: 95%; }
+.wp-block-separator.kheroa-align-left { margin-left: 0 !important; margin-right: auto !important; }
+.wp-block-separator.kheroa-align-right { margin-left: auto !important; margin-right: 0 !important; }
+:where(.wp-block-separator.has-background:not(.is-style-dots)) { border: 0; height: 1px; }
+/* Gallery captions below the image. */
+.wp-block-gallery.kheroa-caption-below .wp-block-image { flex-direction: column; }
+.wp-block-gallery.kheroa-caption-below .wp-block-image figcaption.wp-element-caption { position: static; max-height: none; overflow: visible; margin: .75em 0 0; padding: 0; background: none; color: inherit; font-size: inherit; text-align: center; text-shadow: none; }
+.wp-block-gallery.kheroa-caption-below .wp-block-image figcaption strong { font-weight: inherit; text-transform: uppercase; }
+.wp-block-gallery.kheroa-caption-below .wp-block-image img { height: auto; }
+/* Carousel arrows. */
+.kheroa-carousel-wrap { position: relative; }
+.kheroa-carousel-wrap > .kheroa-carousel-prev, .kheroa-carousel-wrap > .kheroa-carousel-next { position: absolute; inset-block-start: 40%; z-index: 2; inline-size: 2.5rem; block-size: 3.5rem; border: 0; background: rgb(0 0 0 / .45); color: #fff; font-size: 1.5rem; line-height: 1; cursor: pointer; }
+.kheroa-carousel-wrap > .kheroa-carousel-prev { inset-inline-start: 0; }
+.kheroa-carousel-wrap > .kheroa-carousel-next { inset-inline-end: 0; }
+.kheroa-carousel-wrap > button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+/* Converted slides: an overlay drawn with ::after stays behind the slide content. */
+.kheroa-slide{position:relative}
+.kheroa-slide>*{position:relative;z-index:1}

@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/tabs",
+	"title": "Tabs",
+	"category": "design",
+	"description": "Content split into tabs.",
+	"keywords": [
+		"tab",
+		"panel"
+	],
+	"textdomain": "kheroa-core",
+	"allowedBlocks": [
+		"kheroa-core/tab"
+	],
+	"attributes": {
+		"vertical": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "kheroa-core-blocks-editor",
+	"style": "file:./style.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

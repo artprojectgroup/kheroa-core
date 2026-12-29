@@ -1,0 +1,7 @@
+/* Kheroa Core icon: size via a custom property so block spacing and colour controls keep working. */
+.wp-block-kheroa-core-icon { display: flex; flex-shrink: 0; font-size: var(--kheroa-core-icon-size, 1.5em); line-height: 1; }
+.wp-block-kheroa-core-icon.is-justified-center { justify-content: center; }
+.wp-block-kheroa-core-icon.is-justified-right { justify-content: flex-end; }
+.wp-block-kheroa-core-icon a { color: inherit; display: inline-flex; }
+.wp-block-kheroa-core-icon svg { display: block; }
+.wp-block-kheroa-core-icon.is-style-circle svg { box-sizing: content-box; padding: .5em; border-radius: 50%; background: currentColor; }

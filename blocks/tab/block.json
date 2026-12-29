@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/tab",
+	"title": "Tab",
+	"category": "design",
+	"description": "One tab of a Tabs block.",
+	"keywords": [
+		"tab"
+	],
+	"textdomain": "kheroa-core",
+	"parent": [
+		"kheroa-core/tabs"
+	],
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"reusable": false
+	},
+	"editorScript": "kheroa-core-blocks-editor",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

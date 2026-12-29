@@ -1,0 +1,50 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/views",
+	"title": "Views counter",
+	"category": "widgets",
+	"description": "How many times this post has been viewed.",
+	"keywords": [
+		"views",
+		"visits",
+		"statistics"
+	],
+	"textdomain": "kheroa-core",
+	"usesContext": [
+		"postId"
+	],
+	"attributes": {
+		"show": {
+			"type": "array",
+			"default": [
+				"total",
+				"today"
+			]
+		},
+		"separator": {
+			"type": "string",
+			"default": " | "
+		},
+		"labels": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"color": {
+			"text": true,
+			"background": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "kheroa-core-blocks-editor",
+	"style": "file:./style.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

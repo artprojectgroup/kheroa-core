@@ -1,0 +1,14 @@
+/* Kheroa Core countdown. Colours come from the block colour controls and the theme. */
+.wp-block-kheroa-core-countdown { text-align: center; }
+.wp-block-kheroa-core-countdown.is-justified-left { text-align: start; }
+.wp-block-kheroa-core-countdown.is-justified-right { text-align: end; }
+.kheroa-countdown__heading { font-size: 1.25em; font-weight: 600; margin: 0; }
+.kheroa-countdown__subheading { margin: .25em 0 0; }
+.kheroa-countdown__timer { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--wp--preset--spacing--30, 1rem); margin: 1em 0; }
+.kheroa-countdown__unit { display: flex; flex-direction: column; min-inline-size: 4.5em; padding: .5em; border: 1px solid currentColor; border-radius: 6px; }
+.kheroa-countdown__value { font-size: 2em; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.kheroa-countdown__label { font-size: .8em; text-transform: uppercase; letter-spacing: .05em; }
+.is-justified-left > .kheroa-countdown__timer { justify-content: flex-start; }
+.is-justified-right > .kheroa-countdown__timer { justify-content: flex-end; }
+.is-justified-space-between > .kheroa-countdown__timer { justify-content: space-between; }
+.kheroa-countdown__unit { text-align: center; }

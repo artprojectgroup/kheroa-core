@@ -1,0 +1,9 @@
+/* Kheroa Core chart. The data table is kept for screen readers. */
+.wp-block-kheroa-core-chart { margin-inline: 0; }
+.kheroa-chart__title { font-weight: 700; margin-block-end: .5em; text-align: center; }
+.kheroa-chart__plot svg { display: block; inline-size: 100%; block-size: auto; overflow: visible; }
+.kheroa-chart__plot text { fill: currentColor; font-size: 12px; }
+.kheroa-chart__plot .grid { stroke: currentColor; stroke-opacity: .15; }
+.kheroa-chart__legend { display: flex; flex-wrap: wrap; justify-content: center; gap: .5em 1.25em; margin: .5em 0; padding: 0; list-style: none; font-size: .9em; }
+.kheroa-chart__legend span { display: inline-block; inline-size: .9em; block-size: .9em; margin-inline-end: .4em; border-radius: 2px; vertical-align: -.1em; }
+.kheroa-chart__data { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

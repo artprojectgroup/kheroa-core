@@ -1,0 +1,61 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/progress",
+	"title": "Progress bar",
+	"category": "widgets",
+	"description": "Shows a value as a filled bar.",
+	"keywords": [
+		"bar",
+		"skill",
+		"percentage"
+	],
+	"textdomain": "kheroa-core",
+	"attributes": {
+		"value": {
+			"type": "number",
+			"default": 0
+		},
+		"max": {
+			"type": "number",
+			"default": 100
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"unit": {
+			"type": "string",
+			"default": "%"
+		},
+		"showValue": {
+			"type": "boolean",
+			"default": true
+		},
+		"striped": {
+			"type": "boolean",
+			"default": false
+		},
+		"filledColor": {
+			"type": "string",
+			"default": ""
+		},
+		"unfilledColor": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"color": {
+			"text": true
+		},
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "kheroa-core-blocks-editor",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

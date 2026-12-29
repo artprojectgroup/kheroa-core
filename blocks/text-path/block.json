@@ -1,0 +1,52 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/text-path",
+	"title": "Text path",
+	"category": "text",
+	"description": "Text that follows a curve.",
+	"keywords": [
+		"curve",
+		"circle",
+		"svg"
+	],
+	"textdomain": "kheroa-core",
+	"attributes": {
+		"text": {
+			"type": "string",
+			"default": ""
+		},
+		"path": {
+			"type": "string",
+			"default": "wave_1"
+		},
+		"url": {
+			"type": "string",
+			"default": ""
+		},
+		"linkTarget": {
+			"type": "string",
+			"default": ""
+		},
+		"startOffset": {
+			"type": "number",
+			"default": 0
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"color": {
+			"text": true
+		},
+		"spacing": {
+			"margin": true
+		},
+		"typography": {
+			"fontSize": true
+		}
+	},
+	"editorScript": "kheroa-core-blocks-editor",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

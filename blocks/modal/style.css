@@ -1,0 +1,11 @@
+/* Kheroa Core modal. */
+dialog.wp-block-kheroa-core-modal { inline-size: min(36rem, calc(100vw - 2rem)); max-block-size: calc(100dvh - 2rem); padding: 0; border: 1px solid currentColor; border-radius: 8px; background: var(--wp--preset--color--base, #fff); color: var(--wp--preset--color--contrast, #111); }
+dialog.wp-block-kheroa-core-modal.is-large { inline-size: min(60rem, calc(100vw - 2rem)); }
+dialog.wp-block-kheroa-core-modal::backdrop { background: rgb(0 0 0 / .6); }
+.kheroa-modal__header { display: flex; align-items: center; gap: 1rem; padding: 1rem 1.25rem; border-block-end: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+.kheroa-modal__title { margin: 0; font-size: 1.25em; }
+.kheroa-modal__header form { margin-inline-start: auto; }
+.kheroa-modal__close { border: 0; background: none; color: inherit; font-size: 1.75em; line-height: 1; cursor: pointer; }
+.kheroa-modal__body { padding: 1.25rem; }
+/* In the editor the dialog content is shown inline. */
+.editor-styles-wrapper .wp-block-kheroa-core-modal { display: block; position: static; inline-size: auto; }

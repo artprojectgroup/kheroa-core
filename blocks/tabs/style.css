@@ -1,0 +1,8 @@
+/* Kheroa Core tabs. Before the script runs every panel shows its own title. */
+.wp-block-kheroa-core-tabs.is-enhanced.is-vertical { display: grid; grid-template-columns: minmax(10rem, max-content) 1fr; gap: 1.5rem; }
+.kheroa-tabs__list { display: flex; flex-wrap: wrap; gap: .25rem; margin-block-end: 1rem; border-block-end: 1px solid color-mix(in srgb, currentColor 25%, transparent); }
+.is-vertical .kheroa-tabs__list { flex-direction: column; margin: 0; border: 0; border-inline-end: 1px solid color-mix(in srgb, currentColor 25%, transparent); }
+.kheroa-tabs__tab { padding: .6em 1em; border: 0; border-block-end: 3px solid transparent; background: none; color: inherit; font: inherit; cursor: pointer; text-align: start; }
+.is-vertical .kheroa-tabs__tab { border-block-end: 0; border-inline-end: 3px solid transparent; }
+.kheroa-tabs__tab[aria-selected="true"] { border-color: currentColor; font-weight: 700; }
+.wp-block-kheroa-core-tabs:not(.is-enhanced) > .wp-block-kheroa-core-tab + .wp-block-kheroa-core-tab { margin-block-start: 1.5rem; }

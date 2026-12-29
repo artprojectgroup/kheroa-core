@@ -1,0 +1,3 @@
+/* Kheroa Core account form: fields take their look from the theme. */
+.wp-block-kheroa-core-login label { display: block; margin-block-end: .25em; }
+.wp-block-kheroa-core-login :where(input[type="text"], input[type="email"], input[type="password"]) { inline-size: 100%; font: inherit; }

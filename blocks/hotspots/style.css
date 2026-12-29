@@ -1,0 +1,10 @@
+/* Kheroa Core image hotspots: native popovers anchored to their point where anchor positioning exists. */
+.kheroa-hs__stage { position: relative; display: inline-block; max-inline-size: 100%; }
+.kheroa-hs__stage > img { display: block; max-inline-size: 100%; block-size: auto; }
+.kheroa-hs__point { position: absolute; translate: -50% -50%; display: grid; place-items: center; min-inline-size: 2em; block-size: 2em; padding: 0 .5em; border: 2px solid currentColor; border-radius: 999px; background: var(--wp--preset--color--base, #fff); color: var(--wp--preset--color--contrast, #111); font: inherit; font-weight: 700; line-height: 1; text-decoration: none; cursor: pointer; }
+.kheroa-hs__popover { max-inline-size: min(22rem, 90vw); padding: 1em; border: 1px solid currentColor; border-radius: 6px; background: var(--wp--preset--color--base, #fff); color: var(--wp--preset--color--contrast, #111); }
+@supports (position-area: top) {
+	.kheroa-hs__popover { margin: 0; position-area: top; position-try-fallbacks: flip-block, flip-inline; margin-block-end: .5em; }
+}
+.kheroa-hs__title { font-weight: 700; margin: 0 0 .25em; }
+.kheroa-hs__text > :last-child { margin-block-end: 0; }

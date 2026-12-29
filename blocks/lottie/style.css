@@ -1,0 +1,6 @@
+/* Kheroa Core Lottie. */
+.wp-block-kheroa-core-lottie { margin-inline: auto; }
+.wp-block-kheroa-core-lottie.alignleft { margin-inline: 0 auto; }
+.wp-block-kheroa-core-lottie.alignright { margin-inline: auto 0; }
+.kheroa-lottie__player { min-block-size: 2rem; }
+.kheroa-lottie__player svg { display: block; }

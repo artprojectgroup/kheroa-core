@@ -1,0 +1,107 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/form-field",
+	"title": "Form field",
+	"category": "widgets",
+	"description": "A field of the Form block: text, choices, rating, range, time, file and more.",
+	"keywords": [
+		"field",
+		"input",
+		"form"
+	],
+	"textdomain": "kheroa-core",
+	"ancestor": [
+		"kheroa-core/form"
+	],
+	"attributes": {
+		"type": {
+			"type": "string",
+			"default": "text",
+			"enum": [
+				"text",
+				"email",
+				"tel",
+				"url",
+				"number",
+				"date",
+				"time",
+				"textarea",
+				"select",
+				"radio",
+				"checkbox",
+				"consent",
+				"hidden",
+				"password",
+				"range",
+				"rating",
+				"file"
+			]
+		},
+		"name": {
+			"type": "string",
+			"default": ""
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"placeholder": {
+			"type": "string",
+			"default": ""
+		},
+		"required": {
+			"type": "boolean",
+			"default": false
+		},
+		"rows": {
+			"type": "number",
+			"default": 4
+		},
+		"options": {
+			"type": "string",
+			"default": ""
+		},
+		"description": {
+			"type": "string",
+			"default": ""
+		},
+		"images": {
+			"type": "string",
+			"default": ""
+		},
+		"value": {
+			"type": "string",
+			"default": ""
+		},
+		"min": {
+			"type": "string",
+			"default": ""
+		},
+		"max": {
+			"type": "string",
+			"default": ""
+		},
+		"step": {
+			"type": "string",
+			"default": ""
+		},
+		"accept": {
+			"type": "string",
+			"default": ""
+		},
+		"maxSize": {
+			"type": "number",
+			"default": 5
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false,
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "file:./editor.js",
+	"render": "file:./render.php"
+}

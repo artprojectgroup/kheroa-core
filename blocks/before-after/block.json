@@ -1,0 +1,78 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "kheroa-core/before-after",
+	"title": "Before and after",
+	"category": "media",
+	"description": "Compares two images with a slider.",
+	"keywords": [
+		"compare",
+		"image",
+		"slider"
+	],
+	"textdomain": "kheroa-core",
+	"attributes": {
+		"beforeId": {
+			"type": "number",
+			"default": 0
+		},
+		"beforeUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"beforeAlt": {
+			"type": "string",
+			"default": ""
+		},
+		"beforeLabel": {
+			"type": "string",
+			"default": ""
+		},
+		"afterId": {
+			"type": "number",
+			"default": 0
+		},
+		"afterUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"afterAlt": {
+			"type": "string",
+			"default": ""
+		},
+		"afterLabel": {
+			"type": "string",
+			"default": ""
+		},
+		"offset": {
+			"type": "number",
+			"default": 50
+		},
+		"orientation": {
+			"type": "string",
+			"default": "horizontal"
+		},
+		"mode": {
+			"type": "string",
+			"default": "slider"
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": {
+			"margin": true
+		},
+		"align": [
+			"wide",
+			"full",
+			"left",
+			"right",
+			"center"
+		]
+	},
+	"editorScript": "kheroa-core-blocks-editor",
+	"style": "file:./style.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

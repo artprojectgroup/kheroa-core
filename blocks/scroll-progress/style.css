@@ -1,0 +1,10 @@
+/* Kheroa Core scroll progress: CSS scroll-driven animation, with view.js as fallback. */
+.wp-block-kheroa-core-scroll-progress { block-size: var(--kheroa-sp-height, 10px); background: var(--kheroa-sp-track, color-mix(in srgb, currentColor 15%, transparent)); overflow: hidden; }
+.wp-block-kheroa-core-scroll-progress.is-top, .wp-block-kheroa-core-scroll-progress.is-bottom { position: fixed; inset-inline: 0; z-index: 99; margin: 0 !important; }
+.wp-block-kheroa-core-scroll-progress.is-top { inset-block-start: var(--wp-admin--admin-bar--height, 0px); }
+.wp-block-kheroa-core-scroll-progress.is-bottom { inset-block-end: 0; }
+.wp-block-kheroa-core-scroll-progress > span { display: block; block-size: 100%; background: var(--kheroa-sp-fill, currentColor); transform-origin: 0 50%; transform: scaleX(0); }
+@supports (animation-timeline: scroll()) {
+	.wp-block-kheroa-core-scroll-progress > span { animation: kheroa-sp linear both; animation-timeline: scroll(root); }
+}
+@keyframes kheroa-sp { to { transform: scaleX(1); } }

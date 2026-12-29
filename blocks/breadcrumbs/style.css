@@ -1,0 +1,3 @@
+/* Kheroa Core breadcrumbs. */
+.wp-block-kheroa-core-breadcrumbs ol { display: flex; flex-wrap: wrap; gap: .25em; margin: 0; padding: 0; list-style: none; }
+.wp-block-kheroa-core-breadcrumbs li + li::before { content: "/"; margin-inline-end: .25em; opacity: .6; }
