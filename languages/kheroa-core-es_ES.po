@@ -1633,7 +1633,7 @@ msgstr "No"
 msgid "New message from %s"
 msgstr "Nuevo mensaje desde %s"
 
-#: includes/convert/class-kheroa-core-convert-builder.php:2007 includes/convert/class-kheroa-core-convert-templates.php:142 includes/convert/class-kheroa-core-convert-templates.php:143
+#: includes/convert/class-kheroa-core-convert-builder.php:2011 includes/convert/class-kheroa-core-convert-templates.php:142 includes/convert/class-kheroa-core-convert-templates.php:143
 msgid "Search"
 msgstr "Buscar"
 

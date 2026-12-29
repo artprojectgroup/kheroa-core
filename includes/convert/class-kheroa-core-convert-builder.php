@@ -1020,16 +1020,20 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 		$video    = (string) ( $options['video'] ?? '' );
 		$overlay  = (string) ( $options['overlay'] ?? '' );
 		$image    = preg_match( '/^url\(\s*["\']?([^"\')]+)["\']?\s*\)$/', $found['|']['background-image'] ?? '', $m ) ? $m[1] : '';
+		$covered  = '' !== $video || ( '' !== $image && '' !== $overlay );
 		$shapes   = (array) ( $options['shapes'] ?? array() );
 		$children = array_merge( $shapes['top'] ?? array(), $children, $shapes['bottom'] ?? array() );
 		if ( $shapes ) {
 			$found['|'] = ( $found['|'] ?? array() ) + array( 'position' => 'relative' );
 			// On the edges of the section whatever its padding, and under the content, as in the editors.
-			$class   = '.' . self::class_of( $node );
+			$class   = '.' . self::class_of( $node ) . ( $covered ? '>.wp-block-cover__inner-container' : '' );
 			$divider = '>.wp-block-kheroa-core-shape-divider';
+			if ( $covered ) {
+				$this->add_css( $class . '{position:static}' );
+			}
 			$this->add_css( $class . $divider . '{position:absolute;left:0;right:0;width:auto;max-width:none!important;margin:0!important}' . $class . $divider . '.is-top{top:0}' . $class . $divider . ':not(.is-top){bottom:0}' . $class . '>:not(.wp-block-kheroa-core-shape-divider){position:relative;z-index:1}' );
 		}
-		if ( '' === $video && ( '' === $image || '' === $overlay ) ) {
+		if ( ! $covered ) {
 			if ( '' !== $overlay ) {
 				$found['|'] = Kheroa_Core_Convert_Css::veil( $found['|'] ?? array(), $overlay );
 			}
