@@ -20,7 +20,7 @@ Bloques de contenido, formulario de contacto y herramientas de diseño que se qu
 
 ## Description
 
-**Kheroa Core** guarda en un plugin lo que no debería depender del tema. También es la base de los conversores que pasan una web de un maquetador a bloques, como Kheroa Bridge for Avada y Kheroa Bridge for Elementor.
+**Kheroa Core** guarda en un plugin lo que no debería depender del tema. También es la base de los conversores Kheroa Bridge, que pasan una web de un maquetador a bloques.
 
 ### Características
 

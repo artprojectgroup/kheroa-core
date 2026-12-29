@@ -101,7 +101,7 @@ Kheroa_Core_Imported::register();
  * @return void
  */
 function kheroa_core_load_converter_kit() {
-	foreach ( array( 'report', 'blocks', 'html', 'engine', 'store', 'templates', 'fonts' ) as $file ) {
+	foreach ( array( 'report', 'blocks', 'html', 'engine', 'store', 'templates', 'fonts', 'families', 'css', 'icons', 'shortcodes', 'builder', 'woo', 'site', 'command' ) as $file ) {
 		require_once __DIR__ . '/includes/convert/class-kheroa-core-convert-' . $file . '.php';
 	}
 }

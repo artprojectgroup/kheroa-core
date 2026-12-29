@@ -12,7 +12,7 @@ Content blocks, contact form and design tools that stay with the site when the t
 
 == Description ==
 
-Kheroa Core keeps in a plugin what should not depend on the theme. It is also the base of the converters that move sites from a page builder to blocks, such as Kheroa Bridge for Avada and Kheroa Bridge for Elementor.
+Kheroa Core keeps in a plugin what should not depend on the theme. It is also the base of the Kheroa Bridge converters, which move sites from a page builder to blocks.
 
 = Features =
 

@@ -34,11 +34,15 @@ if ( is_user_logged_in() ) {
 		. ( '' !== $kheroa_core_redirect ? '<input type="hidden" name="redirect_to" value="' . esc_url( $kheroa_core_redirect ) . '">' : '' )
 		. '<p><button type="submit" class="wp-element-button">' . esc_html__( 'Get new password', 'kheroa-core' ) . '</button></p></form>';
 } else {
-	$kheroa_core_html = wp_login_form(
-		array(
-			'echo'     => false,
-			'redirect' => '' !== $kheroa_core_redirect ? $kheroa_core_redirect : (string) get_permalink(),
-			'form_id'  => wp_unique_id( 'kheroa-login-' ),
+	$kheroa_core_html = str_replace(
+		'class="button button-primary"',
+		'class="button button-primary wp-element-button"',
+		wp_login_form(
+			array(
+				'echo'     => false,
+				'redirect' => '' !== $kheroa_core_redirect ? $kheroa_core_redirect : (string) get_permalink(),
+				'form_id'  => wp_unique_id( 'kheroa-login-' ),
+			)
 		)
 	);
 }

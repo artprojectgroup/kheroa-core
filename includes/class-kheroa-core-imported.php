@@ -23,7 +23,8 @@ class Kheroa_Core_Imported {
 	/**
 	 * Option: icons (class → SVG), palette (slug → name and colour), fonts
 	 * (slug → theme.json font family), css (source → CSS of a template part or
-	 * synced pattern, which can show on any page) and post_types (post type →
+	 * synced pattern, which can show on any page), shortcodes (builder → names of
+	 * the shortcodes it leaves, as a regular expression) and post_types (post type →
 	 * definition).
 	 */
 	public const OPTION = 'kheroa_core_imported';
@@ -32,6 +33,11 @@ class Kheroa_Core_Imported {
 	 * Post meta with the custom CSS a page had in its old builder.
 	 */
 	public const PAGE_CSS = '_kheroa_core_page_css';
+
+	/**
+	 * Builders put one section right after another: the gap of the theme would show between their backgrounds.
+	 */
+	private const FLUSH = '.wp-block-post-content>:where(.wp-block-group,.wp-block-cover,.wp-block-columns)+:where(.wp-block-group,.wp-block-cover,.wp-block-columns){margin-block-start:0}';
 
 	/**
 	 * Prefixes of the shortcodes that old builders leave behind.
@@ -200,7 +206,8 @@ class Kheroa_Core_Imported {
 	 * @return string
 	 */
 	private static function css_of( int $id ): string {
-		return $id ? wp_strip_all_tags( (string) get_post_meta( $id, self::PAGE_CSS, true ), false ) : '';
+		$css = $id ? wp_strip_all_tags( (string) get_post_meta( $id, self::PAGE_CSS, true ), false ) : '';
+		return '' === $css ? '' : self::FLUSH . $css;
 	}
 
 	/**
@@ -246,7 +253,8 @@ class Kheroa_Core_Imported {
 	 * @return string
 	 */
 	public static function hide_orphans( string $html ): string {
-		if ( ! preg_match_all( '/\[\/?((?:' . implode( '|', self::SHORTCODES ) . ')[a-z0-9_]+)/', $html, $m ) ) {
+		$names = implode( '|', array_merge( self::SHORTCODES, array_map( 'strval', self::get( 'shortcodes' ) ) ) );
+		if ( ! preg_match_all( '~\[/?((?:' . $names . ')[a-z0-9_-]*)~', $html, $m ) ) {
 			return $html;
 		}
 		$orphans = array_values( array_filter( array_unique( $m[1] ), static fn( $tag ) => ! shortcode_exists( $tag ) ) );
