@@ -181,6 +181,7 @@ class Kheroa_Core_Imported {
 						'label'        => (string) $settings['label'],
 						'hierarchical' => ! empty( $settings['hierarchical'] ),
 						'show_in_rest' => true,
+						'rewrite'      => array( 'slug' => (string) ( $settings['slug'] ?? $taxonomy ) ),
 					)
 				);
 			}
