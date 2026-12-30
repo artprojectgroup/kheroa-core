@@ -50,8 +50,10 @@ class Kheroa_Core_Convert_Store {
 		$saved = wp_update_post(
 			wp_slash(
 				array(
-					'ID'           => $post->ID,
-					'post_content' => $content,
+					'ID'            => $post->ID,
+					'post_content'  => $content,
+					// Not touched here: one of the old theme would make WordPress stop halfway with an error.
+					'page_template' => '',
 				)
 			),
 			true
@@ -105,9 +107,11 @@ class Kheroa_Core_Convert_Store {
 		wp_update_post(
 			wp_slash(
 				array(
-					'ID'           => $id,
+					'ID'            => $id,
 					// A line break stands for a post that was empty.
-					'post_content' => "\n" === $source ? '' : $source,
+					'post_content'  => "\n" === $source ? '' : $source,
+					// One that the active theme does not have would become the default one.
+					'page_template' => '',
 				)
 			)
 		);

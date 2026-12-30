@@ -295,7 +295,8 @@ abstract class Kheroa_Core_Convert_Site {
 		 */
 		$frame = (string) apply_filters( 'kheroa_core_converted_template', $this->frame( $post ), $post, $this->code );
 		$frame = 'blank' === $frame && ! isset( $offers['blank'] ) ? 'full-width' : $frame;
-		if ( isset( $offers[ $frame ] ) && 'page' === $post->post_type ) {
+		// Only the first time: after that, the page has ours or the one that the user chose.
+		if ( isset( $offers[ $frame ] ) && 'page' === $post->post_type && ! metadata_exists( 'post', $post->ID, '_' . $this->code . '_template' ) ) {
 			$this->store()->set_template( $post->ID, $frame );
 		}
 		if ( '' !== $this->shortcodes ) {
