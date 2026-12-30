@@ -47,4 +47,4 @@ Bloques de contenido, formulario de contacto y herramientas de diseño que se qu
 
 ## Créditos
 
-Iconos: Font Awesome Free 5.15.3, de Fonticons, Inc., CC BY 4.0 (https://fontawesome.com/license/free).
+Iconos: Font Awesome Free 5.15.3 y 6, de Fonticons, Inc., CC BY 4.0 (https://fontawesome.com/license/free).

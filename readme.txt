@@ -39,5 +39,5 @@ Kheroa Core keeps in a plugin what should not depend on the theme. It is also th
 
 == Credits ==
 
-Icons: Font Awesome Free 5.15.3 by Fonticons, Inc., CC BY 4.0 (https://fontawesome.com/license/free).
+Icons: Font Awesome Free 5.15.3 and 6 by Fonticons, Inc., CC BY 4.0 (https://fontawesome.com/license/free).
 Lottie player: lottie-web 5.10.0 by Airbnb, MIT License (https://github.com/airbnb/lottie-web).

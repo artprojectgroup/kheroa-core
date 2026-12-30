@@ -29,6 +29,13 @@ class Kheroa_Core_Icons {
 	private static ?array $fa = null;
 
 	/**
+	 * What Font Awesome 6 changes, only read for the names that are not in the other file.
+	 *
+	 * @var array<string,mixed>|null
+	 */
+	private static ?array $fa6 = null;
+
+	/**
 	 * Icons collected during the current conversion: class → SVG.
 	 *
 	 * @var array<string,string>
@@ -59,6 +66,37 @@ class Kheroa_Core_Icons {
 					'paths'   => array( (string) $glyph[1] ),
 					'flip'    => true,
 				);
+			}
+		}
+		return self::font_awesome_6( $m[1], $style );
+	}
+
+	/**
+	 * Icon that Font Awesome 6 added or that got a new name in it.
+	 *
+	 * @param string $name  Name without its prefix.
+	 * @param string $style solid, regular or brands.
+	 * @return array<string,mixed>|null
+	 */
+	private static function font_awesome_6( string $name, string $style ): ?array {
+		self::$fa6 ??= (array) json_decode( (string) file_get_contents( KHEROA_CORE_DIR . '/data/fa6-icons.json' ), true ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- Local file.
+
+		$own = self::$fa6['alias'][ $name ] ?? '';
+		foreach ( array( $style, 'solid', 'regular', 'brands' ) as $set ) {
+			foreach ( array_filter( array( $name, $own ) ) as $one ) {
+				if ( isset( self::$fa['sets'][ $set ][ $one ] ) ) {
+					return self::font_awesome( 'fa' . $set[0] . ' fa-' . $one );
+				}
+				$glyph = self::$fa6['sets'][ $set ][ $one ] ?? null;
+				if ( $glyph ) {
+					return array(
+						'set'     => 'custom',
+						'name'    => $name,
+						'viewBox' => (string) $glyph[0],
+						'paths'   => array( (string) $glyph[1] ),
+						'flip'    => false,
+					);
+				}
 			}
 		}
 		return null;
