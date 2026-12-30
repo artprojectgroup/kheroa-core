@@ -74,6 +74,46 @@ class Kheroa_Core_Convert_Icons {
 	}
 
 	/**
+	 * Draw the Font Awesome icons written inside a text: the font is not there without the plugin that loaded it.
+	 *
+	 * @param string $html HTML.
+	 * @return string
+	 */
+	public static function inline( string $html ): string {
+		if ( ! str_contains( $html, 'fa-' ) ) {
+			return $html;
+		}
+		return (string) preg_replace_callback(
+			'/<(i|span)\b([^>]*)>(?:\s|&nbsp;)*<\/\1>/i',
+			static function ( $m ) {
+				if ( ! preg_match( '/\bclass=(["\'])(.*?)\1/i', $m[2], $class ) ) {
+					return $m[0];
+				}
+				$set  = 'fa';
+				$name = '';
+				$size = '';
+				foreach ( preg_split( '/\s+/', trim( $class[2] ) ) as $part ) {
+					if ( preg_match( '/^fa([bsrld]?|-(solid|regular|brands|light))$/', $part ) ) {
+						$set = $part;
+					} elseif ( preg_match( '/^fa-(lg|[2-9]x|10x)$/', $part, $scale ) ) {
+						$size = 'lg' === $scale[1] ? '1.33em' : (int) $scale[1] . 'em';
+					} elseif ( '' === $name && str_starts_with( $part, 'fa-' ) && ! preg_match( '/^fa-(fw|li|border|pull-.+|spin|pulse|inverse|rotate-.+|flip-.+|stack.*)$/', $part ) ) {
+						$name = $part;
+					}
+				}
+				$icon = '' !== $name ? self::resolve( $set . ' ' . $name ) : null;
+				if ( ! $icon ) {
+					return $m[0];
+				}
+				$css = preg_match( '/\bstyle=(["\'])(.*?)\1/i', $m[2], $style ) ? Kheroa_Core_Convert_Css::declarations( html_entity_decode( $style[2], ENT_QUOTES ) ) : array();
+				$css = array_intersect_key( $css, array_flip( array( 'color', 'font-size', 'margin', 'margin-right', 'margin-left' ) ) ) + ( '' !== $size ? array( 'font-size' => $size ) : array() );
+				return Kheroa_Core_Icons::inline( $icon, implode( ';', array_map( static fn( $name, $value ) => $name . ':' . $value, array_keys( $css ), $css ) ) );
+			},
+			$html
+		);
+	}
+
+	/**
 	 * Drawing of an uploaded SVG, when it is made of plain paths.
 	 *
 	 * @param array<string,mixed> $value Media: id and url.

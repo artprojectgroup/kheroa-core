@@ -33,7 +33,7 @@ class Kheroa_Core_Convert_Html {
 		if ( '' === $html ) {
 			return array();
 		}
-		$html = self::captions_to_figures( $html );
+		$html = self::captions_to_figures( Kheroa_Core_Convert_Icons::inline( $html ) );
 		$html = wpautop( $html );
 		$doc  = new DOMDocument();
 		$prev = libxml_use_internal_errors( true );
@@ -101,14 +101,14 @@ class Kheroa_Core_Convert_Html {
 				if ( $image ) {
 					return Kheroa_Core_Convert_Blocks::image( $image );
 				}
-				return Kheroa_Core_Convert_Blocks::paragraph( $inner, $align ? array( 'align' => $align ) : array() );
+				return Kheroa_Core_Convert_Blocks::paragraph( $inner, ( $align ? array( 'align' => $align ) : array() ) + self::look( $el, 'core/paragraph' ) );
 			case 'h1':
 			case 'h2':
 			case 'h3':
 			case 'h4':
 			case 'h5':
 			case 'h6':
-				return Kheroa_Core_Convert_Blocks::heading( $inner, (int) $tag[1], $align ? array( 'textAlign' => $align ) : array() );
+				return Kheroa_Core_Convert_Blocks::heading( $inner, (int) $tag[1], ( $align ? array( 'textAlign' => $align ) : array() ) + self::look( $el, 'core/heading' ) );
 			case 'ul':
 			case 'ol':
 				return Kheroa_Core_Convert_Blocks::list_block( self::list_items( $el ), 'ol' === $tag );
@@ -225,6 +225,22 @@ class Kheroa_Core_Convert_Html {
 			},
 			$html
 		);
+	}
+
+	/**
+	 * Settings of the block for the inline style of a paragraph or heading.
+	 *
+	 * @param DOMElement $el    Element.
+	 * @param string     $block Block name.
+	 * @return array<string,mixed>
+	 */
+	private static function look( DOMElement $el, string $block ): array {
+		$css = array_filter(
+			Kheroa_Core_Convert_Css::declarations( (string) $el->getAttribute( 'style' ) ),
+			static fn( $value, $name ) => preg_match( '/^(color|background-color|font-(size|weight|style|family)|line-height|letter-spacing|text-(transform|decoration)|(margin|padding)(-(top|right|bottom|left))?)$/', (string) $name ) && ! preg_match( '/^(inherit|initial|unset|normal)$/i', (string) $value ),
+			ARRAY_FILTER_USE_BOTH
+		);
+		return $css ? Kheroa_Core_Convert_Css::attributes( $css, $block )[0] : array();
 	}
 
 	/**

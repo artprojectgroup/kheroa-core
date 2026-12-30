@@ -36,8 +36,9 @@ class Kheroa_Core_Imported {
 
 	/**
 	 * Builders put one section right after another: the gap of the theme would show between their backgrounds.
+	 * The padding of their columns is inside their width.
 	 */
-	private const FLUSH = '.wp-block-post-content>:where(.wp-block-group,.wp-block-cover,.wp-block-columns)+:where(.wp-block-group,.wp-block-cover,.wp-block-columns){margin-block-start:0}';
+	private const FLUSH = '.wp-block-post-content>:where(.wp-block-group,.wp-block-cover,.wp-block-columns)+:where(.wp-block-group,.wp-block-cover,.wp-block-columns){margin-block-start:0}.wp-block-post-content .wp-block-column{box-sizing:border-box}';
 
 	/**
 	 * Prefixes of the shortcodes that old builders leave behind.

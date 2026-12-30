@@ -94,6 +94,18 @@ class Kheroa_Core_Icons {
 	}
 
 	/**
+	 * Icon inside a text. The invisible character keeps the span when the text is edited.
+	 *
+	 * @param array<string,mixed> $icon  Resolved icon.
+	 * @param string              $style Inline style.
+	 * @return string
+	 */
+	public static function inline( array $icon, string $style = '' ): string {
+		$class = explode( ' ', self::icon_class( $icon, 'before' ) );
+		return '<span class="kheroa-inline-icon ' . esc_attr( (string) end( $class ) ) . '"' . ( '' !== $style ? ' style="' . esc_attr( $style ) . '"' : '' ) . '>&#8288;</span>';
+	}
+
+	/**
 	 * Store the collected icons so their CSS is printed (called when writing).
 	 *
 	 * @return void
@@ -114,8 +126,9 @@ class Kheroa_Core_Icons {
 			return '';
 		}
 		$css = '.has-kheroa-icon .wp-block-button__link{display:inline-flex;align-items:center;gap:.5em}'
-			. '.has-kheroa-icon-before .wp-block-button__link::before,.has-kheroa-icon-after .wp-block-button__link::after,ul.has-kheroa-icon>li::before{content:"";flex:none;inline-size:1em;block-size:1em;background:currentColor;-webkit-mask:var(--kheroa-icon) center/contain no-repeat;mask:var(--kheroa-icon) center/contain no-repeat}'
-			. 'ul.has-kheroa-icon{list-style:none;padding-inline-start:0}ul.has-kheroa-icon>li{display:flex;gap:.6em;align-items:baseline}ul.has-kheroa-icon>li::before{transform:translateY(.15em)}';
+			. '.has-kheroa-icon-before .wp-block-button__link::before,.has-kheroa-icon-after .wp-block-button__link::after,ul.has-kheroa-icon>li::before,.kheroa-inline-icon::before{content:"";flex:none;inline-size:1em;block-size:1em;background:currentColor;-webkit-mask:var(--kheroa-icon) center/contain no-repeat;mask:var(--kheroa-icon) center/contain no-repeat}'
+			. 'ul.has-kheroa-icon{list-style:none;padding-inline-start:0}ul.has-kheroa-icon>li{display:flex;gap:.6em;align-items:baseline}ul.has-kheroa-icon>li::before{transform:translateY(.15em)}'
+			. '.kheroa-inline-icon::before{display:inline-block;vertical-align:-.125em}';
 		foreach ( $icons as $class => $svg ) {
 			$svg  = str_replace( array( ' aria-hidden="true"', ' focusable="false"', ' width="1em" height="1em"', ' fill="currentColor"' ), '', (string) $svg );
 			$css .= '.' . sanitize_html_class( $class ) . '{--kheroa-icon:url("data:image/svg+xml,' . rawurlencode( $svg ) . '")}';

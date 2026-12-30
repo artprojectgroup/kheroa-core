@@ -106,7 +106,8 @@ class Kheroa_Core_Convert_Store {
 			wp_slash(
 				array(
 					'ID'           => $id,
-					'post_content' => $source,
+					// A line break stands for a post that was empty.
+					'post_content' => "\n" === $source ? '' : $source,
 				)
 			)
 		);

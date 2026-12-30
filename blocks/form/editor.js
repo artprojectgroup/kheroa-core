@@ -5,7 +5,7 @@
 ( function ( wp ) {
 	const { registerBlockType } = wp.blocks;
 	const { useBlockProps, useInnerBlocksProps, InspectorControls, InnerBlocks } = wp.blockEditor;
-	const { PanelBody, TextControl, TextareaControl } = wp.components;
+	const { PanelBody, SelectControl, TextControl, TextareaControl, ToggleControl } = wp.components;
 	const { createElement: el, Fragment, useEffect } = wp.element;
 	const { useSelect } = wp.data;
 	const { __ } = wp.i18n;
@@ -39,7 +39,7 @@
 				}
 			}, [ a.formId, duplicated ] );
 
-			const blockProps = useBlockProps();
+			const blockProps = useBlockProps( { className: [ a.buttonAlign && 'is-button-' + a.buttonAlign, a.inline && 'is-inline' ].filter( Boolean ).join( ' ' ) } );
 			const innerProps = useInnerBlocksProps( blockProps, { template: TEMPLATE, templateLock: false } );
 			return el(
 				Fragment,
@@ -58,6 +58,20 @@
 						PanelBody,
 						{ title: __( 'Button and messages', 'kheroa-core' ), initialOpen: false },
 						text( __( 'Button text', 'kheroa-core' ), a.submitLabel, ( v ) => setAttributes( { submitLabel: v } ) ),
+						el( SelectControl, {
+							label: __( 'Button position', 'kheroa-core' ),
+							value: a.buttonAlign,
+							options: [
+								{ value: '', label: __( 'Left', 'kheroa-core' ) },
+								{ value: 'center', label: __( 'Center', 'kheroa-core' ) },
+								{ value: 'right', label: __( 'Right', 'kheroa-core' ) },
+								{ value: 'full', label: __( 'Full width', 'kheroa-core' ) },
+							],
+							onChange: ( v ) => setAttributes( { buttonAlign: v } ),
+							__next40pxDefaultSize: true,
+							__nextHasNoMarginBottom: true,
+						} ),
+						el( ToggleControl, { label: __( 'Fields and button in one line', 'kheroa-core' ), checked: a.inline, onChange: ( v ) => setAttributes( { inline: v } ), __nextHasNoMarginBottom: true } ),
 						el( TextareaControl, { label: __( 'Message when sent', 'kheroa-core' ), value: a.successMessage, onChange: ( v ) => setAttributes( { successMessage: v } ), __nextHasNoMarginBottom: true } ),
 						el( TextareaControl, { label: __( 'Message on error', 'kheroa-core' ), value: a.errorMessage, onChange: ( v ) => setAttributes( { errorMessage: v } ), __nextHasNoMarginBottom: true } )
 					)

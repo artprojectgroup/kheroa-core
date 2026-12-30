@@ -312,15 +312,15 @@ msgstr ""
 msgid "Visitor time zone"
 msgstr ""
 
-#: assets/blocks-editor.js:96
+#: assets/blocks-editor.js:96 blocks/form/editor.js:66
 msgid "Center"
 msgstr ""
 
-#: assets/blocks-editor.js:96 assets/blocks-editor.js:97
+#: assets/blocks-editor.js:96 assets/blocks-editor.js:97 blocks/form/editor.js:65
 msgid "Left"
 msgstr ""
 
-#: assets/blocks-editor.js:96 assets/blocks-editor.js:97
+#: assets/blocks-editor.js:96 assets/blocks-editor.js:97 blocks/form/editor.js:67
 msgid "Right"
 msgstr ""
 
@@ -782,15 +782,27 @@ msgstr ""
 msgid "Button text"
 msgstr ""
 
-#: blocks/form/editor.js:61
+#: blocks/form/editor.js:62
+msgid "Button position"
+msgstr ""
+
+#: blocks/form/editor.js:68
+msgid "Full width"
+msgstr ""
+
+#: blocks/form/editor.js:74
+msgid "Fields and button in one line"
+msgstr ""
+
+#: blocks/form/editor.js:75
 msgid "Message when sent"
 msgstr ""
 
-#: blocks/form/editor.js:62
+#: blocks/form/editor.js:76
 msgid "Message on error"
 msgstr ""
 
-#: blocks/form/editor.js:72 blocks/form/render.php:57
+#: blocks/form/editor.js:86 blocks/form/render.php:65
 msgid "Send"
 msgstr ""
 
@@ -806,7 +818,7 @@ msgstr ""
 msgid "Please check the required fields and try again."
 msgstr ""
 
-#: blocks/form/render.php:45
+#: blocks/form/render.php:53
 msgid "Leave this field empty"
 msgstr ""
 
@@ -1432,7 +1444,7 @@ msgstr ""
 msgid "Invalid post."
 msgstr ""
 
-#: includes/class-kheroa-core-blocks.php:250 includes/convert/class-kheroa-core-convert-builder.php:980
+#: includes/class-kheroa-core-blocks.php:250 includes/convert/class-kheroa-core-convert-builder.php:1008
 msgid "Carousel"
 msgstr ""
 
@@ -1632,7 +1644,7 @@ msgstr ""
 msgid "New message from %s"
 msgstr ""
 
-#: includes/convert/class-kheroa-core-convert-builder.php:2011 includes/convert/class-kheroa-core-convert-templates.php:142 includes/convert/class-kheroa-core-convert-templates.php:143
+#: includes/convert/class-kheroa-core-convert-builder.php:2050 includes/convert/class-kheroa-core-convert-templates.php:142 includes/convert/class-kheroa-core-convert-templates.php:143
 msgid "Search"
 msgstr ""
 

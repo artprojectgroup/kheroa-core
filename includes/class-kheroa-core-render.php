@@ -16,11 +16,29 @@ class Kheroa_Core_Render {
 	/**
 	 * A CSS colour, or empty. Theme presets are accepted as variables.
 	 *
+	 * WordPress drops custom properties with rgb() or hsl() from the style of a block: they become hexadecimal.
+	 *
 	 * @param string $value Colour.
 	 * @return string
 	 */
 	public static function color( string $value ): string {
 		$value = trim( $value );
+		if ( preg_match( '/^(rgb|hsl)a?\(\s*([\d.]+)(?:deg)?\s*[,\s]\s*([\d.]+)%?\s*[,\s]\s*([\d.]+)%?\s*(?:[,\/]\s*([\d.]+)(%?)\s*)?\)$/i', $value, $m ) ) {
+			$rgb = array( (float) $m[2], (float) $m[3], (float) $m[4] );
+			if ( 'hsl' === strtolower( $m[1] ) ) {
+				$light = min( 100, $rgb[2] ) / 100;
+				$range = min( 100, $rgb[1] ) / 100 * min( $light, 1 - $light );
+				$rgb   = array_map(
+					static function ( int $n ) use ( $rgb, $light, $range ): float {
+						$k = fmod( $n + $rgb[0] / 30, 12 );
+						return 255 * ( $light - $range * max( -1, min( $k - 3, 9 - $k, 1 ) ) );
+					},
+					array( 0, 8, 4 )
+				);
+			}
+			$alpha = isset( $m[5] ) ? min( 1, (float) $m[5] / ( '%' === $m[6] ? 100 : 1 ) ) : 1.0;
+			return vsprintf( '#%02X%02X%02X', array_map( static fn( float $n ): int => (int) round( min( 255, $n ) ), $rgb ) ) . ( $alpha < 1 ? sprintf( '%02X', (int) round( $alpha * 255 ) ) : '' );
+		}
 		if ( preg_match( '/^(#[0-9a-f]{3,8}|rgba?\([\d\s.,%]+\)|hsla?\([\d\s.,%deg]+\)|var\(--wp--preset--color--[a-z0-9-]+\)|transparent|currentcolor)$/i', $value ) ) {
 			return $value;
 		}

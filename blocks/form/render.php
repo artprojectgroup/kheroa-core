@@ -26,10 +26,18 @@ $kheroa_core_keys     = Kheroa_Core_Forms::turnstile();
 if ( '' !== $kheroa_core_keys['site'] && '' !== $kheroa_core_keys['secret'] ) {
 	wp_enqueue_script( 'kheroa-core-turnstile', 'https://challenges.cloudflare.com/turnstile/v0/api.js', array(), null, array( 'strategy' => 'defer' ) ); // phpcs:ignore WordPress.WP.EnqueuedResourceParameters.MissingVersion -- Cloudflare serves the current version.
 }
+$kheroa_core_classes = array_filter(
+	array(
+		'kheroa-form',
+		$kheroa_core_status ? 'is-status-' . $kheroa_core_status : '',
+		in_array( $attributes['buttonAlign'] ?? '', array( 'center', 'right', 'full' ), true ) ? 'is-button-' . $attributes['buttonAlign'] : '',
+		empty( $attributes['inline'] ) ? '' : 'is-inline',
+	)
+);
 $kheroa_core_wrapper = get_block_wrapper_attributes(
 	array(
 		'id'      => 'kheroa-core-' . $kheroa_core_id,
-		'class'   => trim( 'kheroa-form ' . ( $kheroa_core_status ? 'is-status-' . $kheroa_core_status : '' ) ),
+		'class'   => implode( ' ', $kheroa_core_classes ),
 		'action'  => esc_url( admin_url( 'admin-post.php' ) ),
 		'method'  => 'post',
 		'enctype' => 'multipart/form-data',

@@ -14,7 +14,9 @@
 		"replyToField": { "type": "string", "default": "" },
 		"submitLabel": { "type": "string", "default": "" },
 		"successMessage": { "type": "string", "default": "" },
-		"errorMessage": { "type": "string", "default": "" }
+		"errorMessage": { "type": "string", "default": "" },
+		"buttonAlign": { "type": "string", "enum": [ "", "center", "right", "full" ], "default": "" },
+		"inline": { "type": "boolean", "default": false }
 	},
 	"supports": {
 		"html": false,

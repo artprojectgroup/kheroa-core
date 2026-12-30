@@ -10,6 +10,14 @@
 .wp-block-kheroa-core-form__trap{position:absolute!important;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .wp-block-kheroa-core-form__notice{padding:.75em 1em;border-inline-start:4px solid currentColor;margin:0}
 .wp-block-kheroa-core-form .wp-block-buttons{margin:0}
+/* Place of the button, and fields with the button in one line. */
+.wp-block-kheroa-core-form.is-button-center>.wp-block-buttons{justify-content:center}
+.wp-block-kheroa-core-form.is-button-right>.wp-block-buttons{justify-content:flex-end}
+.wp-block-kheroa-core-form.is-button-full :is(.wp-block-button,.wp-block-button__link){inline-size:100%}
+.wp-block-kheroa-core-form.is-inline{flex-flow:row wrap;align-items:flex-end}
+.wp-block-kheroa-core-form.is-inline>*{flex:1 0 100%}
+.wp-block-kheroa-core-form.is-inline>:is(.wp-block-kheroa-core-form-field:not(.is-type-consent),.wp-block-columns){flex:2 1 14rem}
+.wp-block-kheroa-core-form.is-inline>.wp-block-buttons{flex:1 0 auto}
 /* Choices, rating, range and file fields. */
 fieldset.wp-block-kheroa-core-form-field{margin:0;padding:0;border:0;min-inline-size:0}
 fieldset.wp-block-kheroa-core-form-field legend{padding:0;margin-block-end:.35em}

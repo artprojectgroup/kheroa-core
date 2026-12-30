@@ -326,6 +326,7 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 		}
 		$last = count( $nodes ) - 1;
 		foreach ( $nodes as $i => $node ) {
+			$nodes[ $i ]['after'] = $i ? $gap : '';
 			foreach ( 'tag' === $node['type'] ? $devices : array() as $device ) {
 				list( $own, $mine )      = $boxes[ $i ][ $device ];
 				list( $before, $theirs ) = $i ? $boxes[ $i - 1 ][ $device ] : array( array(), false );
@@ -624,7 +625,7 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 			'class' => true,
 		);
 		$html = wp_kses(
-			str_replace( array( "\r", "\n" ), array( '', ' ' ), $html ),
+			str_replace( array( "\r", "\n" ), array( '', ' ' ), Kheroa_Core_Convert_Icons::inline( $html ) ),
 			array(
 				'a'      => array(
 					'href'   => true,
@@ -734,6 +735,15 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 			$found = array_filter( $found );
 		}
 		$attrs = '' === $name ? $this->box( $node, $block, array(), self::join( $this->box_css( $node ), $found ) ) : $this->look( $node, $found, $block, $name );
+		if ( '' === $name && $blocks && ( ! $attrs || $one ) ) {
+			// A margin written in the text replaces the gap: it has to carry it.
+			$blocks[0] = self::lowered( $blocks[0], $attrs['style']['spacing']['margin']['top'] ?? ( $node['after'] ?? '' ) );
+			$one       = $one ? $blocks[0] : null;
+		}
+		if ( ! $attrs && count( $blocks ) > 1 && (float) $this->context['gap'] < 8 ) {
+			// Without a gap around, the paragraphs need a group with the one of the theme.
+			$attrs = array( 'layout' => array( 'type' => 'default' ) );
+		}
 		if ( ! $attrs || ! $blocks ) {
 			return $blocks;
 		}
@@ -744,6 +754,24 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 			return array( 'core/heading' === $block ? Kheroa_Core_Convert_Blocks::heading( $m[2], $level, $attrs ) : Kheroa_Core_Convert_Blocks::paragraph( $m[2], $attrs ) );
 		}
 		return array( Kheroa_Core_Convert_Blocks::group( $blocks, $attrs + array( 'layout' => array( 'type' => 'default' ) ) ) );
+	}
+
+	/**
+	 * Add the space before an element to the margin that its first text has of its own.
+	 *
+	 * @param array<string,mixed> $block Block.
+	 * @param string              $space Space before the element.
+	 * @return array<string,mixed>
+	 */
+	private static function lowered( array $block, string $space ): array {
+		$own = $block['attrs']['style']['spacing']['margin']['top'] ?? '';
+		if ( '' === $space || '' === $own || ! in_array( $block['blockName'], array( 'core/paragraph', 'core/heading' ), true ) || ! preg_match( '#^<(p|h[1-6])[^>]*>(.*)</\1>$#s', trim( $block['innerHTML'] ), $m ) ) {
+			return $block;
+		}
+		$attrs = $block['attrs'];
+
+		$attrs['style']['spacing']['margin']['top'] = Kheroa_Core_Convert_Css::sum( $space, is_numeric( $own ) ? $own . 'px' : $own );
+		return 'core/paragraph' === $block['blockName'] ? Kheroa_Core_Convert_Blocks::paragraph( $m[2], $attrs ) : Kheroa_Core_Convert_Blocks::heading( $m[2], (int) ( $attrs['level'] ?? 2 ), array_diff_key( $attrs, array( 'level' => 1 ) ) );
 	}
 
 	/**
@@ -1047,6 +1075,14 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 			'position' => (string) ( $found['|']['background-position'] ?? '' ),
 		);
 		$found = self::only( $found, '/^background-(image|position|size|repeat|attachment)$/', false );
+		$tall  = (string) ( $found['|']['min-height'] ?? '' );
+		if ( preg_match( '/^[\d.]+(px|vh|vw|em|rem|svh|dvh)$/', $tall ) ) {
+			// The cover has its own attribute for it, which always writes a height in the block.
+			unset( $found['|']['min-height'] );
+			$cover['height'] = $tall;
+		} elseif ( '' !== $tall ) {
+			$found['|']['min-height'] = $tall . '!important';
+		}
 		return array( self::cover( $children, $this->box( $node, 'core/cover', $attrs, $found ), $cover ) );
 	}
 
@@ -1055,14 +1091,14 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 	 *
 	 * @param array<int,array<string,mixed>> $children Blocks inside.
 	 * @param array<string,mixed>            $attrs    Attributes.
-	 * @param array<string,mixed>            $cover    url, video, color, gradient and position.
+	 * @param array<string,mixed>            $cover    url, video, color, gradient, position and height.
 	 * @return array<string,mixed>
 	 */
 	public static function cover( array $children, array $attrs, array $cover ): array {
 		$id     = '' !== $cover['url'] ? attachment_url_to_postid( $cover['url'] ) : 0;
 		$paint  = '';
 		$dim    = '' !== $cover['color'] || '' !== $cover['gradient'] ? 100 : 0;
-		$height = (string) ( $attrs['style']['dimensions']['minHeight'] ?? '1px' );
+		$height = (string) ( $cover['height'] ?? $attrs['style']['dimensions']['minHeight'] ?? '1px' );
 		$own    = array( 'url' => $cover['url'] ) + ( $id ? array( 'id' => $id ) : array() ) + ( $cover['video'] ? array( 'backgroundType' => 'video' ) : array() ) + array( 'dimRatio' => $dim );
 		$over   = array( 'wp-block-cover__background' );
 		unset( $attrs['style']['dimensions'] );
@@ -1150,6 +1186,7 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 		$class  = self::class_of( $node, 'row' );
 		$blocks = array();
 		$widths = array();
+		$padded = false;
 		foreach ( array_values( $columns ) as $i => $column ) {
 			$own = isset( $column['node'] ) ? $this->box( $column['node'], 'core/column', array(), $column['found'] ?? null ) : array();
 			foreach ( (array) ( $column['width'] ?? array() ) as $device => $width ) {
@@ -1157,6 +1194,7 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 			}
 			$width    = (string) ( $column['width'][''] ?? '' );
 			$own      = ( '' !== $width ? array( 'width' => $width ) : array() ) + $own;
+			$padded   = $padded || preg_grep( '/^(padding|border)/', array_keys( array_merge( ...array_values( $column['found'] ?? array() ) ) ) );
 			$blocks[] = Kheroa_Core_Convert_Blocks::column( $column['blocks'], self::merge( array( 'style' => array( 'spacing' => array( 'blockGap' => $column['gap'] ?? '0px' ) ) ), $own, '' !== $valign ? array( 'verticalAlignment' => $valign ) : array() ) );
 		}
 		$total = 0.0;
@@ -1164,7 +1202,8 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 			$total += (float) $width;
 		}
 		$count = count( $columns );
-		$css   = '';
+		// WordPress adds the padding of a column to its width, and gives more room to the one with more padding.
+		$css = $padded ? '.wp-block-columns.' . $class . '.' . $class . '>.wp-block-column{box-sizing:border-box' . ( $total > 0 ? '' : ';flex-basis:calc((100% - ' . $gap . ' * ' . ( $count - 1 ) . ') / ' . $count . ')' ) . '}' : '';
 		// Gaps are added to the percentages of the block: more than a full row wraps.
 		if ( $total > 100.9 ) {
 			$css .= '.' . $class . '{flex-wrap:wrap!important}';
@@ -1695,7 +1734,7 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 		$this->paint( $node, $looks['field'] ?? array(), ':is(input:not([type=checkbox],[type=radio],[type=submit]),textarea,select)' );
 		$this->paint( $node, $looks['label'] ?? array(), 'label' );
 		$this->paint( $node, $looks['button'] ?? array(), 'button[type=submit]' );
-		return array( Kheroa_Core_Convert_Blocks::make( 'kheroa-core/form', array_filter( array_map( 'wp_strip_all_tags', $settings ), static fn( $v ) => '' !== $v ) + self::own_class( $node, $this->box( $node, 'kheroa-core/form' ) ), $inner ) );
+		return array( Kheroa_Core_Convert_Blocks::make( 'kheroa-core/form', array_filter( array_map( static fn( $v ) => is_bool( $v ) ? $v : wp_strip_all_tags( (string) $v ), $settings ), static fn( $v ) => '' !== $v && false !== $v ) + self::own_class( $node, $this->box( $node, 'kheroa-core/form' ) ), $inner ) );
 	}
 
 	/**
