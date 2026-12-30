@@ -30,6 +30,7 @@ return array(
 		'Title' => 'Título',
 		'Size' => 'Tamaño',
 		'Value' => 'Valor',
+		'Text before the number' => 'Texto antes del número',
 		'Unit' => 'Unidad',
 		'Unit position' => 'Posición de la unidad',
 		'Thousands separator' => 'Separador de miles',

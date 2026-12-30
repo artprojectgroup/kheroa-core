@@ -712,6 +712,10 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 	public function title( array $node, string $html, string $tag, array $found = array(), string $name = 'title', array $attrs = array() ): array {
 		$level = preg_match( '/^h([1-6])$/i', $tag, $m ) ? (int) $m[1] : 0;
 		$block = $level ? 'core/heading' : 'core/paragraph';
+		if ( isset( $found['|']['background-color'] ) && ! preg_grep( '/^padding/', array_keys( $found['|'] + ( '' === $name ? $this->box_css( $node )['|'] ?? array() : array() ) ) ) ) {
+			// WordPress gives padding to the texts with a background; the editors do not.
+			$found['|'] += array_fill_keys( array( 'padding-top', 'padding-right', 'padding-bottom', 'padding-left' ), '0px' );
+		}
 		$attrs = '' === $name ? $this->box( $node, $block, $attrs, self::join( $this->box_css( $node ), $found ) ) : self::merge( $attrs, $this->look( $node, $found, $block, $name ) );
 		$html  = self::inline_html( $html );
 		return $level ? Kheroa_Core_Convert_Blocks::heading( $html, $level, $attrs ) : Kheroa_Core_Convert_Blocks::paragraph( $html, $attrs );
@@ -1461,6 +1465,8 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 		$attrs['value'] = (string) preg_replace( '/[^\d.\-]/', '', str_replace( ',', '.', (string) ( $attrs['value'] ?? '0' ) ) );
 		$attrs['value'] = is_numeric( $attrs['value'] ) ? $attrs['value'] : '0';
 		$attrs['label'] = self::inline_html( (string) ( $attrs['label'] ?? '' ) );
+		// Some editors only say that there is a separator, others give its name.
+		$attrs['delimiter'] = array( 'yes' => ',', 'space' => ' ' )[ $attrs['delimiter'] ?? '' ] ?? $attrs['delimiter'] ?? ''; // phpcs:ignore WordPress.Arrays.ArrayDeclarationSpacing.AssociativeArrayFound -- Short.
 		$this->paint( $node, $looks['number'] ?? array(), '.kheroa-counter__number' );
 		$this->paint( $node, $looks['label'] ?? array(), '.kheroa-counter__label' );
 		return array( Kheroa_Core_Convert_Blocks::make( 'kheroa-core/counter', array_filter( $attrs, static fn( $v ) => '' !== $v ) + self::own_class( $node, $this->box( $node, 'kheroa-core/counter' ) ) ) );

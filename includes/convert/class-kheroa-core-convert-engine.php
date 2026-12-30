@@ -38,6 +38,13 @@ abstract class Kheroa_Core_Convert_Engine {
 	public bool $writing = false;
 
 	/**
+	 * Windows that something in the content opens: they go at the end of it.
+	 *
+	 * @var array<int,array<string,mixed>>
+	 */
+	public array $windows = array();
+
+	/**
 	 * Per-conversion state shared by handlers (for example, whether the
 	 * classic cart has already been emitted).
 	 *
@@ -108,7 +115,9 @@ abstract class Kheroa_Core_Convert_Engine {
 	 * @return string
 	 */
 	public function convert_content( string $content ): string {
-		return serialize_blocks( $this->convert_nodes( $this->parse( $content ) ) );
+		$this->windows = array();
+		$blocks        = $this->convert_nodes( $this->parse( $content ) );
+		return serialize_blocks( array_merge( $blocks, $this->windows ) );
 	}
 
 	/**

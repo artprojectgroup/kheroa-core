@@ -33,7 +33,7 @@ msgstr "Subtítulo"
 msgid "Link text"
 msgstr "Texto del enlace"
 
-#: assets/blocks-editor.js:23 assets/blocks-editor.js:55 blocks/icon/editor.js:31
+#: assets/blocks-editor.js:23 assets/blocks-editor.js:56 blocks/icon/editor.js:31
 msgid "Link"
 msgstr "Enlace"
 
@@ -110,418 +110,422 @@ msgid "Value"
 msgstr "Valor"
 
 #: assets/blocks-editor.js:42
+msgid "Text before the number"
+msgstr "Texto antes del número"
+
+#: assets/blocks-editor.js:43
 msgid "Unit"
 msgstr "Unidad"
 
-#: assets/blocks-editor.js:43
+#: assets/blocks-editor.js:44
 msgid "Unit position"
 msgstr "Posición de la unidad"
 
-#: assets/blocks-editor.js:44
+#: assets/blocks-editor.js:45
 msgid "Thousands separator"
 msgstr "Separador de miles"
 
-#: assets/blocks-editor.js:45
+#: assets/blocks-editor.js:46
 msgid "Label"
 msgstr "Etiqueta"
 
-#: assets/blocks-editor.js:46
+#: assets/blocks-editor.js:47
 msgid "Shape"
 msgstr "Forma"
 
-#: assets/blocks-editor.js:47
+#: assets/blocks-editor.js:48
 msgid "Filled colour (CSS)"
 msgstr "Color del relleno (CSS)"
 
-#: assets/blocks-editor.js:48
+#: assets/blocks-editor.js:49
 msgid "Unfilled colour (CSS)"
 msgstr "Color de fondo (CSS)"
 
-#: assets/blocks-editor.js:49 blocks/form-field/editor.js:95
+#: assets/blocks-editor.js:50 blocks/form-field/editor.js:95
 msgid "Maximum"
 msgstr "Máximo"
 
-#: assets/blocks-editor.js:50
+#: assets/blocks-editor.js:51
 msgid "Show value"
 msgstr "Mostrar el valor"
 
-#: assets/blocks-editor.js:51
+#: assets/blocks-editor.js:52
 msgid "Striped"
 msgstr "A rayas"
 
-#: assets/blocks-editor.js:52
+#: assets/blocks-editor.js:53
 msgid "Vertical tabs"
 msgstr "Pestañas verticales"
 
-#: assets/blocks-editor.js:53 blocks/form-field/editor.js:13
+#: assets/blocks-editor.js:54 blocks/form-field/editor.js:13
 msgid "Text"
 msgstr "Texto"
 
-#: assets/blocks-editor.js:54
+#: assets/blocks-editor.js:55
 msgid "Path"
 msgstr "Trazado"
 
-#: assets/blocks-editor.js:56
+#: assets/blocks-editor.js:57
 msgid "Start offset (%)"
 msgstr "Desplazamiento inicial (%)"
 
-#: assets/blocks-editor.js:57
+#: assets/blocks-editor.js:58
 msgid "Position"
 msgstr "Posición"
 
-#: assets/blocks-editor.js:58
+#: assets/blocks-editor.js:59
 msgid "Height"
 msgstr "Altura"
 
-#: assets/blocks-editor.js:59
+#: assets/blocks-editor.js:60
 msgid "Colour (CSS)"
 msgstr "Color (CSS)"
 
-#: assets/blocks-editor.js:60
+#: assets/blocks-editor.js:61
 msgid "Flip horizontally"
 msgstr "Voltear en horizontal"
 
-#: assets/blocks-editor.js:61
+#: assets/blocks-editor.js:62
 msgid "Repeat"
 msgstr "Repeticiones"
 
-#: assets/blocks-editor.js:62
+#: assets/blocks-editor.js:63
 msgid "Networks (JSON list)"
 msgstr "Redes (lista JSON)"
 
-#: assets/blocks-editor.js:63
+#: assets/blocks-editor.js:64
 msgid "Tagline"
 msgstr "Lema"
 
-#: assets/blocks-editor.js:64
+#: assets/blocks-editor.js:65
 msgid "Description"
 msgstr "Descripción"
 
-#: assets/blocks-editor.js:65
+#: assets/blocks-editor.js:66
 msgid "Heading levels (JSON list)"
 msgstr "Niveles de encabezado (lista JSON)"
 
-#: assets/blocks-editor.js:66
+#: assets/blocks-editor.js:67
 msgid "Numbered list"
 msgstr "Lista numerada"
 
-#: assets/blocks-editor.js:67
+#: assets/blocks-editor.js:68
 msgid "Bar colour (CSS)"
 msgstr "Color de la barra (CSS)"
 
-#: assets/blocks-editor.js:68
+#: assets/blocks-editor.js:69
 msgid "Track colour (CSS)"
 msgstr "Color del fondo de la barra (CSS)"
 
-#: assets/blocks-editor.js:69
+#: assets/blocks-editor.js:70
 msgid "Counters (JSON list: total, today)"
 msgstr "Contadores (lista JSON: total, today)"
 
-#: assets/blocks-editor.js:70
+#: assets/blocks-editor.js:71
 msgid "Separator"
 msgstr "Separador"
 
-#: assets/blocks-editor.js:71
+#: assets/blocks-editor.js:72
 msgid "Show labels"
 msgstr "Mostrar etiquetas"
 
-#: assets/blocks-editor.js:72
+#: assets/blocks-editor.js:73
 msgid "Rating"
 msgstr "Valoración"
 
-#: assets/blocks-editor.js:73
+#: assets/blocks-editor.js:74
 msgid "Show text"
 msgstr "Mostrar texto"
 
-#: assets/blocks-editor.js:74 blocks/form-field/editor.js:79
+#: assets/blocks-editor.js:75 blocks/form-field/editor.js:79
 msgid "Type"
 msgstr "Tipo"
 
-#: assets/blocks-editor.js:75
+#: assets/blocks-editor.js:76
 msgid "Data sets (JSON: label, values, colors)"
 msgstr "Series de datos (JSON: label, values, colors)"
 
-#: assets/blocks-editor.js:76
+#: assets/blocks-editor.js:77
 msgid "Legend"
 msgstr "Leyenda"
 
-#: assets/blocks-editor.js:77
+#: assets/blocks-editor.js:78
 msgid "Category axis label"
 msgstr "Etiqueta del eje de categorías"
 
-#: assets/blocks-editor.js:78
+#: assets/blocks-editor.js:79
 msgid "Value axis label"
 msgstr "Etiqueta del eje de valores"
 
-#: assets/blocks-editor.js:79
+#: assets/blocks-editor.js:80
 msgid "Lottie JSON file URL"
 msgstr "URL del archivo JSON de Lottie"
 
-#: assets/blocks-editor.js:80
+#: assets/blocks-editor.js:81
 msgid "Loop"
 msgstr "Repetir en bucle"
 
-#: assets/blocks-editor.js:81
+#: assets/blocks-editor.js:82
 msgid "Play"
 msgstr "Reproducir"
 
-#: assets/blocks-editor.js:82
+#: assets/blocks-editor.js:83
 msgid "Speed"
 msgstr "Velocidad"
 
-#: assets/blocks-editor.js:83
+#: assets/blocks-editor.js:84
 msgid "Play backwards"
 msgstr "Reproducir al revés"
 
-#: assets/blocks-editor.js:84
+#: assets/blocks-editor.js:85
 msgid "Maximum width"
 msgstr "Ancho máximo"
 
-#: assets/blocks-editor.js:85
+#: assets/blocks-editor.js:86
 msgid "Post type"
 msgstr "Tipo de contenido"
 
-#: assets/blocks-editor.js:86
+#: assets/blocks-editor.js:87
 msgid "Number of items"
 msgstr "Número de elementos"
 
-#: assets/blocks-editor.js:87
+#: assets/blocks-editor.js:88
 msgid "Show date"
 msgstr "Mostrar la fecha"
 
-#: assets/blocks-editor.js:88
+#: assets/blocks-editor.js:89
 msgid "Form"
 msgstr "Formulario"
 
-#: assets/blocks-editor.js:89
+#: assets/blocks-editor.js:90
 msgid "Redirect to (URL)"
 msgstr "Redirigir a (URL)"
 
-#: assets/blocks-editor.js:90
+#: assets/blocks-editor.js:91
 msgid "Widget area ID"
 msgstr "ID del área de widgets"
 
-#: assets/blocks-editor.js:91
+#: assets/blocks-editor.js:92
 msgid "Home label"
 msgstr "Texto de inicio"
 
-#: assets/blocks-editor.js:95
+#: assets/blocks-editor.js:96
 msgid "Site time zone"
 msgstr "Zona horaria del sitio"
 
-#: assets/blocks-editor.js:95
+#: assets/blocks-editor.js:96
 msgid "Visitor time zone"
 msgstr "Zona horaria del visitante"
 
-#: assets/blocks-editor.js:96 blocks/form/editor.js:66
+#: assets/blocks-editor.js:97 blocks/form/editor.js:66
 msgid "Center"
 msgstr "Centro"
 
-#: assets/blocks-editor.js:96 assets/blocks-editor.js:97 blocks/form/editor.js:65
+#: assets/blocks-editor.js:97 assets/blocks-editor.js:98 blocks/form/editor.js:65
 msgid "Left"
 msgstr "Izquierda"
 
-#: assets/blocks-editor.js:96 assets/blocks-editor.js:97 blocks/form/editor.js:67
+#: assets/blocks-editor.js:97 assets/blocks-editor.js:98 blocks/form/editor.js:67
 msgid "Right"
 msgstr "Derecha"
 
-#: assets/blocks-editor.js:96
+#: assets/blocks-editor.js:97
 msgid "Space between"
 msgstr "Espacio entre elementos"
 
-#: assets/blocks-editor.js:97
+#: assets/blocks-editor.js:98
 msgid "Up"
 msgstr "Arriba"
 
-#: assets/blocks-editor.js:97
+#: assets/blocks-editor.js:98
 msgid "Down"
 msgstr "Abajo"
 
-#: assets/blocks-editor.js:98
+#: assets/blocks-editor.js:99
 msgid "Horizontal"
 msgstr "Horizontal"
 
-#: assets/blocks-editor.js:98
+#: assets/blocks-editor.js:99
 msgid "Vertical"
 msgstr "Vertical"
 
-#: assets/blocks-editor.js:99
+#: assets/blocks-editor.js:100
 msgid "Slider"
 msgstr "Deslizador"
 
-#: assets/blocks-editor.js:99
+#: assets/blocks-editor.js:100
 msgid "Switch"
 msgstr "Botón de cambio"
 
-#: assets/blocks-editor.js:100
+#: assets/blocks-editor.js:101
 msgid "Small"
 msgstr "Pequeño"
 
-#: assets/blocks-editor.js:100
+#: assets/blocks-editor.js:101
 msgid "Large"
 msgstr "Grande"
 
-#: assets/blocks-editor.js:101
+#: assets/blocks-editor.js:102
 msgid "After"
 msgstr "Después"
 
-#: assets/blocks-editor.js:101
+#: assets/blocks-editor.js:102
 msgid "Before"
 msgstr "Antes"
 
-#: assets/blocks-editor.js:103 blocks/form-field/editor.js:17
+#: assets/blocks-editor.js:104 blocks/form-field/editor.js:17
 msgid "Number"
 msgstr "Número"
 
-#: assets/blocks-editor.js:103
+#: assets/blocks-editor.js:104
 msgid "Circle"
 msgstr "Círculo"
 
-#: assets/blocks-editor.js:108
+#: assets/blocks-editor.js:109
 msgid "Bottom edge"
 msgstr "Borde inferior"
 
-#: assets/blocks-editor.js:108
+#: assets/blocks-editor.js:109
 msgid "Top edge"
 msgstr "Borde superior"
 
-#: assets/blocks-editor.js:109
+#: assets/blocks-editor.js:110
 msgid "In the content"
 msgstr "En el contenido"
 
-#: assets/blocks-editor.js:109
+#: assets/blocks-editor.js:110
 msgid "Fixed at the top"
 msgstr "Fija arriba"
 
-#: assets/blocks-editor.js:109
+#: assets/blocks-editor.js:110
 msgid "Fixed at the bottom"
 msgstr "Fija abajo"
 
-#: assets/blocks-editor.js:111
+#: assets/blocks-editor.js:112
 msgid "Bars"
 msgstr "Barras"
 
-#: assets/blocks-editor.js:111
+#: assets/blocks-editor.js:112
 msgid "Horizontal bars"
 msgstr "Barras horizontales"
 
-#: assets/blocks-editor.js:111
+#: assets/blocks-editor.js:112
 msgid "Lines"
 msgstr "Líneas"
 
-#: assets/blocks-editor.js:111
+#: assets/blocks-editor.js:112
 msgid "Area"
 msgstr "Área"
 
-#: assets/blocks-editor.js:111
+#: assets/blocks-editor.js:112
 msgid "Pie"
 msgstr "Tarta"
 
-#: assets/blocks-editor.js:111
+#: assets/blocks-editor.js:112
 msgid "Doughnut"
 msgstr "Anillo"
 
-#: assets/blocks-editor.js:111
+#: assets/blocks-editor.js:112
 msgid "Polar area"
 msgstr "Área polar"
 
-#: assets/blocks-editor.js:112
+#: assets/blocks-editor.js:113
 msgid "Top"
 msgstr "Arriba"
 
-#: assets/blocks-editor.js:112
+#: assets/blocks-editor.js:113
 msgid "Bottom"
 msgstr "Abajo"
 
-#: assets/blocks-editor.js:112
+#: assets/blocks-editor.js:113
 msgid "Hidden"
 msgstr "Oculta"
 
-#: assets/blocks-editor.js:113
+#: assets/blocks-editor.js:114
 msgid "Automatically"
 msgstr "Automáticamente"
 
-#: assets/blocks-editor.js:113
+#: assets/blocks-editor.js:114
 msgid "When visible"
 msgstr "Al hacerse visible"
 
-#: assets/blocks-editor.js:113
+#: assets/blocks-editor.js:114
 msgid "On hover"
 msgstr "Al pasar el ratón"
 
-#: assets/blocks-editor.js:113
+#: assets/blocks-editor.js:114
 msgid "On click"
 msgstr "Al hacer clic"
 
-#: assets/blocks-editor.js:113
+#: assets/blocks-editor.js:114
 msgid "With scrolling"
 msgstr "Con el desplazamiento"
 
-#: assets/blocks-editor.js:114
+#: assets/blocks-editor.js:115
 msgid "Log in"
 msgstr "Acceder"
 
-#: assets/blocks-editor.js:114 blocks/login/render.php:28
+#: assets/blocks-editor.js:115 blocks/login/render.php:28
 msgid "Register"
 msgstr "Registrarse"
 
-#: assets/blocks-editor.js:114
+#: assets/blocks-editor.js:115
 msgid "Lost password"
 msgstr "Contraseña olvidada"
 
-#: assets/blocks-editor.js:118
+#: assets/blocks-editor.js:119
 msgid "Front"
 msgstr "Frente"
 
-#: assets/blocks-editor.js:118
+#: assets/blocks-editor.js:119
 msgid "Back"
 msgstr "Dorso"
 
-#: assets/blocks-editor.js:131
+#: assets/blocks-editor.js:132
 msgid "Before image"
 msgstr "Imagen de antes"
 
-#: assets/blocks-editor.js:131
+#: assets/blocks-editor.js:132
 msgid "After image"
 msgstr "Imagen de después"
 
-#: assets/blocks-editor.js:131
+#: assets/blocks-editor.js:132
 msgid "Image"
 msgstr "Imagen"
 
-#: assets/blocks-editor.js:145
+#: assets/blocks-editor.js:146
 msgid "Replace"
 msgstr "Sustituir"
 
-#: assets/blocks-editor.js:145
+#: assets/blocks-editor.js:146
 msgid "Choose image"
 msgstr "Elegir imagen"
 
-#: assets/blocks-editor.js:159
+#: assets/blocks-editor.js:160
 msgid "Not valid JSON yet."
 msgstr "Todavía no es un JSON válido."
 
-#: assets/blocks-editor.js:223
+#: assets/blocks-editor.js:224
 msgid "Settings"
 msgstr "Ajustes"
 
-#: assets/blocks-editor.js:251
+#: assets/blocks-editor.js:252
 msgid "Nothing to show yet: fill in the settings in the sidebar."
 msgstr "Aún no hay nada que mostrar: rellena los ajustes de la barra lateral."
 
-#: assets/blocks-editor.js:269 assets/blocks-editor.js:282
+#: assets/blocks-editor.js:270 assets/blocks-editor.js:283
 msgid "Tooltip"
 msgstr "Información emergente"
 
-#: assets/blocks-editor.js:296
+#: assets/blocks-editor.js:297
 msgid "Tooltip text"
 msgstr "Texto de la información emergente"
 
-#: assets/blocks-editor.js:303
+#: assets/blocks-editor.js:304
 msgid "Apply"
 msgstr "Aplicar"
 
-#: assets/blocks-editor.js:307
+#: assets/blocks-editor.js:308
 msgid "Remove"
 msgstr "Quitar"
 
@@ -1445,7 +1449,7 @@ msgstr "Siguiente"
 msgid "Invalid post."
 msgstr "Entrada no válida."
 
-#: includes/class-kheroa-core-blocks.php:252 includes/convert/class-kheroa-core-convert-builder.php:1018
+#: includes/class-kheroa-core-blocks.php:252 includes/convert/class-kheroa-core-convert-builder.php:1022
 msgid "Carousel"
 msgstr "Carrusel"
 
@@ -1645,7 +1649,7 @@ msgstr "No"
 msgid "New message from %s"
 msgstr "Nuevo mensaje desde %s"
 
-#: includes/convert/class-kheroa-core-convert-builder.php:2062 includes/convert/class-kheroa-core-convert-templates.php:142 includes/convert/class-kheroa-core-convert-templates.php:143
+#: includes/convert/class-kheroa-core-convert-builder.php:2068 includes/convert/class-kheroa-core-convert-templates.php:142 includes/convert/class-kheroa-core-convert-templates.php:143
 msgid "Search"
 msgstr "Buscar"
 

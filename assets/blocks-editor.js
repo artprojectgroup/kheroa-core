@@ -39,6 +39,7 @@
 		title: __( 'Title', 'kheroa-core' ),
 		size: __( 'Size', 'kheroa-core' ),
 		value: __( 'Value', 'kheroa-core' ),
+		prefix: __( 'Text before the number', 'kheroa-core' ),
 		unit: __( 'Unit', 'kheroa-core' ),
 		unitPosition: __( 'Unit position', 'kheroa-core' ),
 		delimiter: __( 'Thousands separator', 'kheroa-core' ),

@@ -17,6 +17,7 @@ $kheroa_core_shown  = number_format( $kheroa_core_value, $kheroa_core_dec, '.', 
 $kheroa_core_unit   = '' !== $attributes['unit'] ? '<span class="kheroa-counter__unit">' . esc_html( $attributes['unit'] ) . '</span>' : '';
 $kheroa_core_number = '<span class="kheroa-counter__value" data-to="' . esc_attr( (string) $kheroa_core_value ) . '" data-decimals="' . (int) $kheroa_core_dec . '" data-delimiter="' . esc_attr( $attributes['delimiter'] ) . '" data-down="' . ( 'down' === $attributes['direction'] ? '1' : '' ) . '">' . esc_html( $kheroa_core_shown ) . '</span>';
 $kheroa_core_number = 'prefix' === $attributes['unitPosition'] ? $kheroa_core_unit . $kheroa_core_number : $kheroa_core_number . $kheroa_core_unit;
+$kheroa_core_number = ( '' !== $attributes['prefix'] ? '<span class="kheroa-counter__unit kheroa-counter__prefix">' . esc_html( $attributes['prefix'] ) . '</span>' : '' ) . $kheroa_core_number;
 $kheroa_core_label  = '' !== $attributes['label'] ? '<span class="kheroa-counter__label">' . wp_kses_post( $attributes['label'] ) . '</span>' : '';
 
 if ( 'circle' === $attributes['shape'] ) {

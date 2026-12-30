@@ -16,6 +16,10 @@
 			"type": "string",
 			"default": "0"
 		},
+		"prefix": {
+			"type": "string",
+			"default": ""
+		},
 		"unit": {
 			"type": "string",
 			"default": ""
