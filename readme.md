@@ -46,6 +46,7 @@ Bloques de contenido, formulario de contacto y herramientas de diseño que se qu
 * Flechas opcionales en los carruseles de galerías, grupos, entradas y productos.
 * Pantalla para convertir desde el escritorio con los conversores Kheroa Bridge.
 * Con varios conversores activos, WP-CLI nombra las fuentes según el maquetador correcto.
+* Aviso cuando una fuente de Google no se descarga entera; la siguiente importación la completa.
 
 ## Créditos
 

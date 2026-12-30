@@ -412,6 +412,8 @@ return array(
 		'uploaded to the site' => 'subida a la web',
 		'downloaded from Google Fonts' => 'se descarga de Google Fonts',
 		'not found: upload it by hand' => 'no encontrada, hay que subirla a mano',
+		'Google Fonts does not answer: try again' => 'Google Fonts no responde, vuelve a intentarlo',
+		'These fonts could not be fully downloaded from Google Fonts: %s. Some text may look different. Import the design again to complete them.' => 'Estas fuentes no se han podido descargar enteras de Google Fonts: %s. Algunos textos pueden verse distintos. Importa el diseño otra vez para completarlas.',
 		'Replace the styles of the active theme with the design of %s? You can restore the previous ones here.' => '¿Sustituir los estilos del tema activo por el diseño de %s? Aquí mismo puedes recuperar los anteriores.',
 		'Design imported.' => 'Diseño importado.',
 		'Previous styles restored.' => 'Estilos anteriores recuperados.',

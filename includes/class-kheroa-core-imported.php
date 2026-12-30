@@ -22,7 +22,8 @@ class Kheroa_Core_Imported {
 
 	/**
 	 * Option: icons (class → SVG), palette (slug → name and colour), fonts
-	 * (slug → theme.json font family), css (source → CSS of a template part or
+	 * (slug → theme.json font family), fonts_pending (slug → name and variants of a
+	 * family not downloaded whole), css (source → CSS of a template part or
 	 * synced pattern, which can show on any page), shortcodes (builder → names of
 	 * the shortcodes it leaves, as a regular expression) and post_types (post type →
 	 * definition).

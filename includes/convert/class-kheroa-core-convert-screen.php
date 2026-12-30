@@ -127,6 +127,10 @@ class Kheroa_Core_Convert_Screen {
 		if ( is_wp_error( $result ) ) {
 			wp_send_json_error( array( 'message' => $result->get_error_message() ) );
 		}
+		$fonts = in_array( $step, array( 'import', 'convert', 'create' ), true ) ? Kheroa_Core_Convert_Fonts::asked() : array();
+		if ( $fonts ) {
+			$result['failed_fonts'] = $fonts;
+		}
 		wp_send_json_success( $result );
 	}
 
@@ -177,7 +181,8 @@ class Kheroa_Core_Convert_Screen {
 						),
 						array_values( $design['colors'] )
 					),
-					'fonts'  => $design['fonts'],
+					// Some converters write their own report, where a failure of the connection looks like a font that does not exist.
+					'fonts'  => array_replace( $design['fonts'], array_intersect_key( array_fill_keys( Kheroa_Core_Convert_Fonts::failed(), 'incomplete' ), $design['fonts'] ) ),
 					'styles' => self::describe( $design['data'] ),
 				);
 			case 'import':
@@ -339,6 +344,9 @@ class Kheroa_Core_Convert_Screen {
 			'uploaded'      => __( 'uploaded to the site', 'kheroa-core' ),
 			'google'        => __( 'downloaded from Google Fonts', 'kheroa-core' ),
 			'not-found'     => __( 'not found: upload it by hand', 'kheroa-core' ),
+			'incomplete'    => __( 'Google Fonts does not answer: try again', 'kheroa-core' ),
+			/* translators: %s: names of the fonts. */
+			'failedFonts'   => __( 'These fonts could not be fully downloaded from Google Fonts: %s. Some text may look different. Import the design again to complete them.', 'kheroa-core' ),
 			/* translators: %s: page builder. */
 			'confirmDesign' => sprintf( __( 'Replace the styles of the active theme with the design of %s? You can restore the previous ones here.', 'kheroa-core' ), '{name}' ),
 			'imported'      => __( 'Design imported.', 'kheroa-core' ),

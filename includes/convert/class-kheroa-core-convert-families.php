@@ -104,12 +104,20 @@ class Kheroa_Core_Convert_Families {
 	 * @param array<string,array<int,array<string,mixed>>> $uploaded Files of the site: family → faces.
 	 * @param bool                                         $write    Download and save.
 	 * @param bool                                         $missing  Only the ones that the site does not have yet.
-	 * @return array<string,string> Family → theme, system, uploaded, google or not-found.
+	 * @return array<string,string> Family → theme, system, uploaded, google, incomplete or not-found.
 	 */
 	public static function import( array $uploaded, bool $write, bool $missing = false ): array {
 		$report = array();
 		$fonts  = array();
 		$have   = Kheroa_Core_Imported::get( 'fonts' );
+		// Families that a previous import left without some of their files: any import completes them.
+		$pending = array_filter( Kheroa_Core_Imported::get( 'fonts_pending' ) );
+		foreach ( $write ? $pending : array() as $slug => $font ) {
+			if ( str_starts_with( (string) $slug, self::$prefix . '-' ) ) {
+				self::$seen[ $font['name'] ] = ( self::$seen[ $font['name'] ] ?? array() ) + $font['variants'];
+			}
+		}
+		$marks = array();
 		ksort( self::$seen );
 		foreach ( self::$seen as $family => $variants ) {
 			$slug = self::slug( $family );
@@ -117,7 +125,7 @@ class Kheroa_Core_Convert_Families {
 				$report[ $family ] = 'theme';
 				continue;
 			}
-			if ( $missing && isset( $have[ $slug ] ) ) {
+			if ( $missing && isset( $have[ $slug ] ) && ! isset( $pending[ $slug ] ) ) {
 				continue;
 			}
 			// Bold and italic text inside any paragraph.
@@ -131,8 +139,17 @@ class Kheroa_Core_Convert_Families {
 				$report[ $family ]  = 'system';
 				$font['fontFamily'] = self::SYSTEM[ $family ];
 			} else {
-				$faces              = $uploaded[ $family ] ?? Kheroa_Core_Convert_Fonts::google( $family, array_keys( $variants ), $write );
-				$report[ $family ]  = isset( $uploaded[ $family ] ) ? 'uploaded' : ( $faces ? 'google' : 'not-found' );
+				$faces             = $uploaded[ $family ] ?? Kheroa_Core_Convert_Fonts::google( $family, array_keys( $variants ), $write );
+				$failed            = ! isset( $uploaded[ $family ] ) && in_array( $family, Kheroa_Core_Convert_Fonts::failed(), true );
+				$report[ $family ] = isset( $uploaded[ $family ] ) ? 'uploaded' : ( $failed ? 'incomplete' : ( $faces ? 'google' : 'not-found' ) );
+				$marks[ $slug ]    = $failed ? array(
+					'name'     => $family,
+					'variants' => $variants,
+				) : array();
+				if ( $failed && count( $have[ $slug ]['fontFace'] ?? array() ) > count( $faces ) ) {
+					// What the site already had is better than what arrived now.
+					$faces = $have[ $slug ]['fontFace'];
+				}
 				$font['fontFamily'] = ( str_contains( $family, ' ' ) ? '"' . $family . '"' : $family ) . ', sans-serif';
 				if ( $faces ) {
 					$font['fontFace'] = $faces;
@@ -142,6 +159,9 @@ class Kheroa_Core_Convert_Families {
 		}
 		if ( $write && $fonts ) {
 			Kheroa_Core_Imported::add( 'fonts', $fonts );
+			if ( $pending || array_filter( $marks ) ) {
+				Kheroa_Core_Imported::add( 'fonts_pending', $marks );
+			}
 			wp_clean_theme_json_cache();
 		}
 		return $report;

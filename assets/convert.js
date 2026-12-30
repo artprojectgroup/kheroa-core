@@ -53,6 +53,12 @@
 		return el( 'div', { class: 'notice inline notice-' + kind }, ...children );
 	}
 
+	/** Warning about the fonts that were not downloaded whole, if any. Each family comes with whether it failed. */
+	function fontsNotice( fonts ) {
+		const names = Object.keys( fonts || {} ).filter( ( name ) => fonts[ name ] );
+		return names.length ? [ notice( 'warning', el( 'p', {}, fill( text.failedFonts, names.join( ', ' ) ) ) ) ] : [];
+	}
+
 	/** While something runs, nothing else can start. */
 	function setBusy( value ) {
 		busy = value;
@@ -122,6 +128,7 @@
 		const result = section.querySelector( '[data-result]' );
 		const total = { elements: {}, unconverted_params: {}, notes: {} };
 		const errors = [];
+		const fonts = {};
 		let done = 0;
 		stop = false;
 		setBusy( true );
@@ -136,6 +143,8 @@
 			if ( answer.ok ) {
 				++done;
 				add( total, answer.data.report || {} );
+				// A font that failed with one post can arrive with the next.
+				Object.assign( fonts, answer.data.failed_fonts );
 			} else {
 				errors.push( el( 'li', {}, ( item.title || item.id ) + ': ' + answer.message ) );
 			}
@@ -152,7 +161,7 @@
 			result.append( notice( 'error', el( 'p', {}, fill( text.errors, number( errors.length ) ) ), el( 'ul', {}, ...errors ) ) );
 		}
 		if ( done ) {
-			result.append( reportView( total ) );
+			result.append( ...fontsNotice( fonts ), reportView( total ) );
 		}
 	}
 
@@ -193,7 +202,7 @@
 		} else if ( 'design' === step ) {
 			result.replaceChildren( designView( answer.data ) );
 		} else {
-			result.replaceChildren( notice( 'success', el( 'p', {}, 'import' === step ? text.imported : text.undone ) ) );
+			result.replaceChildren( notice( 'success', el( 'p', {}, 'import' === step ? text.imported : text.undone ) ), ...fontsNotice( answer.data.failed_fonts ) );
 			design.querySelector( '[data-do="undo"]' ).hidden = 'import' !== step;
 		}
 	}
@@ -248,7 +257,7 @@
 		} else {
 			const done = text[ 'convert' === step ? 'done' : 'restored' ];
 			await loadPages();
-			pages.querySelector( '[data-result]' ).replaceChildren( notice( 'success', el( 'p', {}, item.title + ': ' + done + ' ', item.view && el( 'a', { href: item.view, target: '_blank' }, text.view ) ) ), ...( answer.data.report ? [ reportView( answer.data.report ) ] : [] ) );
+			pages.querySelector( '[data-result]' ).replaceChildren( notice( 'success', el( 'p', {}, item.title + ': ' + done + ' ', item.view && el( 'a', { href: item.view, target: '_blank' }, text.view ) ) ), ...fontsNotice( answer.data.failed_fonts ), ...( answer.data.report ? [ reportView( answer.data.report ) ] : [] ) );
 		}
 	}
 

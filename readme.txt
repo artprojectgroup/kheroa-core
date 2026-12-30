@@ -38,6 +38,7 @@ Kheroa Core keeps in a plugin what should not depend on the theme. It is also th
 * Optional arrows in the carousels of galleries, groups, posts and products.
 * Screen to convert from the dashboard for the Kheroa Bridge converters.
 * With several converters active, WP-CLI names the fonts after the right builder.
+* Warning when a Google font is not fully downloaded; the next import completes it.
 
 == Credits ==
 

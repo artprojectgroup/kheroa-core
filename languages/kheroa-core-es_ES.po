@@ -97,7 +97,7 @@ msgstr "Puntos (JSON: x, y, title, text, link)"
 msgid "Name (links to #name open it)"
 msgstr "Nombre (los enlaces a #nombre lo abren)"
 
-#: assets/blocks-editor.js:39 includes/convert/class-kheroa-core-convert-screen.php:456 includes/convert/class-kheroa-core-convert-screen.php:487
+#: assets/blocks-editor.js:39 includes/convert/class-kheroa-core-convert-screen.php:464 includes/convert/class-kheroa-core-convert-screen.php:495
 msgid "Title"
 msgstr "Título"
 
@@ -157,7 +157,7 @@ msgstr "A rayas"
 msgid "Vertical tabs"
 msgstr "Pestañas verticales"
 
-#: assets/blocks-editor.js:54 blocks/form-field/editor.js:13 includes/convert/class-kheroa-core-convert-screen.php:312
+#: assets/blocks-editor.js:54 blocks/form-field/editor.js:13 includes/convert/class-kheroa-core-convert-screen.php:317
 msgid "Text"
 msgstr "Texto"
 
@@ -237,7 +237,7 @@ msgstr "Valoración"
 msgid "Show text"
 msgstr "Mostrar texto"
 
-#: assets/blocks-editor.js:75 blocks/form-field/editor.js:79 includes/convert/class-kheroa-core-convert-screen.php:457 includes/convert/class-kheroa-core-convert-screen.php:488
+#: assets/blocks-editor.js:75 blocks/form-field/editor.js:79 includes/convert/class-kheroa-core-convert-screen.php:465 includes/convert/class-kheroa-core-convert-screen.php:496
 msgid "Type"
 msgstr "Tipo"
 
@@ -1437,11 +1437,11 @@ msgctxt "block keyword"
 msgid "widgets"
 msgstr "widgets"
 
-#: includes/class-kheroa-core-blocks.php:94 includes/convert/class-kheroa-core-convert-screen.php:495
+#: includes/class-kheroa-core-blocks.php:94 includes/convert/class-kheroa-core-convert-screen.php:503
 msgid "Previous"
 msgstr "Anterior"
 
-#: includes/class-kheroa-core-blocks.php:95 includes/convert/class-kheroa-core-convert-screen.php:497
+#: includes/class-kheroa-core-blocks.php:95 includes/convert/class-kheroa-core-convert-screen.php:505
 msgid "Next"
 msgstr "Siguiente"
 
@@ -1649,7 +1649,7 @@ msgstr "No"
 msgid "New message from %s"
 msgstr "Nuevo mensaje desde %s"
 
-#: includes/convert/class-kheroa-core-convert-builder.php:2068 includes/convert/class-kheroa-core-convert-screen.php:481 includes/convert/class-kheroa-core-convert-templates.php:142 includes/convert/class-kheroa-core-convert-templates.php:143
+#: includes/convert/class-kheroa-core-convert-builder.php:2068 includes/convert/class-kheroa-core-convert-screen.php:489 includes/convert/class-kheroa-core-convert-templates.php:142 includes/convert/class-kheroa-core-convert-templates.php:143
 msgid "Search"
 msgstr "Buscar"
 
@@ -1661,339 +1661,347 @@ msgstr "No tienes permiso para hacer esto."
 msgid "Saving needs an active license."
 msgstr "Para guardar hace falta una licencia activa."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:151 includes/convert/class-kheroa-core-convert-screen.php:167
+#: includes/convert/class-kheroa-core-convert-screen.php:155 includes/convert/class-kheroa-core-convert-screen.php:171
 msgid "It is already converted."
 msgstr "Ya está convertida."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:157
+#: includes/convert/class-kheroa-core-convert-screen.php:161
 msgid "%s is editing it now."
 msgstr "%s la está editando ahora mismo."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:161
+#: includes/convert/class-kheroa-core-convert-screen.php:165
 msgid "It has no original content to restore."
 msgstr "No tiene contenido original que restaurar."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:187
+#: includes/convert/class-kheroa-core-convert-screen.php:192
 msgid "There are no previous styles to restore."
 msgstr "No hay estilos anteriores que restaurar."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:297
+#: includes/convert/class-kheroa-core-convert-screen.php:302
 msgid "(no title, %d)"
 msgstr "(sin título, %d)"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:313
+#: includes/convert/class-kheroa-core-convert-screen.php:318
 msgid "Headings"
 msgstr "Encabezados"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:314
+#: includes/convert/class-kheroa-core-convert-screen.php:319
 msgid "Links"
 msgstr "Enlaces"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:315
+#: includes/convert/class-kheroa-core-convert-screen.php:320
 msgid "Buttons"
 msgstr "Botones"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:316
+#: includes/convert/class-kheroa-core-convert-screen.php:321
 msgid "Content width"
 msgstr "Ancho del contenido"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:317
+#: includes/convert/class-kheroa-core-convert-screen.php:322
 msgid "Custom CSS"
 msgstr "CSS propio"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:330
+#: includes/convert/class-kheroa-core-convert-screen.php:335
 msgid "The website did not answer as expected. Look at the error log of the server."
 msgstr "La web no ha respondido como se esperaba. Mira el registro de errores del servidor."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:331
+#: includes/convert/class-kheroa-core-convert-screen.php:336
 msgid "Loading…"
 msgstr "Cargando…"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:332
+#: includes/convert/class-kheroa-core-convert-screen.php:337
 msgid "Working…"
 msgstr "Trabajando…"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:333
+#: includes/convert/class-kheroa-core-convert-screen.php:338
 msgid "Colours"
 msgstr "Colores"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:334
+#: includes/convert/class-kheroa-core-convert-screen.php:339
 msgid "Fonts"
 msgstr "Fuentes"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:335
+#: includes/convert/class-kheroa-core-convert-screen.php:340
 msgid "Styles"
 msgstr "Estilos"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:336
+#: includes/convert/class-kheroa-core-convert-screen.php:341
 msgid "There is no design to import."
 msgstr "No hay ningún diseño que importar."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:337
+#: includes/convert/class-kheroa-core-convert-screen.php:342
 msgid "already in the theme"
 msgstr "ya está en el tema"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:338
+#: includes/convert/class-kheroa-core-convert-screen.php:343
 msgid "on every device"
 msgstr "está en todos los dispositivos"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:339
+#: includes/convert/class-kheroa-core-convert-screen.php:344
 msgid "uploaded to the site"
 msgstr "subida a la web"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:340
+#: includes/convert/class-kheroa-core-convert-screen.php:345
 msgid "downloaded from Google Fonts"
 msgstr "se descarga de Google Fonts"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:341
+#: includes/convert/class-kheroa-core-convert-screen.php:346
 msgid "not found: upload it by hand"
 msgstr "no encontrada, hay que subirla a mano"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:343
+#: includes/convert/class-kheroa-core-convert-screen.php:347
+msgid "Google Fonts does not answer: try again"
+msgstr "Google Fonts no responde, vuelve a intentarlo"
+
+#: includes/convert/class-kheroa-core-convert-screen.php:349
+msgid "These fonts could not be fully downloaded from Google Fonts: %s. Some text may look different. Import the design again to complete them."
+msgstr "Estas fuentes no se han podido descargar enteras de Google Fonts: %s. Algunos textos pueden verse distintos. Importa el diseño otra vez para completarlas."
+
+#: includes/convert/class-kheroa-core-convert-screen.php:351
 msgid "Replace the styles of the active theme with the design of %s? You can restore the previous ones here."
 msgstr "¿Sustituir los estilos del tema activo por el diseño de %s? Aquí mismo puedes recuperar los anteriores."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:344
+#: includes/convert/class-kheroa-core-convert-screen.php:352
 msgid "Design imported."
 msgstr "Diseño importado."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:345
+#: includes/convert/class-kheroa-core-convert-screen.php:353
 msgid "Previous styles restored."
 msgstr "Estilos anteriores recuperados."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:346
+#: includes/convert/class-kheroa-core-convert-screen.php:354
 msgid "There are no saved templates."
 msgstr "No hay plantillas guardadas."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:347
+#: includes/convert/class-kheroa-core-convert-screen.php:355
 msgid "Synced pattern"
 msgstr "Patrón sincronizado"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:348
+#: includes/convert/class-kheroa-core-convert-screen.php:356
 msgid "Template part"
 msgstr "Parte de plantilla"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:349
+#: includes/convert/class-kheroa-core-convert-screen.php:357
 msgid "Template"
 msgstr "Plantilla"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:350
+#: includes/convert/class-kheroa-core-convert-screen.php:358
 msgid "Place it by hand"
 msgstr "Se coloca a mano"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:351
+#: includes/convert/class-kheroa-core-convert-screen.php:359
 msgid "Created"
 msgstr "Creada"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:352
+#: includes/convert/class-kheroa-core-convert-screen.php:360
 msgid "Edit"
 msgstr "Editar"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:353
+#: includes/convert/class-kheroa-core-convert-screen.php:361
 msgid "View"
 msgstr "Ver"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:354
+#: includes/convert/class-kheroa-core-convert-screen.php:362
 msgid "See report"
 msgstr "Ver informe"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:355
+#: includes/convert/class-kheroa-core-convert-screen.php:363
 msgid "Convert"
 msgstr "Convertir"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:356
+#: includes/convert/class-kheroa-core-convert-screen.php:364
 msgid "Restore original"
 msgstr "Restaurar el original"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:358
+#: includes/convert/class-kheroa-core-convert-screen.php:366
 msgid "Restore the original content of \"%s\"? The changes made to its blocks will be lost."
 msgstr "¿Restaurar el contenido original de «%s»? Se perderán los cambios hechos en sus bloques."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:360
+#: includes/convert/class-kheroa-core-convert-screen.php:368
 msgid "Replace the content of %s pages with blocks? The original of each one is kept."
 msgstr "¿Sustituir por bloques el contenido de las páginas elegidas (%s)? Se guarda el original de cada una."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:361
+#: includes/convert/class-kheroa-core-convert-screen.php:369
 msgid "There is nothing to convert."
 msgstr "No hay nada que convertir."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:362
+#: includes/convert/class-kheroa-core-convert-screen.php:370
 msgid "Nothing is converted yet."
 msgstr "Todavía no hay nada convertido."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:363
+#: includes/convert/class-kheroa-core-convert-screen.php:371
 msgid "No page has that title."
 msgstr "Ninguna página tiene ese título."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:365
+#: includes/convert/class-kheroa-core-convert-screen.php:373
 msgid "Select \"%s\""
 msgstr "Seleccionar «%s»"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:367
+#: includes/convert/class-kheroa-core-convert-screen.php:375
 msgid "%1$s of %2$s"
 msgstr "%1$s de %2$s"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:369
+#: includes/convert/class-kheroa-core-convert-screen.php:377
 msgid "Done: %s."
 msgstr "Hechas: %s."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:371
+#: includes/convert/class-kheroa-core-convert-screen.php:379
 msgid "Not done: %s."
 msgstr "Sin hacer: %s."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:372
+#: includes/convert/class-kheroa-core-convert-screen.php:380
 msgid "Stopped. You can continue whenever you want."
 msgstr "Detenido. Puedes seguir cuando quieras."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:373
+#: includes/convert/class-kheroa-core-convert-screen.php:381
 msgid "Original content restored."
 msgstr "Contenido original restaurado."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:374
+#: includes/convert/class-kheroa-core-convert-screen.php:382
 msgid "Not converted"
 msgstr "Sin convertir"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:375
+#: includes/convert/class-kheroa-core-convert-screen.php:383
 msgid "Converted to something similar"
 msgstr "Convertidos en algo parecido"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:376
+#: includes/convert/class-kheroa-core-convert-screen.php:384
 msgid "Kept as it was"
 msgstr "Se conservan como estaban"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:377
+#: includes/convert/class-kheroa-core-convert-screen.php:385
 msgid "Converted elements"
 msgstr "Elementos convertidos"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:378
+#: includes/convert/class-kheroa-core-convert-screen.php:386
 msgid "Converted to blocks."
 msgstr "Convertida a bloques."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:379
+#: includes/convert/class-kheroa-core-convert-screen.php:387
 msgid "Settings that are lost"
 msgstr "Ajustes que se pierden"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:380
+#: includes/convert/class-kheroa-core-convert-screen.php:388
 msgid "To review"
 msgstr "Para revisar"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:382
+#: includes/convert/class-kheroa-core-convert-screen.php:390
 msgid "Page %1$s of %2$s"
 msgstr "Página %1$s de %2$s"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:392
+#: includes/convert/class-kheroa-core-convert-screen.php:400
 msgid "Conversion"
 msgstr "Conversión"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:394
+#: includes/convert/class-kheroa-core-convert-screen.php:402
 msgid "Your user cannot publish unfiltered HTML on this website, so it can only be converted with WP-CLI."
 msgstr "Tu usuario no puede publicar HTML sin filtrar en esta web, así que solo se puede convertir con WP-CLI."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:428
+#: includes/convert/class-kheroa-core-convert-screen.php:436
 msgid "Back up the website and follow the three steps in order. The original of each page is kept, and you can restore it here."
 msgstr "Haz una copia de seguridad y sigue los tres pasos en orden. Se guarda el original de cada página y puedes restaurarlo aquí."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:430
+#: includes/convert/class-kheroa-core-convert-screen.php:438
 msgid "Without an active license you can see the reports and restore originals. Activate it to save conversions."
 msgstr "Sin una licencia activa puedes ver los informes y restaurar los originales. Actívala para guardar conversiones."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:433
+#: includes/convert/class-kheroa-core-convert-screen.php:441
 msgid "The active theme is not a block theme. Activate the new theme before converting: the design, the headers, the footers and the page templates are saved in it."
 msgstr "El tema activo no es de bloques. Activa el tema nuevo antes de convertir, porque en él se guardan el diseño, las cabeceras, los pies y las plantillas de página."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:435
+#: includes/convert/class-kheroa-core-convert-screen.php:443
 msgid "Converting from here needs JavaScript."
 msgstr "Para convertir desde aquí hace falta JavaScript."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:438
+#: includes/convert/class-kheroa-core-convert-screen.php:446
 msgid "1. Design"
 msgstr "1. Diseño"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:439
+#: includes/convert/class-kheroa-core-convert-screen.php:447
 msgid "Colours, fonts, text, headings, links and buttons become the styles of the active theme."
 msgstr "Los colores, las fuentes, los textos, los encabezados, los enlaces y los botones pasan a los estilos del tema activo."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:441
+#: includes/convert/class-kheroa-core-convert-screen.php:449
 msgid "Also replace the header and footer of the theme with the old ones."
 msgstr "Sustituir también la cabecera y el pie del tema por los antiguos."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:444
+#: includes/convert/class-kheroa-core-convert-screen.php:452
 msgid "See what will be imported"
 msgstr "Ver qué se va a importar"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:445
+#: includes/convert/class-kheroa-core-convert-screen.php:453
 msgid "Import design"
 msgstr "Importar el diseño"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:446
+#: includes/convert/class-kheroa-core-convert-screen.php:454
 msgid "Restore previous styles"
 msgstr "Recuperar los estilos anteriores"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:452
+#: includes/convert/class-kheroa-core-convert-screen.php:460
 msgid "2. Templates"
 msgstr "2. Plantillas"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:453
+#: includes/convert/class-kheroa-core-convert-screen.php:461
 msgid "Convert them before the pages, so that the pages link to the patterns instead of repeating them."
 msgstr "Conviértelas antes que las páginas para que estas enlacen a los patrones en vez de repetirlos."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:458
+#: includes/convert/class-kheroa-core-convert-screen.php:466
 msgid "Becomes"
 msgstr "Se convierte en"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:459
+#: includes/convert/class-kheroa-core-convert-screen.php:467
 msgid "Place in the theme"
 msgstr "Sitio en el tema"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:460 includes/convert/class-kheroa-core-convert-screen.php:489
+#: includes/convert/class-kheroa-core-convert-screen.php:468 includes/convert/class-kheroa-core-convert-screen.php:497
 msgid "Status"
 msgstr "Estado"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:464
+#: includes/convert/class-kheroa-core-convert-screen.php:472
 msgid "Use in the active theme the ones that have a place in it. What you have already edited in the Site Editor is not replaced."
 msgstr "Usar en el tema activo las que tienen sitio en él. No se sustituye lo que ya hayas editado en el editor del sitio."
 
-#: includes/convert/class-kheroa-core-convert-screen.php:466
+#: includes/convert/class-kheroa-core-convert-screen.php:474
 msgid "Convert templates"
 msgstr "Convertir las plantillas"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:472
+#: includes/convert/class-kheroa-core-convert-screen.php:480
 msgid "3. Pages"
 msgstr "3. Páginas"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:474
+#: includes/convert/class-kheroa-core-convert-screen.php:482
 msgid "Filter pages"
 msgstr "Filtrar las páginas"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:475
+#: includes/convert/class-kheroa-core-convert-screen.php:483
 msgid "To convert"
 msgstr "Por convertir"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:476
+#: includes/convert/class-kheroa-core-convert-screen.php:484
 msgid "Converted"
 msgstr "Convertidas"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:479
+#: includes/convert/class-kheroa-core-convert-screen.php:487
 msgid "Search by title"
 msgstr "Buscar por título"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:486
+#: includes/convert/class-kheroa-core-convert-screen.php:494
 msgid "Select all"
 msgstr "Seleccionar todas"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:490
+#: includes/convert/class-kheroa-core-convert-screen.php:498
 msgid "Actions"
 msgstr "Acciones"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:500
+#: includes/convert/class-kheroa-core-convert-screen.php:508
 msgid "Convert selected"
 msgstr "Convertir las seleccionadas"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:501
+#: includes/convert/class-kheroa-core-convert-screen.php:509
 msgid "Convert all"
 msgstr "Convertir todas"
 
-#: includes/convert/class-kheroa-core-convert-screen.php:519
+#: includes/convert/class-kheroa-core-convert-screen.php:527
 msgid "Stop"
 msgstr "Detener"
 
