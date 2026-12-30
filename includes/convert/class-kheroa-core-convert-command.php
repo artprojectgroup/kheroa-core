@@ -250,8 +250,9 @@ class Kheroa_Core_Convert_Command {
 		);
 		$todo  = array();
 		$items = array_filter( $this->site->templates(), static fn( $item ) => ! $only || in_array( $item['id'], $only, true ) );
-		// Patterns first: parts and templates can have them inside.
-		usort( $items, static fn( $a, $b ) => array( $order[ $a['plan'] ], $a['id'] ) <=> array( $order[ $b['plan'] ], $b['id'] ) );
+		// Patterns first: parts and templates can have them inside. Within each kind, the order of the site stays.
+		$items = array_values( $items );
+		uksort( $items, static fn( $a, $b ) => array( $order[ $items[ $a ]['plan'] ], $a ) <=> array( $order[ $items[ $b ]['plan'] ], $b ) );
 		foreach ( $items as $item ) {
 			$name = sprintf( '%d "%s" (%s)', $item['id'], $item['title'], $item['type'] );
 			if ( isset( $done[ $item['id'] ] ) ) {

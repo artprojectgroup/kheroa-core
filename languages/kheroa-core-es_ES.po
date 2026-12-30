@@ -1433,19 +1433,19 @@ msgctxt "block keyword"
 msgid "widgets"
 msgstr "widgets"
 
-#: includes/class-kheroa-core-blocks.php:92
+#: includes/class-kheroa-core-blocks.php:94
 msgid "Previous"
 msgstr "Anterior"
 
-#: includes/class-kheroa-core-blocks.php:93
+#: includes/class-kheroa-core-blocks.php:95
 msgid "Next"
 msgstr "Siguiente"
 
-#: includes/class-kheroa-core-blocks.php:222
+#: includes/class-kheroa-core-blocks.php:224
 msgid "Invalid post."
 msgstr "Entrada no válida."
 
-#: includes/class-kheroa-core-blocks.php:250 includes/convert/class-kheroa-core-convert-builder.php:1008
+#: includes/class-kheroa-core-blocks.php:252 includes/convert/class-kheroa-core-convert-builder.php:1009
 msgid "Carousel"
 msgstr "Carrusel"
 
@@ -1645,7 +1645,7 @@ msgstr "No"
 msgid "New message from %s"
 msgstr "Nuevo mensaje desde %s"
 
-#: includes/convert/class-kheroa-core-convert-builder.php:2050 includes/convert/class-kheroa-core-convert-templates.php:142 includes/convert/class-kheroa-core-convert-templates.php:143
+#: includes/convert/class-kheroa-core-convert-builder.php:2053 includes/convert/class-kheroa-core-convert-templates.php:142 includes/convert/class-kheroa-core-convert-templates.php:143
 msgid "Search"
 msgstr "Buscar"
 

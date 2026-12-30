@@ -27,7 +27,7 @@ Bloques de contenido, formulario de contacto y herramientas de diseño que se qu
 * 22 bloques de contenido: pestañas, tarjeta giratoria, cuenta atrás, contador, barra de progreso, antes y después, puntos sobre imagen, ventana emergente, gráfico, valoración con estrellas, texto en trazado, separador con forma, botones de compartir, índice de contenidos, progreso de lectura, contador de visitas, noticias en movimiento, animación Lottie, formulario de cuenta, zona de widgets, migas de pan e icono.
 * Cada bloque carga sus estilos y scripts solo en las páginas donde se usa.
 * Iconos en SVG dentro de la página, con Font Awesome Free incluido y sin fuentes de iconos.
-* Formato de texto «Tooltip» y estilo «Carrusel» para el bloque Galería.
+* Formato de texto «Tooltip» y estilo «Carrusel» para el bloque Galería, con flechas opcionales que también sirven en grupos, listas de entradas y listas de productos.
 * Formulario con un bloque por campo, envío por correo, protección contra spam y Turnstile opcional.
 * Enlaces de idioma para WPML.
 * Ajustes de identidad del sitio y habilidades de diseño para agentes de IA.
@@ -43,6 +43,7 @@ Bloques de contenido, formulario de contacto y herramientas de diseño que se qu
 * Motor de conversión para los conversores Kheroa Bridge.
 * Los estilos globales importados o cambiados desde WP-CLI ya se aplican a la web.
 * Los iconos conservan su tamaño junto a textos largos.
+* Flechas opcionales en los carruseles de galerías, grupos, entradas y productos.
 
 ## Créditos
 

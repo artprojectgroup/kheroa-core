@@ -33,6 +33,7 @@
 .kheroa-carousel-wrap > .kheroa-carousel-prev, .kheroa-carousel-wrap > .kheroa-carousel-next { position: absolute; inset-block-start: 40%; z-index: 2; inline-size: 2.5rem; block-size: 3.5rem; border: 0; background: rgb(0 0 0 / .45); color: #fff; font-size: 1.5rem; line-height: 1; cursor: pointer; }
 .kheroa-carousel-wrap > .kheroa-carousel-prev { inset-inline-start: 0; }
 .kheroa-carousel-wrap > .kheroa-carousel-next { inset-inline-end: 0; }
+.kheroa-carousel-still > button { display: none; }
 .kheroa-carousel-wrap > button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 /* Converted slides: an overlay drawn with ::after stays behind the slide content. */
 .kheroa-slide{position:relative}

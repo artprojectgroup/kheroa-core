@@ -42,7 +42,9 @@ class Kheroa_Core_Blocks {
 		add_action( 'init', array( __CLASS__, 'blocks' ) );
 		add_action( 'rest_api_init', array( __CLASS__, 'routes' ) );
 		add_filter( 'render_block_core/heading', array( __CLASS__, 'heading_id' ), 10, 2 );
-		add_filter( 'render_block_core/gallery', array( __CLASS__, 'carousel_nav' ), 10, 2 );
+		foreach ( array( 'core/gallery', 'core/group', 'core/post-template', 'woocommerce/product-template' ) as $name ) {
+			add_filter( 'render_block_' . $name, array( __CLASS__, 'carousel_nav' ), 10, 2 );
+		}
 		add_filter( 'render_block_data', array( __CLASS__, 'current_names' ), 1, 3 );
 	}
 
@@ -67,9 +69,9 @@ class Kheroa_Core_Blocks {
 	}
 
 	/**
-	 * Load the carousel arrows script for galleries that use them.
+	 * Load the carousel arrows script for the galleries and lists that use them.
 	 *
-	 * @param string              $html  Rendered gallery.
+	 * @param string              $html  Rendered block.
 	 * @param array<string,mixed> $block Block.
 	 * @return string
 	 */

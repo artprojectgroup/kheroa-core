@@ -19,7 +19,7 @@ Kheroa Core keeps in a plugin what should not depend on the theme. It is also th
 * 22 content blocks: tabs, flip box, countdown, counter, progress bar, before and after, image hotspots, modal, chart, star rating, text path, shape divider, share buttons, table of contents, scroll progress, views counter, news ticker, Lottie animation, account form, widget area, breadcrumbs and icon.
 * Each block loads its styles and scripts only on the pages that use it.
 * Icons as inline SVG, with Font Awesome Free included and no icon fonts.
-* "Tooltip" text format, and a "Carousel" style for the Gallery block.
+* "Tooltip" text format, and a "Carousel" style for the Gallery block, with optional arrows that also work in groups, post lists and product lists.
 * Form block with one block per field, delivery by email, spam protection and optional Turnstile.
 * Language links for WPML.
 * Site identity settings and design abilities for AI agents.
@@ -35,6 +35,7 @@ Kheroa Core keeps in a plugin what should not depend on the theme. It is also th
 * Conversion engine for the Kheroa Bridge converters.
 * Global Styles imported or changed from WP-CLI now apply to the site.
 * Icons keep their size next to long texts.
+* Optional arrows in the carousels of galleries, groups, posts and products.
 
 == Credits ==
 

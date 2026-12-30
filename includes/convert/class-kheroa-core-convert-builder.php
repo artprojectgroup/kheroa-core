@@ -324,8 +324,9 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 				$boxes[ $i ][ $device ] = array( $own + ( $n ? $boxes[ $i ][ $devices[ $n - 1 ] ][0] : array() ), (bool) $own );
 			}
 		}
-		$last = count( $nodes ) - 1;
 		foreach ( $nodes as $i => $node ) {
+			// The element below takes the space, unless it is a loose text, that has no box.
+			$ends                 = 'tag' !== ( $nodes[ $i + 1 ]['type'] ?? 'text' );
 			$nodes[ $i ]['after'] = $i ? $gap : '';
 			foreach ( 'tag' === $node['type'] ? $devices : array() as $device ) {
 				list( $own, $mine )      = $boxes[ $i ][ $device ];
@@ -335,7 +336,7 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 				}
 				$nodes[ $i ]['flow'][ $device ] = array(
 					'margin-top'    => $i ? Kheroa_Core_Convert_Css::sum( $adds ? $gap : ( $before['margin-bottom'] ?? $gap ), $own['margin-top'] ?? '', $adds ? ( $before['margin-bottom'] ?? '' ) : '' ) : ( $own['margin-top'] ?? '' ),
-					'margin-bottom' => isset( $own['margin-bottom'] ) ? ( $i === $last ? $own['margin-bottom'] : '0px' ) : '',
+					'margin-bottom' => isset( $own['margin-bottom'] ) ? ( $ends ? $own['margin-bottom'] : '0px' ) : '',
 				);
 			}
 		}
@@ -1206,7 +1207,7 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 		$css = $padded ? '.wp-block-columns.' . $class . '.' . $class . '>.wp-block-column{box-sizing:border-box' . ( $total > 0 ? '' : ';flex-basis:calc((100% - ' . $gap . ' * ' . ( $count - 1 ) . ') / ' . $count . ')' ) . '}' : '';
 		// Gaps are added to the percentages of the block: more than a full row wraps.
 		if ( $total > 100.9 ) {
-			$css .= '.' . $class . '{flex-wrap:wrap!important}';
+			$css .= '.' . $class . '.' . $class . '.' . $class . '{flex-wrap:wrap!important}';
 			foreach ( $widths[''] as $i => $width ) {
 				$css .= '.' . $class . '>.wp-block-column:nth-child(' . ( $i + 1 ) . '){flex-grow:0;flex-basis:calc(' . $width . ' - ' . $gap . ' * ' . round( 1 - (float) $width / 100, 4 ) . ')!important}';
 			}
@@ -1221,9 +1222,9 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 				$rules  .= '.' . $class . '>.wp-block-column:nth-child(' . ( $i + 1 ) . '){flex-grow:0!important;flex-basis:' . ( $percent >= 99.9 ? '100%' : 'calc(' . $width . ' - ' . $gap . ' * ' . round( 1 - $percent / 100, 4 ) . ')' ) . '!important}';
 			}
 			if ( '' === $rules && $device === $stack ) {
-				$rules = '.' . $class . '>.wp-block-column{flex-basis:100%!important}';
+				$rules = '.' . $class . '>.wp-block-column:nth-child(n){flex-basis:100%!important}';
 			}
-			$this->add_css( '' !== $rules ? '.' . $class . '{flex-wrap:wrap!important}' . $rules : '', $device );
+			$this->add_css( '' !== $rules ? '.' . $class . '.' . $class . '.' . $class . '{flex-wrap:wrap!important}' . $rules : '', $device );
 			$css .= $rules;
 		}
 		$attrs = array(
@@ -1239,7 +1240,9 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 		if ( '' !== $css ) {
 			$attrs['className'] = $class;
 		}
-		if ( '' === $stack ) {
+		// WordPress stacks them from 781 pixels: an editor that does it later has its own rule, written above.
+		$late = 'mobile' === $stack && preg_match( '/max-width:\s*(\d+)px/', $this->media['mobile'] ?? '', $point ) && (int) $point[1] < 700;
+		if ( '' === $stack || $late ) {
 			$attrs['isStackedOnMobile'] = false;
 		}
 		if ( '' !== $valign ) {
@@ -1914,7 +1917,7 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 		$class    = self::class_of( $node, 'grid' );
 		$slides   = (int) ( $options['slider'] ?? 0 );
 		$template = array(
-			'className' => $class,
+			'className' => $class . ( $slides ? ' kheroa-carousel-nav' : '' ),
 			'style'     => array( 'spacing' => array( 'blockGap' => $gap ) ),
 			'layout'    => $columns[0] > 1 && ! $slides ? array(
 				'type'        => 'grid',

@@ -157,8 +157,12 @@ class Kheroa_Core_Convert_Woo {
 	 *                                                                  columns (desktop, tablet and phone), gap, order,
 	 *                                                                  orderBy, terms (IDs of product_cat), ids, offset,
 	 *                                                                  pages, tools, heading, hide (image, title,
-	 *                                                                  rating, price, button, sale) and align.
-	 * @param array<string,array<string,array<string,string>>> $looks   title, price, button, image, sale and card.
+	 *                                                                  rating, price, button, sale), align,
+	 *                                                                  slider (products at once in a carousel) and
+	 *                                                                  terms_of (taxonomy over the title). With layout
+	 *                                                                  (below, beside or over) the texts go in a box:
+	 *                                                                  texts_class, texts_place, image_width and veil.
+	 * @param array<string,array<string,array<string,string>>> $looks   title, price, button, image, sale, terms, texts and card.
 	 * @return array<int,array<string,mixed>>
 	 */
 	public static function products( Kheroa_Core_Convert_Builder $c, array $node, array $options, array $looks = array() ): array {
@@ -221,6 +225,9 @@ class Kheroa_Core_Convert_Woo {
 				in_array( 'sale', $hide, true ) ? array() : array( $badge )
 			);
 		}
+		if ( '' !== (string) ( $options['terms_of'] ?? '' ) ) {
+			$item[] = Kheroa_Core_Convert_Blocks::make( 'core/post-terms', array( 'term' => $options['terms_of'] ) + $align + $c->look( $node, $looks['terms'] ?? array(), 'core/post-terms', 'terms' ) );
+		}
 		if ( ! in_array( 'title', $hide, true ) ) {
 			$item[] = Kheroa_Core_Convert_Blocks::make(
 				'core/post-title',
@@ -239,13 +246,33 @@ class Kheroa_Core_Convert_Woo {
 		if ( ! in_array( 'button', $hide, true ) ) {
 			$item[] = Kheroa_Core_Convert_Blocks::make( 'woocommerce/product-button', $align + $c->look( $node, $looks['button'] ?? array(), '', 'add', ' .wc-block-components-product-button__button' ) );
 		}
+		$place = (string) ( $options['layout'] ?? '' );
+		if ( '' !== $place ) {
+			// The texts go in their own box: under the image, beside it or over it.
+			$photo = in_array( 'image', $hide, true ) ? array() : array_splice( $item, 0, 1 );
+			$texts = $c->look( $node, $looks['texts'] ?? array(), 'core/group', 'texts' );
+			$texts = $c::merge( array( 'layout' => array( 'type' => 'default' ) ), array( 'style' => array( 'spacing' => array( 'blockGap' => '0px' ) ) ), $texts, array( 'className' => trim( 'kheroa-product-texts ' . ( $options['texts_class'] ?? '' ) . ' ' . ( $texts['className'] ?? '' ) ) ) );
+			$item  = $item ? array_merge( $photo, array( Kheroa_Core_Convert_Blocks::group( $item, $texts ) ) ) : $photo;
+			$each  = '.' . $c::class_of( $node, 'products' ) . ' .wc-block-product';
+			if ( 'beside' === $place ) {
+				$c->add_css( $each . '{display:grid;grid-template-columns:' . ( $options['image_width'] ?? '50%' ) . ' minmax(0,1fr);align-items:center}' . $each . '>*{margin:0}' );
+			} elseif ( 'over' === $place ) {
+				$c->add_css( $each . '{display:grid;position:relative}' . $each . '>*{grid-area:1/1;margin:0}' . $each . '>.kheroa-product-texts{position:relative;z-index:1;align-self:' . ( $options['texts_place'] ?? 'end' ) . '}' . ( empty( $options['veil'] ) ? '' : $each . '>.wc-block-components-product-image a::after{content:"";position:absolute;inset:0;background:' . $options['veil'] . '}' ) );
+			}
+		}
 		$name = $c::class_of( $node, 'products' );
 		// WooCommerce gives each product a width that does not count its padding: the grid decides here.
 		$grid   = '.' . $name . ' .wc-block-product-template.wc-block-product-template';
 		$tracks = static fn( int $count ): string => 'grid-template-columns:repeat(' . $count . ',minmax(0,1fr))';
-		$c->add_css( $grid . '{display:grid;' . $tracks( $columns[0] ) . ';gap:' . $gap . '}' . $grid . '>.wc-block-product{width:auto!important;max-width:none!important;box-sizing:border-box}' );
+		$slides = (int) ( $options['slider'] ?? 0 );
+		if ( $slides ) {
+			$width = static fn( int $count ): string => 1 === $count ? '100%' : 'calc((100% - ' . ( $count - 1 ) . ' * ' . $gap . ') / ' . $count . ')';
+			$c->add_css( $grid . '{display:flex;flex-wrap:nowrap;gap:' . $gap . ';overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}' . $grid . '>.wc-block-product{flex:0 0 ' . $width( $columns[0] ) . '!important;width:auto!important;max-width:none!important;box-sizing:border-box;scroll-snap-align:start}' );
+		} else {
+			$c->add_css( $grid . '{display:grid;' . $tracks( $columns[0] ) . ';gap:' . $gap . '}' . $grid . '>.wc-block-product{width:auto!important;max-width:none!important;box-sizing:border-box}' );
+		}
 		foreach ( $c::DEVICES as $i => $device ) {
-			$c->add_css( $grid . '{' . $tracks( $columns[ $i + 1 ] ) . '}', $device );
+			$c->add_css( $slides ? $grid . '>.wc-block-product{flex-basis:' . $width( $columns[ $i + 1 ] ) . '!important}' : $grid . '{' . $tracks( $columns[ $i + 1 ] ) . '}', $device );
 		}
 		$card  = $c->look( $node, $looks['card'] ?? array(), '', 'card', ' .wc-block-product' );
 		$inner = array();
@@ -263,7 +290,7 @@ class Kheroa_Core_Convert_Woo {
 				)
 			);
 		}
-		$inner[] = Kheroa_Core_Convert_Blocks::make( 'woocommerce/product-template', array(), $item );
+		$inner[] = Kheroa_Core_Convert_Blocks::make( 'woocommerce/product-template', $slides ? array( 'className' => 'kheroa-carousel-nav' ) : array(), $item );
 		if ( ! empty( $options['pages'] ) ) {
 			$inner[] = Kheroa_Core_Convert_Blocks::make(
 				'core/query-pagination',
