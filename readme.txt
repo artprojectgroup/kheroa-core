@@ -24,7 +24,7 @@ Kheroa Core keeps in a plugin what should not depend on the theme. It is also th
 * Language links for WPML.
 * Site identity settings and design abilities for AI agents.
 * Converted sites keep the icons, colours, fonts, post types and page CSS of their old builder without the builder or the converter.
-* Conversion engine shared by the Kheroa Bridge converters, loaded only while one is active.
+* Conversion engine and screen shared by the Kheroa Bridge converters, loaded only while one is active.
 
 == Changelog ==
 
@@ -36,6 +36,8 @@ Kheroa Core keeps in a plugin what should not depend on the theme. It is also th
 * Global Styles imported or changed from WP-CLI now apply to the site.
 * Icons keep their size next to long texts.
 * Optional arrows in the carousels of galleries, groups, posts and products.
+* Screen to convert from the dashboard for the Kheroa Bridge converters.
+* With several converters active, WP-CLI names the fonts after the right builder.
 
 == Credits ==
 

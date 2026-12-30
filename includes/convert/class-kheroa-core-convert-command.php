@@ -243,17 +243,11 @@ class Kheroa_Core_Convert_Command {
 		$theme = ! empty( $assoc['theme'] );
 		$done  = $this->site->converted();
 		$only  = array_map( 'intval', $args );
-		$order = array(
-			'pattern'  => 0,
-			'part'     => 1,
-			'template' => 2,
-		);
 		$todo  = array();
-		$items = array_filter( $this->site->templates(), static fn( $item ) => ! $only || in_array( $item['id'], $only, true ) );
-		// Patterns first: parts and templates can have them inside. Within each kind, the order of the site stays.
-		$items = array_values( $items );
-		uksort( $items, static fn( $a, $b ) => array( $order[ $items[ $a ]['plan'] ], $a ) <=> array( $order[ $items[ $b ]['plan'] ], $b ) );
-		foreach ( $items as $item ) {
+		foreach ( $this->site->ordered_templates() as $item ) {
+			if ( $only && ! in_array( $item['id'], $only, true ) ) {
+				continue;
+			}
 			$name = sprintf( '%d "%s" (%s)', $item['id'], $item['title'], $item['type'] );
 			if ( isset( $done[ $item['id'] ] ) ) {
 				WP_CLI::log( sprintf( 'Skipped %s: already converted to %d.', $name, $done[ $item['id'] ] ) );

@@ -1,0 +1,110 @@
+/* Conversion from the dashboard. Everything else is the usual style of WordPress. */
+.kheroa-convert section {
+	margin: 0 0 32px;
+}
+
+.kheroa-convert table {
+	max-width: 1200px;
+}
+
+.kheroa-convert td,
+.kheroa-convert th {
+	overflow-wrap: anywhere;
+}
+
+.kheroa-convert-buttons,
+.kheroa-convert-pagination,
+.kheroa-convert-progress,
+.kheroa-convert-bar,
+.kheroa-convert-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.kheroa-convert [hidden] {
+	display: none;
+}
+
+.kheroa-convert-bar {
+	justify-content: space-between;
+	max-width: 1200px;
+	margin: 0 0 8px;
+}
+
+.kheroa-convert-views {
+	display: flex;
+	gap: 16px;
+}
+
+.kheroa-convert-views [aria-pressed="true"] {
+	color: inherit;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.kheroa-convert-progress progress {
+	width: min(320px, 100%);
+}
+
+.kheroa-convert-colors {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 16px;
+	margin: 0;
+}
+
+.kheroa-convert-colors li {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0;
+}
+
+.kheroa-convert-colors i {
+	width: 20px;
+	height: 20px;
+	border: 1px solid #8c8f94;
+	border-radius: 2px;
+}
+
+.kheroa-convert-report h4 {
+	margin: 12px 0 4px;
+}
+
+.kheroa-convert-report ul {
+	margin: 0;
+}
+
+.kheroa-convert-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 12px;
+}
+
+@media screen and (max-width: 782px) {
+	.kheroa-convert thead th {
+		display: none;
+	}
+
+	.kheroa-convert tbody tr:not(.kheroa-convert-detail) {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0 12px;
+	}
+
+	.kheroa-convert tbody td,
+	.kheroa-convert tbody th {
+		display: block;
+	}
+
+	.kheroa-convert tbody .kheroa-convert-main {
+		flex: 1 1 70%;
+	}
+
+	.kheroa-convert tbody .kheroa-convert-actions {
+		display: flex;
+		flex-basis: 100%;
+	}
+}

@@ -96,6 +96,28 @@ abstract class Kheroa_Core_Convert_Site {
 	}
 
 	/**
+	 * Name the fonts after this builder: with several converters active, the last one loaded would do it.
+	 *
+	 * @return void
+	 */
+	public function ready(): void {
+		Kheroa_Core_Convert_Families::$prefix = $this->preset;
+	}
+
+	/**
+	 * Saved templates in the order to create them: patterns first, as parts
+	 * and templates can have them inside. Within each kind, the order of the site stays.
+	 *
+	 * @return array<int,array<string,mixed>>
+	 */
+	public function ordered_templates(): array {
+		$items = array_values( $this->templates() );
+		$order = array_flip( array( 'pattern', 'part', 'template' ) );
+		usort( $items, static fn( $a, $b ) => $order[ $a['plan'] ] <=> $order[ $b['plan'] ] );
+		return $items;
+	}
+
+	/**
 	 * Global colours: slug → name and color.
 	 *
 	 * @return array<string,array{name:string,color:string}>
@@ -203,6 +225,7 @@ abstract class Kheroa_Core_Convert_Site {
 	 * @return array{content:string,css:string,report:array<string,mixed>}
 	 */
 	public function convert( string $source, bool $writing = false, int $id = 0 ): array {
+		$this->ready();
 		$report             = new Kheroa_Core_Convert_Report();
 		$report->shortcodes = $this->shortcodes;
 
@@ -441,6 +464,7 @@ abstract class Kheroa_Core_Convert_Site {
 	 * @return array<string,mixed>
 	 */
 	public function global_styles(): array {
+		$this->ready();
 		$design = $this->design();
 		$media  = $this->converter( new Kheroa_Core_Convert_Report() )->media;
 		$css    = '';
@@ -507,15 +531,16 @@ abstract class Kheroa_Core_Convert_Site {
 	 */
 	public function import_design() {
 		if ( ! wp_is_block_theme() ) {
-			return new WP_Error( 'classic-theme', 'The active theme is not a block theme: activate the block theme first.' );
+			return new WP_Error( 'classic-theme', __( 'The active theme is not a block theme: activate the block theme first.', 'kheroa-core' ) );
 		}
 		$post = Kheroa_Core_Design::user_post();
 		if ( ! $post ) {
-			return new WP_Error( 'no-global-styles', 'The Global Styles of the theme could not be read.' );
+			return new WP_Error( 'no-global-styles', __( 'The Global Styles of the theme could not be read.', 'kheroa-core' ) );
 		}
 		$design = $this->global_styles();
 		if ( ! $design && ! $this->palette() ) {
-			return new WP_Error( 'no-design', sprintf( 'No global design of %s found.', $this->name ) );
+			/* translators: %s: page builder. */
+			return new WP_Error( 'no-design', sprintf( __( 'No global design of %s found.', 'kheroa-core' ), $this->name ) );
 		}
 		$colors  = $this->import_palette();
 		$fonts   = Kheroa_Core_Convert_Families::import( $this->uploaded(), true );
@@ -537,7 +562,7 @@ abstract class Kheroa_Core_Convert_Site {
 			$merged['styles']['css'] = $current['styles']['css'] . "\n" . $design['styles']['css'];
 		}
 		if ( ! self::write( $post, (string) wp_json_encode( $merged ) ) ) {
-			return new WP_Error( 'not-saved', 'The Global Styles could not be saved.' );
+			return new WP_Error( 'not-saved', __( 'The Global Styles could not be saved.', 'kheroa-core' ) );
 		}
 		$logo = $this->logo();
 		$logo = $logo && ! get_option( 'site_logo' ) && wp_attachment_is_image( $logo ) ? $logo : 0;

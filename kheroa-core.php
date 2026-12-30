@@ -101,9 +101,24 @@ Kheroa_Core_Imported::register();
  * @return void
  */
 function kheroa_core_load_converter_kit() {
-	foreach ( array( 'report', 'blocks', 'html', 'engine', 'store', 'templates', 'fonts', 'families', 'css', 'icons', 'shortcodes', 'builder', 'woo', 'site', 'command' ) as $file ) {
+	foreach ( array( 'report', 'blocks', 'html', 'engine', 'store', 'templates', 'fonts', 'families', 'css', 'icons', 'shortcodes', 'builder', 'woo', 'site', 'command', 'tasks', 'site-tasks' ) as $file ) {
 		require_once __DIR__ . '/includes/convert/class-kheroa-core-convert-' . $file . '.php';
 	}
+}
+
+/**
+ * Let a converter be used from the dashboard. Its screen prints it with
+ * Kheroa_Core_Convert_Screen::show(). Only converters call it.
+ *
+ * @since 0.1.0
+ * @param string   $code    Start of the options of the converter.
+ * @param callable $tasks   Returns its Kheroa_Core_Convert_Tasks.
+ * @param callable $license Whether it can save.
+ * @return void
+ */
+function kheroa_core_convert_screen( $code, $tasks, $license ) {
+	require_once __DIR__ . '/includes/convert/class-kheroa-core-convert-screen.php';
+	new Kheroa_Core_Convert_Screen( $code, $tasks, $license );
 }
 
 /**

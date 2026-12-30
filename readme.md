@@ -32,7 +32,7 @@ Bloques de contenido, formulario de contacto y herramientas de diseño que se qu
 * Enlaces de idioma para WPML.
 * Ajustes de identidad del sitio y habilidades de diseño para agentes de IA.
 * Las webs convertidas conservan los iconos, colores, fuentes, tipos de contenido y CSS de página de su maquetador anterior sin necesitar ni el maquetador ni el conversor.
-* Motor de conversión común a los conversores, que se carga solo mientras hay uno activo.
+* Motor y pantalla de conversión comunes a los conversores, que se cargan solo mientras hay uno activo.
 
 ## Changelog
 
@@ -44,6 +44,8 @@ Bloques de contenido, formulario de contacto y herramientas de diseño que se qu
 * Los estilos globales importados o cambiados desde WP-CLI ya se aplican a la web.
 * Los iconos conservan su tamaño junto a textos largos.
 * Flechas opcionales en los carruseles de galerías, grupos, entradas y productos.
+* Pantalla para convertir desde el escritorio con los conversores Kheroa Bridge.
+* Con varios conversores activos, WP-CLI nombra las fuentes según el maquetador correcto.
 
 ## Créditos
 
