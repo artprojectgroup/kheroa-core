@@ -150,6 +150,15 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 	}
 
 	/**
+	 * Devices narrower than a desktop, from the widest one: the ones that have a media query.
+	 *
+	 * @return array<int,string>
+	 */
+	public function devices(): array {
+		return array_keys( $this->media );
+	}
+
+	/**
 	 * Class of an element.
 	 *
 	 * @param array<string,mixed> $node Element.
@@ -308,7 +317,7 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 		$adds    = '' !== $this->context['adds'];
 		$boxes   = array();
 		$nodes   = array_values( $nodes );
-		$devices = array_merge( array( '' ), self::DEVICES );
+		$devices = array_merge( array( '' ), $this->devices() );
 		foreach ( $nodes as $i => $node ) {
 			$box = 'tag' === $node['type'] ? $this->box_css( $node ) : array();
 			foreach ( $devices as $n => $device ) {
@@ -508,7 +517,7 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 				$media[ $device ] = ( $media[ $device ] ?? '' ) . $rule;
 			}
 		}
-		foreach ( self::DEVICES as $device ) {
+		foreach ( $this->devices() as $device ) {
 			if ( ! empty( $media[ $device ] ) ) {
 				$css[] = '@media ' . $this->media[ $device ] . '{' . $media[ $device ] . '}';
 			}
@@ -1215,7 +1224,7 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 			$css .= '.' . $class . '>.wp-block-column{flex-grow:0}';
 		}
 		$this->add_css( $css );
-		foreach ( self::DEVICES as $device ) {
+		foreach ( $this->devices() as $device ) {
 			$rules = '';
 			foreach ( $widths[ $device ] ?? array() as $i => $width ) {
 				$percent = (float) $width;
@@ -1928,8 +1937,8 @@ abstract class Kheroa_Core_Convert_Builder extends Kheroa_Core_Convert_Engine {
 			$width = 1 === $slides ? '100%' : 'calc((100% - ' . ( $slides - 1 ) . ' * ' . $gap . ') / ' . $slides . ')';
 			$this->add_css( '.' . $class . '{display:flex!important;gap:' . $gap . ';overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}.' . $class . '>li{flex:0 0 ' . $width . ';margin:0!important;scroll-snap-align:start;box-sizing:border-box}@media ' . $this->media['mobile'] . '{.' . $class . '>li{flex-basis:100%}}' );
 		} elseif ( $columns[0] > 1 ) {
-			foreach ( self::DEVICES as $i => $device ) {
-				$this->add_css( '.' . $class . '{grid-template-columns:repeat(' . (int) $columns[ $i + 1 ] . ',minmax(0,1fr))!important}', $device );
+			foreach ( $this->devices() as $i => $device ) {
+				$this->add_css( '.' . $class . '{grid-template-columns:repeat(' . (int) ( $columns[ $i + 1 ] ?? end( $columns ) ) . ',minmax(0,1fr))!important}', $device );
 			}
 		}
 		$inner = array( Kheroa_Core_Convert_Blocks::make( 'core/post-template', $template, $item ) );

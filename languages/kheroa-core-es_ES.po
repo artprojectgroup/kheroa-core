@@ -1445,7 +1445,7 @@ msgstr "Siguiente"
 msgid "Invalid post."
 msgstr "Entrada no válida."
 
-#: includes/class-kheroa-core-blocks.php:252 includes/convert/class-kheroa-core-convert-builder.php:1009
+#: includes/class-kheroa-core-blocks.php:252 includes/convert/class-kheroa-core-convert-builder.php:1018
 msgid "Carousel"
 msgstr "Carrusel"
 
@@ -1645,7 +1645,7 @@ msgstr "No"
 msgid "New message from %s"
 msgstr "Nuevo mensaje desde %s"
 
-#: includes/convert/class-kheroa-core-convert-builder.php:2053 includes/convert/class-kheroa-core-convert-templates.php:142 includes/convert/class-kheroa-core-convert-templates.php:143
+#: includes/convert/class-kheroa-core-convert-builder.php:2062 includes/convert/class-kheroa-core-convert-templates.php:142 includes/convert/class-kheroa-core-convert-templates.php:143
 msgid "Search"
 msgstr "Buscar"
 

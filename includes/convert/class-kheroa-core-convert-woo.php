@@ -271,8 +271,9 @@ class Kheroa_Core_Convert_Woo {
 		} else {
 			$c->add_css( $grid . '{display:grid;' . $tracks( $columns[0] ) . ';gap:' . $gap . '}' . $grid . '>.wc-block-product{width:auto!important;max-width:none!important;box-sizing:border-box}' );
 		}
-		foreach ( $c::DEVICES as $i => $device ) {
-			$c->add_css( $slides ? $grid . '>.wc-block-product{flex-basis:' . $width( $columns[ $i + 1 ] ) . '!important}' : $grid . '{' . $tracks( $columns[ $i + 1 ] ) . '}', $device );
+		foreach ( $c->devices() as $i => $device ) {
+			$many = $columns[ $i + 1 ] ?? end( $columns );
+			$c->add_css( $slides ? $grid . '>.wc-block-product{flex-basis:' . $width( $many ) . '!important}' : $grid . '{' . $tracks( $many ) . '}', $device );
 		}
 		$card  = $c->look( $node, $looks['card'] ?? array(), '', 'card', ' .wc-block-product' );
 		$inner = array();
